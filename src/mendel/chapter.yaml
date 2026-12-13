@@ -2,3 +2,17 @@
 title: Mendels Regeln
 summary: Du lernst Gen und Allel zu unterscheiden, sagst Erbgänge mit dem Kreuzungsquadrat voraus und wertest Familienstammbäume aus.
 pages: [wiederholung, gen-und-allel, erbgaenge, familienstammbaum]
+selfAssessment:
+  pages:
+    - exercises:
+        - /mendel/gen-und-allel/#samenform
+        - /mendel/gen-und-allel/#genotypen-zaehlen
+        - /mendel/gen-und-allel/#halbe-menge
+    - exercises:
+        - /mendel/erbgaenge/#quadrat-ausfuellen
+        - /mendel/erbgaenge/#nachkommen-zaehlen
+        - /mendel/erbgaenge/#mendel-verhaeltnis
+    - exercises:
+        - /mendel/familienstammbaum/#stammbaum-erbgang
+        - /mendel/familienstammbaum/#wiederholung-risiko
+        - /mendel/familienstammbaum/#betroffene-eltern

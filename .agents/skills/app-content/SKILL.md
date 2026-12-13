@@ -54,6 +54,7 @@ Je Fachaussage zwei geöffnete Quellen: Wikipedia plus Studyflix, DocCheck, Medl
 1. Kompetenz in der Karte lesen (`requires`), Seite in `src/<kapitel>/<seite>.yaml` anlegen, in `chapter.yaml` unter `pages` eintragen, Kapitel in `src/app.yaml`.
 2. Struktur-Funktion-Tabelle fortführen, dann Erklärung, dann Übungen aus den Mustern.
 3. Medien mit `source`, `author`, `licence`; Glossar-Wörter; `competencies:` der Seite.
+   1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 4. `npx --no -- lernapps check`; Seite bei 360 und 1280 px ansehen; Lernenden- und Fachprüfer.
 
 ## Rules learned from mistakes

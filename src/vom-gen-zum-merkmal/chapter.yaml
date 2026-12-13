@@ -2,3 +2,19 @@
 title: Vom Gen zum Merkmal
 summary: Du liest ein Rezept der DNA und siehst, wie die Zelle daraus ein Protein baut.
 pages: [wiederholung, vom-gen-zur-mrna, vom-code-zum-protein, genwirkkette, gentechnik]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vom-gen-zum-merkmal/vom-gen-zur-mrna/#paarung-matrize
+        - /vom-gen-zum-merkmal/vom-gen-zur-mrna/#mias-fehler
+        - /vom-gen-zum-merkmal/vom-gen-zur-mrna/#zelle-ohne-kern
+    - exercises:
+        - /vom-gen-zum-merkmal/vom-code-zum-protein/#sonne-uebersetzen
+        - /vom-gen-zum-merkmal/vom-code-zum-protein/#mutation-folge
+        - /vom-gen-zum-merkmal/vom-code-zum-protein/#mutation-stopp
+    - exercises:
+        - /vom-gen-zum-merkmal/genwirkkette/#kette-ausfall
+        - /vom-gen-zum-merkmal/genwirkkette/#braune-eltern
+    - exercises:
+        - /vom-gen-zum-merkmal/gentechnik/#platte-kolonien
+        - /vom-gen-zum-merkmal/gentechnik/#fakt-oder-wertung
