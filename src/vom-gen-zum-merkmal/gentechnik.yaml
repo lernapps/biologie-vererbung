@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gentechnik
+description: Das Prinzip der Gentechnik, den Einbau fremder DNA, am Beispiel Insulin beschreiben und an einem Fall Chancen und Risiken abwägen.
+competencies: [gentechnik]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage der Stunde
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor erzählt: „Menschen mit Diabetes Typ 1 brauchen Insulin, ein Protein, das der Körper selbst nicht mehr bildet. Früher kam es aus der Bauchspeicheldrüse von Schweinen und Rindern. Heute stellen es Bakterien her, die ein menschliches Gen tragen.“ Ida fragt: „Wie kommt ein menschliches Gen in ein Bakterium?“
+
+          Am Ende dieser Seite kannst du das Prinzip der **Gentechnik**, den Einbau fremder DNA, beschreiben und Chancen und Risiken an einem Fall abwägen.
+  - type: section
+    id: erklaerung
+    title: Ein Gen wird umgesiedelt
+    blocks:
+      - type: section
+        id: werkzeuge
+        title: Die Werkzeuge
+        blocks:
+          - type: text
+            text: |
+              Ein Bakterium hat keinen Zellkern. Seine DNA liegt als Ring im Zellplasma, dazu kommen kleine zusätzliche Ringe, die **Plasmide**. Ein Plasmid verdoppelt sich selbst und lässt sich leicht von einem Bakterium ins andere bringen. Darum eignet es sich als Fähre für ein fremdes Gen.
+
+              Zum Zerschneiden der DNA dient ein **Restriktionsenzym**, die „Schere“. Es schneidet an einer bestimmten kurzen Basenfolge, zum Beispiel EcoRI an GAATTC, und lässt an den Schnittstellen überstehende Enden zurück, die „klebrigen Enden“. Weil dasselbe Enzym an jeder passenden Stelle schneidet, passen die Enden des Plasmids und des Gens zusammen. Zum Zusammenfügen dient die **Ligase**, der „Kleber“. Sie verbindet die Enden wieder zu einem geschlossenen Ring.
+
+              Das neue Plasmid kommt in ein Bakterium. Dieses liest das fremde Gen ab und baut das Protein, denn der genetische Code gilt fast überall gleich. Die Bakterien vermehren sich in kurzer Zeit zu Milliarden, und jedes bildet das Protein.
+          - type: text
+            text: |
+              Nicht jedes Bakterium nimmt das Plasmid auf. Darum trägt das Plasmid zusätzlich ein **Resistenzgen** gegen ein Antibiotikum. Gibt man die Bakterien auf einen Nährboden mit diesem Antibiotikum, wachsen nur die, die ein Plasmid haben. Manche Plasmide schließen sich aber auch ohne das fremde Gen wieder. Ob das Gen im Plasmid steckt, muss man darum noch gesondert prüfen.
+      - type: section
+        id: fall
+        title: Ein Fall zum Abwägen
+        blocks:
+          - type: text
+            text: |
+              Die Klasse 9b spielt eine Gemeindeversammlung nach, in einem erfundenen Dorf. Landwirtin Frau Leitner möchte Mais mit einem Bt-Gen anbauen. Das Gen stammt aus dem Bodenbakterium *Bacillus thuringiensis*. Der Mais bildet daraus ein Protein, das gegen die Larven eines Schädlings wirkt, des Maiszünslers. Das Dorf soll darüber entscheiden. Das hier weiß man:
+          - type: note
+            title: Was man weiß
+            blocks:
+              - type: text
+                text: |
+                  - Das Bt-Protein wird erst im Darm bestimmter Schmetterlingslarven in eine giftige Form umgewandelt (transGEN, 2015).
+                  - Bt-Präparate aus dem Bakterium werden auch im Ökolandbau gegen Schädlinge gespritzt (transGEN, 2015).
+                  - In der EU ist von den Gentechnik-Pflanzen nur eine Maislinie zum Anbau zugelassen, angebaut wird sie fast nur in Spanien (transGEN, Stand 2015).
+                  - Kritikerinnen und Kritiker verweisen auf unklare Langzeitfolgen und darauf, dass sich Pollen ausbreiten (Klexikon, 2024).
+          - type: text
+            text: |
+              Aus diesen Fakten allein folgt noch kein Urteil. Ein Urteil braucht Fakten und eine Wertung: Was ist wichtiger, weniger Schädlinge oder mehr Vorsicht? Darüber kann man verschiedener Meinung sein. Prüfe bei einem Urteil, ob die Gründe Fakten sind. Notiere dir danach dein eigenes Urteil in zwei Sätzen: Wie würdest du abstimmen, und welche zwei Gründe nennst du? Diese Notiz prüft die App nicht.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Gentechnik
+        blocks:
+          - type: text
+            text: Ein Gen wird mit einer Schere (Restriktionsenzym) aus der DNA geschnitten, mit dem Kleber (Ligase) in ein Plasmid eingefügt und in ein Bakterium gebracht. Das Bakterium liest es ab, weil der Code fast überall gleich ist. Bei einem Urteil zählen Fakten und Wertungen, und man muss sie auseinanderhalten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: insulin-weg
+        text: Bring die Schritte der Insulinherstellung in die richtige Reihenfolge.
+        items:
+          - Das Insulin-Gen wird mit einem Restriktionsenzym aus der DNA geschnitten.
+          - Dasselbe Enzym öffnet ein Plasmid an einer Stelle.
+          - Die Ligase fügt das Gen in das Plasmid ein.
+          - Das Plasmid kommt in Bakterien, und sie vermehren sich.
+        explanation: Erst werden Gen und Plasmid mit derselben Schere vorbereitet, dann klebt die Ligase sie zusammen. Zuletzt vermehren sich die Bakterien mit dem neuen Plasmid.
+      - type: single-choice
+        id: platte-kolonien
+        text: "Ein Labor gibt das fertig geklebte Plasmid, mit einem Resistenzgen gegen ein Antibiotikum, zu Bakterien und streicht sie auf einen Nährboden mit diesem Antibiotikum. Es wachsen 40 Kolonien. Was folgt daraus?"
+        options:
+          - text: Alle 40 Kolonien haben das Insulin-Gen im Plasmid, sonst würden sie nicht wachsen.
+            correct: false
+            info: Das Resistenzgen liegt im Plasmid, auch wenn dieses ohne das Insulin-Gen verschlossen wurde. Das Wachstum zeigt nur das Plasmid.
+          - text: Die Kolonien haben ein Plasmid aufgenommen, ob das Insulin-Gen darin steckt, ist noch offen.
+            correct: true
+            info: Genau. Das Antibiotikum zeigt nur, wer ein Plasmid hat. Das Gen muss man gesondert prüfen.
+          - text: Die Bakterien sind von Natur aus gegen das Antibiotikum immun, das Plasmid spielt keine Rolle.
+            correct: false
+            info: Ohne das Plasmid würden sie auf dem Nährboden nicht wachsen. Das Resistenzgen liegt auf dem Plasmid.
+          - text: Es wachsen nur Kolonien, die das Antibiotikum selbst herstellen.
+            correct: false
+            info: Das Antibiotikum liegt im Nährboden. Die Kolonien stellen es nicht her, sie widerstehen ihm nur.
+        explanation: Das Resistenzgen sortiert Bakterien mit Plasmid von denen ohne. Ob auch das Fremdgen eingebaut ist, sagt es nicht.
+      - type: multiple-choice
+        id: fakt-oder-wertung
+        text: "Auf der Gemeindeversammlung werden vier Sätze gesagt. Welche davon sind überprüfbare Fakten und keine Wertungen?"
+        options:
+          - text: Gentechnik auf dem Acker ist unnatürlich und darum nicht erlaubt.
+            correct: false
+            info: Ob etwas „unnatürlich“ ist und ob es deshalb verboten sein soll, ist eine Wertung. Man kann sie nicht durch Nachmessen belegen.
+          - text: Das Bt-Protein wird erst im Darm bestimmter Larven giftig.
+            correct: true
+            info: Das ist überprüfbar und wird in der Fachliteratur so beschrieben.
+          - text: Ein Dorf sollte keine Risiken eingehen, die man noch nicht kennt.
+            correct: false
+            info: Das ist eine Forderung, also eine Wertung. Ob man Risiken in Kauf nimmt, ist eine Abwägung.
+          - text: In der EU ist nur eine Gentechnik-Maislinie zum Anbau zugelassen.
+            correct: true
+            info: Das ist überprüfbar. Der Stand kann sich ändern, darum gehört das Jahr der Quelle dazu.
+        explanation: Fakten kann man nachprüfen. Wertungen sagen, was jemand wichtig findet oder wie etwas sein soll.
+      - type: single-choice
+        id: tragfaehiger-grund
+        text: "Mia und Karim stimmen unterschiedlich ab. Welcher Grund ist am besten, weil er auf einem überprüfbaren Fakt beruht und die Wertung offenlegt?"
+        options:
+          - text: „Ich stimme dafür, weil Landwirte weniger spritzen müssen, und das ist mir wichtig.“
+            correct: false
+            info: Dass weniger gespritzt werden muss, ist nicht belegt. In den Fakten steht nur, dass Bt-Präparate auch im Ökolandbau gespritzt werden.
+          - text: „Ich stimme dagegen, weil Pollen sich ausbreiten und man das nicht zurückholen kann.“
+            correct: false
+            info: Dass sich Pollen ausbreiten, nennen die Kritiker. „Nicht zurückholen“ ist eine Wertung, die als Fakt auftritt.
+          - text: „Ich stimme dafür, weil die Wissenschaft längst bewiesen hat, dass nichts passieren kann.“
+            correct: false
+            info: Das wird als Fakt behauptet, ist aber nicht belegt. Kritiker nennen unklare Langzeitfolgen, und die Quellen sagen das nicht anders.
+          - text: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig sein will.“
+            correct: true
+            info: Das Fakt, dass Langzeitfolgen unklar sind, wird von den Quellen genannt, und die Wertung, Vorsicht, steht offen dabei. Mit einer anderen Wertung käme man zu einem anderen Urteil.
+        explanation: Ein guter Grund trennt Fakt und Wertung. Die Fakten kann man nachprüfen, die Wertung bleibt die eigene.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Im nächsten Kapitel geht es um Regeln der Vererbung: Wie wird ein Merkmal von den Eltern auf die Kinder weitergegeben?"
