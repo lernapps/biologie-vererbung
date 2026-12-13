@@ -13,10 +13,12 @@ Deutschland, Sekundarstufe I, Klasse 9-10. Orientierung sind die KMK-Bildungssta
 
 ## Competencies
 
-- Kapitel `vom-gen-zum-merkmal`: `proteinbiosynthese` (zwei Seiten: vom-gen-zur-mrna, vom-code-zum-protein), `vom-gen-zum-merkmal` (Seite genwirkkette), `gentechnik` (Seite gentechnik).
-- Kapitel `mendel`: `gen-und-allel`, `erbgaenge` (Mendelsche Regeln), `familienstammbaum`.
-- Kapitel `chromosomen-pnd`: `karyogramm`, `trisomie-21`, `praenataldiagnostik`.
-- Der „Ich kann …“-Satz jedes Bausteins steht unverändert in `https://lernapps.net/apps/map/biologie.json`. Die Übungs-ids stehen im Abschnitt „Exercise patterns“, sobald die Seiten gebaut sind.
+Ordner `src/<kapitel>/`, je eine Datei je Seite, `chapter.yaml` mit `pages` und `selfAssessment`.
+
+- `src/vom-gen-zum-merkmal/`: `wiederholung` (recap dna-modell, proteine, enzyme, bakterienzelle) · `vom-gen-zur-mrna` und `vom-code-zum-protein` (beide `proteinbiosynthese`) · `genwirkkette` (`vom-gen-zum-merkmal`) · `gentechnik` (`gentechnik`).
+- `src/mendel/`: `wiederholung` (recap meiose) · `gen-und-allel` · `erbgaenge` (Mendelsche Regeln) · `familienstammbaum`.
+- `src/chromosomen-pnd/`: `wiederholung` (recap chromosomen, meiose) · `karyogramm` · `trisomie-21` · `praenataldiagnostik`.
+- Der „Ich kann …“-Satz jedes Bausteins steht unverändert in `https://lernapps.net/apps/map/biologie.json`. Die Übungs-ids stehen in den Seitendateien (Abschnitt `uebung`).
 
 ## Content structure
 
@@ -35,15 +37,19 @@ Deutschland, Sekundarstufe I, Klasse 9-10. Orientierung sind die KMK-Bildungssta
 
 ## Exercise patterns
 
-Siehe „Content method“ im Plan. Kurz: Kette ordnen (`ordering`), Code-Sonne (Komponente `CodeSonne` + `generated`, `src/data/codons.yaml`), Genwirkkette deuten (`single-choice`/`ordering` mit Fehlvorstellungen), Bewerten am Fall (`multiple-choice` Fakt oder Wertung + `single-choice` Begründung; die App wertet das Urteil nicht), Kreuzungsquadrat (Komponente `Kreuzungsquadrat` + `generated`, `src/data/erbsen.yaml`), Mendel-Zählen (`table` + `number`), Stammbaum lesen (`labelled-figure` + `single-choice`), Karyogramm sortieren (Komponente `KaryogrammSortieren`), Meiose-Fehler (`ordering` + `single-choice`).
-Jede falsche Option ist eine echte Fehlvorstellung mit eigener Rückmeldung. Typische Fehler der Prüfer, die vermieden werden: richtige Option am längsten oder freundlichsten, Wörter der Frage in der richtigen Option, Regel im Aufgabentext, „immer/nie“ nur in falschen Optionen, absurde Ablenker, richtige Option meist an Platz 1.
+Komponenten in `src/components/` (jeweils `.vue`, `.ts`, `.test.ts`):
+- `CodeSonne` (Seite vom-code-zum-protein, Übung `sonne-uebersetzen`): mRNA zur Matrize schreiben, Aminosäuren mit der Code-Sonne lesen, jede zweite Aufgabe endet mit einem Stoppcodon; drei typische Fehler (abgeschrieben, T statt U, Matrize als Codon gelesen) mit eigener Rückmeldung, sonst Hinweis mit Nummer der Base oder des Codons. `CodeSonneAnsicht` zeigt dieselbe Sonne zum Ansehen.
+- `Kreuzungsquadrat` (Seite erbgaenge, `quadrat-ausfuellen`): vier Felder mit Genotypen füllen; Spalten sind die Allele von Elternteil 1, Zeilen die von Elternteil 2; Merkmal und Buchstabe aus `traits`.
+- `StammbaumAnsicht` und `StammbaumAufgabe` (Seite familienstammbaum, `stammbaum-erbgang`): drei erfundene Familien zur Übung (autosomal rezessiv, autosomal dominant, X-rezessiv), eine vierte nur zur Erklärung; Daten in `Stammbaum.ts`.
+- `KaryogrammAnsicht` und `KaryogrammAufgabe` (Seite karyogramm, `karyogramm-lesen`): vier schematische Karyogramme (Frau, Mann, je mit und ohne Trisomie 21); Daten in `Karyogramm.ts`.
+
+Blöcke: `single-choice` und `multiple-choice` mit Fehlvorstellungen als Optionen (richtige Option nie die längste, Plätze gemischt, `info` zu jeder Option), `number` mit typischen Fehlwerten in `mistakes`, `matching` mit Ablenker (`teil-aufgabe`), `ordering` (`insulin-weg`, `pku-kette`), `generated` (`nachkommen-zaehlen`). Bewerten am Fall: Gentechnik (`fakt-oder-wertung`, `tragfaehiger-grund`), Pränataldiagnostik (`tragfaehige-gruende`, `wertung-erkennen`); die App wertet das eigene Urteil nicht, nur Fakt und Wertung und die Gründe. Selbsteinschätzung je Kapitel in `chapter.yaml`.
+Typische Fehler der Prüfer, die vermieden werden: richtige Option am längsten oder freundlichsten, Wörter der Frage in der richtigen Option, Regel im Aufgabentext, „immer/nie“ nur in falschen Optionen, absurde Ablenker, richtige Option meist an Platz 1.
 
 ## Figures
 
-- Zuerst freie Bilder (Commons, Klexikon, Servier, NIH BioArt, LadyofHats), Beschriftung über `labelled-figure` auf Deutsch, nicht im Bild. Urheber in `author`, Lizenz als SPDX in `licence`, Quelle als Link auf die Dateiseite. Fable zeichnet nur, was es nicht gibt (Code-Sonne, Kette Insulin-Gentechnik, Karyogramm, falls kein freies).
-- Größenleiste: SVG `zoom-leiste-*.svg` aus `lernapps/biologie-zelle` mit aktivierter nm-Stufe (#1A7F54).
-- Keine Fotos von Menschen, keine Fotos von Menschen mit Erkrankungen; Albinismus an Tieren zeigen.
-- Alt-Texte sagen, was man sehen soll. Fotos mindestens 1200 px, unter 300 kB.
+In `src/images/`: `rezeptbuch.svg`, `transkription.svg` (Basen A orange Kreis, T/U blau Quadrat, G grün Raute, C violett Dreieck), `genwirkkette.svg`, `nichttrennung.svg` (alle eigene Zeichnungen, Oliver Jägle, CC BY-SA 4.0, ohne Text im SVG), `translation-ribosom.svg` (Commons, Matt nach LadyofHats, gemeinfrei, deutsche Beschriftung im Bild), `zoom-leiste-nm.svg` (aus lernapps/biologie-immunsystem, abgeleitet von biologie-zelle, Stufe nm aktiv).
+Beschriftung über `labelled-figure` mit Markern und Legende, nicht im Bild. Alt-Texte sagen, was zu sehen ist. Freier Platz unten rechts für das Lizenz-Abzeichen (viewBox bei Bedarf unten verlängern). Keine Fotos von Menschen. Stammbäume, Karyogramme und Code-Sonne zeichnen die Komponenten aus Daten.
 
 ## Sources
 
