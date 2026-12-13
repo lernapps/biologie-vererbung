@@ -28,3 +28,17 @@ blocks:
         info: Zwanzig ist die Zahl der Aminosäuren, nicht der Basen.
     right: Richtig. Damit kannst du weitermachen.
     wrong: Lies die Erinnerung zum DNA-Modell noch einmal.
+  - type: self-test
+    question: Ein Enzym verliert durch eine Veränderung seine Form. Was ist die wahrscheinlichste Folge?
+    options:
+      - text: Der Stoff passt nicht mehr hinein, das Enzym arbeitet nicht mehr.
+        correct: true
+        info: Wie ein Schlüssel, der nicht mehr ins Schloss passt.
+      - text: Das Enzym arbeitet schneller, weil es leichter ist.
+        correct: false
+        info: Die Form entscheidet, ob der Stoff passt, nicht das Gewicht.
+      - text: Das Enzym wird zu einer Aminosäure.
+        correct: false
+        info: Ein Enzym ist eine Kette aus vielen Aminosäuren, nicht eine einzelne.
+    right: Richtig.
+    wrong: Lies die Erinnerung zu den Enzymen noch einmal.

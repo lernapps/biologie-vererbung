@@ -42,7 +42,7 @@ blocks:
 
               Ein **Gen** ist ein Abschnitt der DNA mit dem Bauplan für ein Protein. Wenn die Zelle ein Protein braucht, öffnet ein Enzym die DNA an diesem Gen. Das Enzym heißt **RNA-Polymerase**. Es fährt an einem der beiden Stränge entlang, dem **Matrizenstrang**, und baut daneben Baustein für Baustein eine neue Kette. Diese Kette ist die **mRNA** (englisch „messenger“, Bote). Dieser Schritt heißt **Transkription**.
 
-              Dabei gilt eine feste Paarungsregel. Zu A der DNA kommt U in die mRNA, zu T kommt A, zu G kommt C, zu C kommt G. In der RNA steht **U (Uracil)** statt T. Die mRNA ist außerdem nur ein einzelner Strang und viel kürzer als die DNA, denn sie enthält nur ein Gen. Weil sie so klein und einsträngig ist, passt sie durch eine Kernpore. Darum kann die Zelle den Bauplan hinaus in das Zellplasma schicken, während das Original sicher im Zellkern bleibt. Die DNA bleibt dabei unverändert. Die mRNA ist eine Arbeitskopie und wird nach einiger Zeit wieder abgebaut.
+              Dabei gilt eine feste Paarungsregel. Zu A der DNA kommt U in die mRNA, zu T kommt A, zu G kommt C, zu C kommt G. In der RNA steht **U (Uracil)** statt T. Die mRNA ist außerdem nur ein einzelner Strang und viel kürzer als die DNA, denn sie enthält nur ein Gen. Die Kernpore ist ein Tor mit Kontrolle: Die mRNA wird mit Hilfsproteinen hinausgebracht, die DNA bleibt im Zellkern. Darum kann die Zelle den Bauplan in das Zellplasma schicken, während das Original sicher im Zellkern bleibt. Die DNA bleibt dabei unverändert. Die mRNA ist eine Arbeitskopie und wird nach einiger Zeit wieder abgebaut. Bei Zellen mit Zellkern wird die Kopie vor dem Hinausgehen noch zugeschnitten. Das ist hier nicht nötig zu wissen.
           - type: figure
             image: images/transkription.svg
             alt: Ein DNA-Doppelstrang liegt waagerecht, in der Mitte ist er aufgetrennt. Auf dem unteren Einzelstrang sitzt die RNA-Polymerase und fährt nach rechts. Hinter ihr wächst ein einzelner mRNA-Strang und löst sich von der DNA. Die DNA bleibt als Doppelstrang erhalten.
@@ -58,7 +58,7 @@ blocks:
             text: |
               Im Zellplasma warten die **Ribosomen**. Ein Ribosom besteht aus zwei Teilen, einer kleinen und einer großen Untereinheit. Sie klammern die mRNA zwischen sich ein. So bleibt die mRNA an ihrem Platz, und das Ribosom kann sie lesen. Das Ribosom ist die Küche, in der das Gericht entsteht.
 
-              Zum Bauen braucht es die Zutaten, die **Aminosäuren**. Davon gibt es 20 verschiedene. Zu jeder Aminosäure gehört ein Bote, die **tRNA**. Die tRNA hat zwei Enden. Am einen Ende hängt ihre Aminosäure. Am anderen Ende sitzt ein **Anticodon**, drei Basen, die zu einem Stück der mRNA passen. Weil nur die passende tRNA an das Stück der mRNA bindet, kommt an jeder Stelle genau die richtige Aminosäure an.
+              Zum Bauen braucht es die Zutaten, die **Aminosäuren**. Davon gibt es 20 verschiedene. Zu jeder Aminosäure gehört ein Transporter, die **tRNA**. Die tRNA hat zwei Enden. Am einen Ende hängt ihre Aminosäure. Am anderen Ende sitzt ein **Anticodon**, drei Basen, die zu einem Stück der mRNA passen. Weil nur die passende tRNA an das Stück der mRNA bindet, kommt an jeder Stelle genau die richtige Aminosäure an.
 
               Das Ribosom rutscht an der mRNA entlang, jeweils um drei Basen. Es verknüpft die Aminosäuren zu einer Kette. Sie wächst, bis das Ribosom ein **Stoppcodon** erreicht. Dafür gibt es keine tRNA. Die Kette löst sich vom Ribosom. Dieser Schritt heißt **Translation**, auf Deutsch Übersetzung: Aus der Sprache der Basen wird die Sprache der Aminosäuren.
 
@@ -100,12 +100,15 @@ blocks:
           - type: text
             text: |
               - **Gen.** Bau: ein Abschnitt der DNA, eine Folge von Basen. Aufgabe: Bauplan für ein Protein. Grund: Die Reihenfolge der Basen legt die Reihenfolge der Aminosäuren fest.
-              - **Zellkern mit Kernporen.** Bau: eine Hülle mit winzigen Löchern. Aufgabe: schützt die DNA und lässt kleine Stoffe durch. Grund: Weil nur kleine Stoffe durch die Poren passen, bleibt die DNA im Kern und nur die mRNA geht hinaus.
-              - **RNA-Polymerase.** Bau: ein Enzym, das an der DNA entlangfährt. Aufgabe: baut die mRNA nach der Paarungsregel. Grund: Weil sie nur einen Strang liest, entsteht die Kopie eines einzigen Gens.
-              - **mRNA.** Bau: ein einzelner, kurzer Strang mit U statt T. Aufgabe: bringt den Bauplan zum Ribosom. Grund: Weil sie klein ist, passt sie durch eine Kernpore. Sie ist nur eine Arbeitskopie und wird später abgebaut.
+              - **Zellkern mit Kernporen.** Bau: eine Hülle mit winzigen Löchern. Aufgabe: schützt die DNA und lässt Stoffe kontrolliert durch. Grund: Weil die Poren wie ein kontrolliertes Tor arbeiten, bleibt die DNA im Kern und nur die mRNA wird hinausgebracht.
+              - **RNA-Polymerase.** Bau: ein Enzym, das an der DNA entlangfährt. Aufgabe: baut die mRNA nach der Paarungsregel. Grund: Weil sie am Anfang des Gens startet und am Ende aufhört, entsteht die Kopie nur dieses Gens.
+              - **mRNA.** Bau: ein einzelner, kurzer Strang mit U statt T. Aufgabe: bringt den Bauplan zum Ribosom. Grund: Weil sie nur ein Gen enthält und einsträngig ist, ist sie klein genug, um durch eine Kernpore gebracht zu werden. Sie ist eine Arbeitskopie und wird später abgebaut.
               - **Ribosom.** Bau: zwei Untereinheiten, die die mRNA einklammern. Aufgabe: liest die mRNA und verknüpft Aminosäuren. Grund: Die Klammer hält die mRNA fest, damit das Ribosom sie Codon für Codon lesen kann.
               - **tRNA.** Bau: die Aminosäure am einen Ende, das Anticodon am anderen. Aufgabe: bringt die richtige Aminosäure. Grund: Weil nur das passende Anticodon an das Codon bindet, stimmt die Reihenfolge.
-              - **Codon.** Bau: drei Basen der mRNA. Aufgabe: steht für eine Aminosäure oder für Stopp. Grund: Zwei Basen geben nur 16 Möglichkeiten, drei geben 64. Das reicht für 20 Aminosäuren.
+              - **Matrizenstrang.** Bau: einer der beiden Stränge der DNA am Gen. Aufgabe: liefert die Vorlage für die mRNA. Grund: Die mRNA braucht eine feste Vorlage, nach der die Bausteine gepaart werden.
+              - **Anticodon.** Bau: drei Basen am Ende der tRNA. Aufgabe: bindet an das passende Codon der mRNA. Grund: Die Paarung passt nur zu einem Codon, darum kommt die richtige Aminosäure an die richtige Stelle.
+              - **Aminosäure und Protein.** Bau: 20 verschiedene Bausteine, die zu einer Kette verknüpft werden, die sich faltet. Aufgabe: Das fertige Protein erfüllt eine Aufgabe, etwa als Enzym. Grund: Die Reihenfolge der Aminosäuren bestimmt die Faltung, die Faltung die Form und die Form die Aufgabe.
+              - **Codon und Stoppcodon.** Bau: drei Basen der mRNA. Aufgabe: steht für eine Aminosäure oder, beim Stoppcodon, für das Ende der Kette. Grund fürs Ende: Für das Stoppcodon gibt es keine tRNA, darum kann nichts mehr angehängt werden. Grund: Zwei Basen geben nur 16 Möglichkeiten, drei geben 64. Das reicht für 20 Aminosäuren.
   - type: section
     id: grenzen
     title: Wo das Rezeptbuch nicht passt
@@ -115,7 +118,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Rezept schreibt man nicht ab und zerlegt es dann. Die Zelle kopiert nur das eine Gen, das sie gerade braucht, und nur als Arbeitskopie. Das Original bleibt im Zellkern liegen. Und das Gericht kocht sich nicht von allein: Die Zelle baut das Protein aus Aminosäuren, die sie aus der Nahrung gewonnen hat.
+              Ein Rezept schreibt man nicht ab und zerlegt es dann. Die Zelle kopiert nur das eine Gen, das sie gerade braucht, und nur als Arbeitskopie. Das Original bleibt im Zellkern liegen. Und das Gericht kocht sich nicht von allein: Die Zelle baut das Protein aus Aminosäuren, die beim Abbau von Nahrungsproteinen frei werden oder die sie selbst herstellt.
   - type: section
     id: merke
     title: Merke
@@ -130,17 +133,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      # ordering+
-      - type: ordering
-        id: weg-des-rezepts
-        text: Bring die Schritte der Proteinbiosynthese in die richtige Reihenfolge.
-        items:
-          - Die RNA-Polymerase baut im Zellkern die mRNA.
-          - Die mRNA geht durch eine Kernpore hinaus.
-          - Das Ribosom liest die mRNA Codon für Codon.
-          - Die tRNA bringt die passende Aminosäure.
-          - Am Stoppcodon löst sich die Kette, sie faltet sich.
-        explanation: Zuerst entsteht im Zellkern die Kopie. Erst danach kommt sie ins Zellplasma, wo das Ribosom sie liest und das Protein baut.
+      - type: single-choice
+        id: mutation-folge
+        text: "Das Gen hat die Matrize TAC CGA AAT und liefert die Kette Methionin, Alanin, Leucin. Durch einen Kopierfehler wird die letzte Base des zweiten Tripletts von A zu G: TAC CGG AAT. Was ist die Folge für die Kette?"
+        options:
+          - text: Das Stoppcodon entsteht schon nach dem Methionin, die Kette endet früh.
+            correct: false
+            info: GCC ist kein Stoppcodon. Stoppcodons sind nur UAA, UAG und UGA.
+          - text: Alle drei Aminosäuren ändern sich, weil das ganze Gen anders gelesen wird.
+            correct: false
+            info: Das Lesen verschiebt sich nur, wenn Basen fehlen oder dazukommen. Hier wird eine Base ersetzt, und nur ein Codon ist betroffen.
+          - text: Die Kette bleibt gleich, weil GCC wie GCU für Alanin steht.
+            correct: true
+            info: Genau. Weil mehrere Codons dieselbe Aminosäure bezeichnen, ändert der Austausch hier nichts am Protein.
+          - text: Die zweite Aminosäure ändert sich, weil jede Base eine eigene Aminosäure festlegt.
+            correct: false
+            info: Eine Aminosäure wird von drei Basen festgelegt, nicht von einer. Außerdem steht GCC wie GCU für Alanin.
+        explanation: Der Code ist nicht eindeutig in der Richtung Aminosäure zu Codon, aber eindeutig in der Richtung Codon zu Aminosäure. Ein Austausch an der dritten Stelle verändert das Protein darum oft nicht.
       - type: vue-component
         component: CodeSonne
         id: sonne-uebersetzen
@@ -190,15 +199,15 @@ blocks:
         id: ribosom-blockiert
         text: Ein Forschungsteam gibt Zellen einen Stoff, der die Ribosomen blockiert. Die RNA-Polymerase arbeitet ungestört weiter. Was ist nach einigen Stunden zu erwarten?
         options:
-          - text: Es entsteht Protein, aber keine mRNA, weil das Ribosom die DNA liest.
+          - text: Es entsteht weiter Protein, aber keine mRNA mehr, weil das Ribosom die DNA liest.
             correct: false
             info: Das Ribosom liest nicht die DNA, sondern die mRNA. Die DNA bleibt im Zellkern.
           - text: Es entsteht weder mRNA noch Protein, weil beides am Ribosom beginnt.
             correct: false
             info: Die mRNA entsteht im Zellkern durch die RNA-Polymerase, unabhängig vom Ribosom.
-          - text: Es entsteht mRNA, aber kaum neues Protein, weil die Übersetzung fehlt.
+          - text: Die mRNA entsteht weiter, doch ohne Ribosomen wird kein Protein neu gebaut.
             correct: true
-            info: Genau. Die Transkription läuft weiter, doch die Translation ist ohne Ribosomen unmöglich.
+            info: Genau. Die Transkription läuft weiter, doch ohne Ribosom ist keine Translation möglich.
           - text: Die DNA wird verbraucht, weil sie sich in das Protein umwandelt.
             correct: false
             info: Die DNA wird nicht umgewandelt. Sie wird nur abgelesen und bleibt unverändert.
