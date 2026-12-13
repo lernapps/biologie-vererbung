@@ -22,7 +22,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Im Zellplasma arbeiten die **Ribosomen**. Ein Ribosom besteht aus zwei Teilen, einer kleinen und einer großen Untereinheit. Sie klammern die mRNA zwischen sich ein. So bleibt sie an ihrem Platz, und das Ribosom kann sie lesen. Das Ribosom ist die Küche.
+              Im Zellplasma arbeiten die **Ribosomen**. Ein Ribosom besteht aus zwei Teilen, einer kleinen und einer großen Untereinheit. Sie klammern die mRNA zwischen sich ein. So bleibt sie an ihrem Platz, und das Ribosom kann sie lesen. Das Ribosom ist die Küche. Es liest die mRNA, stellt sie aber nicht her. Neue mRNA entsteht nur im Zellkern.
 
               Die Zutaten sind die **Aminosäuren**, es gibt 20 Sorten. Jede bringt ein eigener Transporter, die **tRNA**. Sie hat zwei Enden: An einem hängt ihre Aminosäure, am anderen sitzt das **Anticodon**, drei Basen, die zu einem Stück der mRNA passen. Weil nur die passende tRNA bindet, kommt an jede Stelle die richtige Aminosäure.
 
@@ -105,15 +105,15 @@ blocks:
         id: mutation-folge
         text: "Das Gen hat die Matrize TAC CGA AAT und liefert die Kette Methionin, Alanin, Leucin. Eine Veränderung der DNA, eine Mutation, tauscht die letzte Base des zweiten Dreiers von A zu G: TAC CGG AAT. Was ist die Folge für die Kette?"
         options:
-          - text: Das Stoppcodon entsteht schon nach dem Methionin, die Kette endet früh.
-            correct: false
-            info: GCC ist kein Stoppcodon. Stoppcodons sind nur UAA, UAG und UGA.
-          - text: Alle drei Aminosäuren ändern sich, weil das ganze Gen anders gelesen wird.
-            correct: false
-            info: Das Lesen verschiebt sich nur, wenn Basen fehlen oder dazukommen. Hier wird eine Base ersetzt, und nur ein Codon ist betroffen.
           - text: Die Kette bleibt gleich, weil das neue Codon ebenfalls Alanin bedeutet.
             correct: true
             info: Genau. Aus CGG wird nach der Paarung GCC, und das steht wie GCU für Alanin.
+          - text: Das Stoppcodon entsteht schon nach dem Methionin, die Kette endet früh.
+            correct: false
+            info: GCC ist kein Stoppcodon. Stoppcodons sind nur UAA, UAG und UGA.
+          - text: Alle drei Aminosäuren ändern sich, weil die Mutation das ganze Gen unbrauchbar macht.
+            correct: false
+            info: Ein einzelner Austausch betrifft nur das eine Codon, in dem er liegt.
           - text: Die zweite Aminosäure ändert sich, weil jede Base eine eigene Aminosäure festlegt.
             correct: false
             info: Eine Aminosäure wird von drei Basen festgelegt, nicht von einer. Außerdem steht GCC wie GCU für Alanin.
@@ -128,24 +128,26 @@ blocks:
             message: "Aus ATT wird nach der Paarung UAA. Das ist ein Stoppcodon und steht für keine Aminosäure. Die Kette hat also nicht mehr drei Aminosäuren."
           - answer: 0
             message: "Das Startcodon AUG am Anfang ist unverändert. Die Translation beginnt also und baut die ersten Aminosäuren."
+          - answer: 1
+            message: "Die Kette endet erst am Stoppcodon im dritten Codon. Davor liegen zwei Codons, Methionin und Alanin."
         explanation: Aus ATT wird UAA, ein Stoppcodon. Die Kette endet nach Methionin und Alanin. Ein Austausch kann ein Stoppcodon erzeugen, und dann ist das Protein verkürzt.
       - type: single-choice
         id: ribosom-blockiert
-        text: "Zwei Zellkulturen bekommen je einen Stoff. In Kultur A blockiert er die RNA-Polymerase, in Kultur B blockiert er die Ribosomen. Was findet man nach kurzer Zeit?"
+        text: "Ein Forschungsteam misst in einer Zellkultur nach einer Stunde Gift. Die Menge an neuer mRNA steigt weiter, die Menge an neuem Protein bleibt gleich. Welcher Schritt ist gestört?"
         options:
-          - text: In beiden Kulturen entsteht keine neue mRNA, weil beide Schritte zusammenhängen.
+          - text: Die Transkription, weil keine neue mRNA mehr entsteht.
             correct: false
-            info: Die mRNA entsteht allein durch die RNA-Polymerase. Das Ribosom hat damit nichts zu tun.
-          - text: Kultur A bildet keine neue mRNA mehr, Kultur B bildet weiter mRNA, aber kein neues Protein.
+            info: Die mRNA-Menge steigt aber weiter. Die Transkription läuft also.
+          - text: Die Translation, weil die mRNA da ist, aber nicht abgelesen wird.
             correct: true
-            info: Genau. Der erste Schritt hängt an der Polymerase, der zweite am Ribosom.
-          - text: Kultur A bildet weiter mRNA, Kultur B bildet keine mehr, weil das Ribosom sie herstellt.
+            info: Genau. Das Ribosom liest die mRNA nicht in Protein um.
+          - text: Beide Schritte, weil neues Protein ausbleibt.
             correct: false
-            info: Das Ribosom stellt keine mRNA her, es liest sie.
-          - text: Beide Kulturen bilden weiter Protein, weil die DNA die Proteine selbst baut.
+            info: Wären beide gestört, stiege auch die mRNA nicht weiter.
+          - text: Keiner, weil die Zelle Protein auch ohne mRNA bilden kann.
             correct: false
-            info: Die DNA baut keine Proteine. Sie ist nur der Bauplan.
-        explanation: Die Proteinbiosynthese hat zwei Schritte an zwei Orten. Je nachdem, welcher gestört ist, fehlt etwas anderes.
+            info: Ohne mRNA gibt es kein Rezept, und die Zelle baut kein Protein.
+        explanation: Die Proteinbiosynthese hat zwei Schritte an zwei Orten. Die Messwerte zeigen, welcher davon gestört ist.
   - type: section
     id: ausblick
     title: Und jetzt?
