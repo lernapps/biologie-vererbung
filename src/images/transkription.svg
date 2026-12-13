@@ -1,5 +1,5 @@
 <!-- © 2026 Oliver Jägle, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
   <g id="polymerase">
     <rect x="406" y="166" width="142" height="160" rx="48" fill="#FDE68A" stroke="#A16207" stroke-width="4"/>
     <path d="M426 128H496V116L530 136L496 156V144H426Z" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linejoin="round"/>

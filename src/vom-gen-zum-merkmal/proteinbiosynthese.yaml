@@ -51,10 +51,10 @@ blocks:
             licence: CC-BY-SA-4.0
             author: Oliver Jägle
             labels:
-              - { marker: "1", x: 9, y: 44, text: DNA-Doppelstrang }
-              - { marker: "2", x: 52, y: 83, text: Matrizenstrang }
-              - { marker: "3", x: 60, y: 62, text: RNA-Polymerase }
-              - { marker: "4", x: 18, y: 86, text: mRNA }
+              - { marker: "1", x: 9, y: 36, text: DNA-Doppelstrang }
+              - { marker: "2", x: 52, y: 68, text: Matrizenstrang }
+              - { marker: "3", x: 60, y: 51, text: RNA-Polymerase }
+              - { marker: "4", x: 18, y: 70, text: mRNA }
       - type: section
         id: translation
         title: Schritt 2, Das Gericht wird gebaut
