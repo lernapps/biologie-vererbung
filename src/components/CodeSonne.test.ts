@@ -17,7 +17,12 @@ import {
   wrong,
 } from "./CodeSonne.ts";
 
-const props = { task: "Schreibe die mRNA und lies die Aminosäuren.", mistakes: ["Kopie", "Mit T", "Matrize gelesen"] };
+const props = {
+  task: "Schreibe die mRNA und lies die Aminosäuren.",
+  mistakes: ["Kopie", "Mit T", "Matrize gelesen"],
+  mrnaHint: "Base {n}",
+  aminoHint: "Codon {n}",
+};
 
 test("the standard code: start, stop and some well known codons", () => {
   expect(translateCodon("AUG")).toBe("M");
@@ -62,7 +67,7 @@ test("right answer passes; each typical mistake fails with its own message", () 
       expect(reason(task, m, props)).toBe(props.mistakes[i]);
     });
     expect(new Set(wrongs.map((m) => `${m.mrna}|${m.aminos.join()}`)).size).toBe(3);
-    expect(reason(task, { mrna: right.mrna, aminos: ["A", "A", "A"] }, props)).toBeUndefined();
+    expect(reason(task, { mrna: right.mrna, aminos: ["A", "A", "A"] }, props)).toBe("Codon 1");
   }
 });
 
@@ -79,4 +84,15 @@ test("describe, template, params and show state the task for a tutor", () => {
   expect(template(props, "de")).toContain("{Matrize}");
   expect(params(task, props, "de")).toEqual({ Matrize: task.template.join(" ") });
   expect(show(solution(task))).toContain("Met");
+});
+
+test("a wrong base or amino acid is named by its number", () => {
+  const task = generate(1, props);
+  const right = solution(task);
+  const bases = [...right.mrna];
+  bases[4] = bases[4] === "A" ? "G" : "A";
+  expect(reason(task, { mrna: bases.join(""), aminos: right.aminos }, props)).toBe("Base 5");
+  const aminos = [...right.aminos];
+  aminos[2] = aminos[2] === "A" ? "G" : "A";
+  expect(reason(task, { mrna: right.mrna, aminos }, props)).toBe("Codon 3");
 });

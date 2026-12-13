@@ -26,6 +26,10 @@ const props = defineProps<{
   sunAlt: string;
   /** The messages for the typical mistakes, in the order of about.mistakes. */
   mistakes: string[];
+  /** Message when a base of the mRNA is wrong, with {n} for its number. */
+  mrnaHint: string;
+  /** Message when an amino acid is wrong, with {n} for its codon number. */
+  aminoHint: string;
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer the form gives now. */
@@ -72,7 +76,7 @@ const fill = (text: string, n: number) => text.replace(/\{n\}/g, String(n));
         <span class="cs-hidden">{{ fill(aminoField, n) }}</span>
         <select v-model="aminos[n - 1]" @change="update">
           <option value="">{{ choose }}</option>
-          <option v-for="[letter, a] in aminoList" :key="letter" :value="letter">{{ a.name }}</option>
+          <option v-for="[letter, a] in aminoList" :key="letter" :value="letter">{{ a.code3 }} – {{ a.name }}</option>
         </select>
       </label>
     </div>

@@ -127,6 +127,12 @@ export interface Props {
   task: string;
   /** The messages for the typical mistakes, in the order of about.mistakes. */
   mistakes: readonly string[];
+  /** Message when the mRNA is wrong in a base other than a typical mistake, with {n} for the base number. */
+  mrnaHint?: string;
+  /** Message when the mRNA is right but an amino acid is not, with {n} for the codon number. */
+  aminoHint?: string;
+  /** Message when the learner checks with empty fields. */
+  empty?: string;
 }
 
 export interface Task {
@@ -218,7 +224,17 @@ const same = (a: Answer, b: Answer) => a.mrna === b.mrna && a.aminos.join() === 
 /** The app's message for a wrong answer, from the props: that of its typical mistake, or none. */
 export function reason(task: Task, answer: Answer, props: Props, _lang?: string): string | undefined {
   const index = mistakes(task).findIndex((m) => same(m, answer));
-  return index < 0 ? undefined : props.mistakes[index];
+  if (index >= 0) return props.mistakes[index];
+  const right = solution(task);
+  const base = [...right.mrna].findIndex((b, i) => answer.mrna[i] !== b);
+  if (base >= 0) return props.mrnaHint?.replace(/\{n\}/g, String(base + 1));
+  const codon = right.aminos.findIndex((a, i) => answer.aminos[i] !== a);
+  return codon >= 0 ? props.aminoHint?.replace(/\{n\}/g, String(codon + 1)) : undefined;
+}
+
+/** The message when "Prüfen" is pressed with empty fields. */
+export function unanswered(props: Props, _lang?: string): string {
+  return props.empty ?? "Fülle alle neun Basen der mRNA und alle drei Aminosäuren aus, dann prüfe.";
 }
 
 /** The text the learner sees after "Prüfen" is the app's: answers as short text. */
