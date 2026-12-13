@@ -40,6 +40,32 @@
       "competencies": [
         "gentechnik"
       ]
+    },
+    {
+      "path": "mendel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/meiose"
+    },
+    {
+      "path": "mendel/gen-und-allel/",
+      "title": "Gen und Allel",
+      "competencies": [
+        "gen-und-allel"
+      ]
+    },
+    {
+      "path": "mendel/erbgaenge/",
+      "title": "Mendelsche Regeln und Kreuzungsquadrat",
+      "competencies": [
+        "erbgaenge"
+      ]
+    },
+    {
+      "path": "mendel/familienstammbaum/",
+      "title": "Familienstammbäume auswerten",
+      "competencies": [
+        "familienstammbaum"
+      ]
     }
   ]
 }
