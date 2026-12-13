@@ -53,6 +53,46 @@ Reihenfolge nach Schritt: `karyogramm` (3) liegt auf der Karte früher als `gen-
 
 **Wie Lernende üben** (Muster aus `lernapps-exercise-patterns`, Biologie): Proteinbiosynthese: Pfeilkette (`ordering`) und eine Code-Sonne als Komponente (Basenfolge → Aminosäuren), Fehler finden in einer Abschrift; Genwirkkette: Fall deuten (Enzym fehlt → Merkmal). Gentechnik: Bewerten am Fall (Fakt oder Wertung, dafür/dagegen). Gen und Allel: Begriffe am neuen Beispiel zuordnen (`matching`), Genotyp → Phänotyp. Erbgänge: Kreuzungsquadrat zum Ausfüllen (Komponente) und `generated` mit Zahlenverhältnissen und typischen Fehlwerten. Stammbaum: Rätsel lösen (Erbgang begründen). Karyogramm: Chromosomen sortieren (Komponente), Zahl deuten. Trisomie 21: Meiose-Fehler erklären (richtige Erklärung unter plausiblen falschen). Pränataldiagnostik: Bewerten am Fall mit eigenem Urteil.
 
+**Figuren** (Orchestrator, 2026-12-13, für alle Apps 9-10): Klasse 9b mit Lehrer Herrn Okafor; Lernende aus dem Pool Lena, Tarik, Mia, Ida, Karim; beim ersten Auftritt kurz einführen. Fälle zu Erbgängen und Pränataldiagnostik mit erfundenen Familien, nicht mit den Figuren.
+
+**Quellen (geöffnet)**
+- Kap. 1: Wikipedia Proteinbiosynthese, Genetischer Code, Albinismus, Phenylketonurie, Plasmid, Restriktionsenzym, Insulin, Gentechnik; Studyflix (Proteinbiosynthese, Translation, Genwirkkette, Albinismus); DocCheck Flexikon (Proteinbiosynthese, Albinismus, PKU, Gentherapie); MedlinePlus (TYR, PKU); MSD Manual „Einzelgen-Defekte“; Klexikon „Gen“; Pharmazeutische Zeitung (Albinismus, Insulin); Interpharma „Klonieren“; transGEN Mais; Nobel-Pressetext Chemie 2020 (CRISPR).
+- Kap. 2: Wikipedia Mendelsche Regeln, Allel, Dominanz, Stammbaumanalyse, Rückkreuzung, Punnett-Quadrat; Mendel 1865 (mendelweb.org); Reid & Ross 2011 (PMC3176118); biologie-schule.de; Klexikon Mendel; MedlinePlus (Mukoviszidose, Albinismus, Huntington, Farbsehschwäche).
+- Kap. 3: Wikipedia Karyogramm, Down-Syndrom, Pränataldiagnostik; Klexikon Down-Syndrom; familienplanung.de (BIÖG) Pränataldiagnostik. Der Recherche-Agent für Kap. 3 brach wegen Nutzungsgrenze ab; ich habe nur diese Seiten selbst geöffnet.
+
+**Gesicherte Kernaussagen** (je zwei Quellen): Transkription im Kern, Translation am Ribosom; 3 Basen = 1 Aminosäure, 64 Codons, 61 + 3 Stopp, AUG = Start; Code degeneriert, fast universell; Genwirkkette: Gen → Enzym → Stoffumsatz → Merkmal; Albinismus OCA1 (TYR, autosomal-rezessiv); Plasmid, Restriktionsenzym, Ligase; Insulin aus Bakterien; Mendels Regeln (Uniformität, Spaltung 3:1 und 1:2:1, Unabhängigkeit 9:3:3:1); Stammbaum-Kriterien; Karyogramm 22 Autosomenpaare + Gonosomen; Trisomie 21 durch Nichttrennung in Meiose I oder II, ca. 95 % freie Trisomie, Alter der Mutter ab ca. 35 erhöht.
+
+**Offen/ungeprüft** (vor dem Schreiben der Seite öffnen): Mendels Zahlen nur in einer Quelle (mendelweb); Intermediär nur Wikipedia; Punnett nur Wikipedia; Blau-Weiß-Test und CRISPR-Anwendungen nur eine Quelle; Goldener Reis und Bt-Mais: Rechtsstand nicht aus Primärquelle, darum zeitlos formulieren; Kap. 3: Fehlgeburtsrisiko der Amniozentese, NIPT-Kassenleistung und Fehlerraten, Gendiagnostikgesetz, Lebenserwartung (Wikipedia: ca. 60 Jahre, Stand 2004), Selbstvertretung (Lebenshilfe) nicht geöffnet. Fachliche Feinheiten: Erbsenblüte „violett“ (Mendel), Albinismus „Beispiel OCA1“, weiße Erbsenblüte = Transkriptionsfaktor, nicht „Enzym fehlt“; bei X-rezessiv Frauen betroffen, wenn Vater betroffen und Mutter Überträgerin oder betroffen; Häufigkeitszahlen mit Region nennen oder weglassen.
+
+**Fehlvorstellungen**: Gen = Merkmal; dominant = häufiger oder besser; rezessiv = verschwindet oder „schwächer“; 3:1 gilt in jeder Familie; Allel = Gen; Genotyp am Phänotyp ablesbar; rezessive Krankheit heißt kranke Eltern; Rot-Grün-Schwäche nur bei Männern; Mendel-Regeln für alle Merkmale; DNA wird zu RNA „umgewandelt“; Code-Sonne mit T statt U oder von außen nach innen gelesen.
+
+**Bilder (Liste, Lizenz aus Commons-Metadaten, Inhalt noch nicht angesehen)**
+- Kap. 1: DNA_transcription.svg (PD, NHGRI); Ribosome_mRNA_translation_de.svg (PD); Codon-Anticodon_pairing.svg (CC BY-SA 3.0, Yikrazuul); Aminoacids_table.svg (PD, Mouagip); Genwirkkette.png (CC BY-SA 4.0, Sciencia58); Phenylalaninstoffwechsel.svg (CC0, J. Schneider); Example_plasmid.svg (CC BY-SA 3.0, M. Manske); EcoRI_restriction_enzyme_recognition_site.svg (PD, B. Derksen); Goldhamster_Albino.jpg (CC BY-SA 4.0, Testet95) für Albinismus am Tier; CRISPR_overview_-_de.svg (PD, Kaidor). Nicht nehmen: Patientenfotos (Albinismus, PKU).
+- Kap. 2: Gregor_Mendel.png (PD); Mendel-flowers.jpg (CC BY-SA 3.0, S. Metzing-Blau); Dominant-rezessive_Vererbung_P_-_F1_-_F2.png, Uniformitätsregel_-_dominant-rezessive_Vererbung.png, Intermediäre_Vererbung_P_-_F1_-_F2.png (CC0, Sciencia58); Mendel-Genetik_Rückkreuzung.jpg (CC0); Stammbaumanalyse_1 bis 3.png (CC0, Geo-Science-International); Gonosomal_rezessiver_Erbgang.png (CC BY-SA 4.0, Sciencia58); Autodominant_01.png (CC BY-SA 3.0, Kuebi); Gregor_Mendel_-_characteristics_of_pea_plants_-_english.png (CC0, englisch beschriftet). Nicht nehmen: Erbgang_Bluterkrankheit.svg (nur GFDL).
+- Kap. 3: noch nicht recherchiert (Karyogramm Mensch, Nichttrennung, Amniozentese-Schema) — **Lücke**.
+- Lücken insgesamt: Code-Sonne (Commons zeigt nur Tabellen), Gentechnik-Schema Insulin → Plasmid → Bakterium, Erbsenpflanze, Symbol-Legende Stammbaum auf Deutsch, NIH BioArt/Servier ungeprüft. Fable zeichnet nur, was nach Prüfung fehlt (Code-Sonne als Komponente, Gentechnik-Kette, Kreuzungsquadrat sind ohnehin Komponenten).
+
+**Zoom-Leiste**: Im Muster `biologie-zelle` ist die Komponente `MikroskopZoom` ein virtuelles Mikroskop. Eine eigene Größenleiste (nm-Farbe #1A7F54) für Zelle → Kern → Chromosom → DNA → Gen baue ich neu; Herkunft nenne ich im Dateikopf.
+
+**Seiten (eine Kompetenz je Seite; Voraussetzungen von außen in Klammern)**
+- Kapitel 1 `vom-gen-zum-merkmal`: Sammel-Wiederholung `recap` (dna-modell, proteine, enzyme, bakterienzelle) → Seite `proteinbiosynthese` (dna-modell, proteine) → Seite `genwirkkette` = Baustein `vom-gen-zum-merkmal` (enzyme) → Seite `gentechnik` (dna-modell, bakterienzelle).
+- Kapitel 2 `mendel`: Sammel-Wiederholung `recap` (meiose) → `gen-und-allel` (meiose) → `erbgaenge` → `familienstammbaum`.
+- Kapitel 3 `chromosomen-pnd`: Sammel-Wiederholung `recap` (chromosomen, meiose) → `karyogramm` (chromosomen) → `trisomie-21` (meiose) → `praenataldiagnostik`.
+Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
+
+**Weg und Fehlvorstellung je Kompetenz**
+- `proteinbiosynthese`: Lernende schreiben selbst ab (DNA → mRNA, Basenpaarung mit U) und übersetzen mit der Code-Sonne (Komponente); fängt „DNA wird zu RNA umgewandelt“, T statt U, Sonne falsch herum gelesen.
+- `vom-gen-zum-merkmal`: Sie verfolgen eine Kette (Gen → Enzym → Stoff → Merkmal) und sagen voraus, was bei Ausfall eines Schritts staut; fängt „ein Gen = ein Merkmal“ und „rezessiv = kein Protein“.
+- `gentechnik`: Sie bringen die Schritte (Schneiden, Einsetzen, Kleben, Vermehren) in Reihenfolge und bewerten einen Fall mit Gründen (Fakt oder Wertung); fängt „GV-Essen verändert die eigenen Gene“ und Vermischung von Fakt und Meinung.
+- `gen-und-allel`: Sie ordnen Begriffe an einem neuen Beispiel zu und bestimmen Genotyp ↔ Phänotyp; fängt „Allel = Gen“, „dominant = häufiger“.
+- `erbgaenge`: Sie füllen das Kreuzungsquadrat selbst aus und lösen generierte Aufgaben mit Verhältnissen; fängt „3:1 gilt in jeder Familie“, „rezessive Merkmale verschwinden“.
+- `familienstammbaum`: Sie schließen aus einem Stammbaum auf den Erbgang und begründen; fängt „kranke Eltern nötig“, „Rot-Grün-Schwäche nur Männer“.
+- `karyogramm`: Sie sortieren Chromosomen zu Paaren und zählen; fängt die Verwechslung von 46 Chromosomen mit 46 Paaren und „Gonosomen sind keine Paare“.
+- `trisomie-21`: Sie zeichnen/wählen die Verteilung in Meiose I/II nach und leiten die Zellen mit 24 und 22 Chromosomen ab; fängt „durch die Eltern verursacht“ und „durch Vererbung in der Familie“.
+- `praenataldiagnostik`: Sie wägen am erfundenen Fall Methoden nach Aussagekraft und Risiko ab und urteilen mit Gründen; fängt „Test ist sicher“, „Befund = Diagnose“.
+
+**Umfang**: Drin: 9 Bausteine in 3 Kapiteln, je Kapitel eine Sammel-Wiederholung; monohybrider Erbgang voll, Dihybrid (Unabhängigkeitsregel) kurz und nur als Verhältnis 9:3:3:1; intermediär und kodominant kurz; Stammbäume autosomal dominant/rezessiv und X-rezessiv; Gentechnik am Insulin (Plasmid, Schere, Kleber) und je ein Bewertungsfall; CRISPR und Gentherapie nur ein Absatz. Draußen: Bau der DNA, Mitose, Meiose (#404); Mutation und Evolution (#408); Enzyme (#405); Y-chromosomale Vererbung; polygene Merkmale nur als Hinweis auf die Grenze der Regeln; Keimbahn-Eingriffe am Menschen als Thema. Datenbereich: sieben Mendel-Merkmale der Erbse mit Originalzahlen (Mendel 1865); Codetabelle vollständig (64 Codons, Standardcode). Sprache: nur Deutsch (Regeln Abschnitt 2). Keine Fotos von Menschen mit Erkrankungen; erfundene Familien.
+
 ## Explore
 
 <!--
@@ -79,13 +119,13 @@ Reihenfolge nach Schritt: `karyogramm` (3) liegt auf der Karte früher als `gen-
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
