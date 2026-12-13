@@ -78,7 +78,7 @@ const fill = (text: string, n: number) => text.replace(/\{n\}/g, String(n));
     </div>
     <details>
       <summary>{{ sunTitle }}</summary>
-      <div class="cs-sun">
+      <div class="cs-sun" tabindex="0" role="region" :aria-label="sunTitle">
         <svg viewBox="-155 -155 310 310" role="img" :aria-label="sunAlt">
           <g v-for="(s, i) in segments" :key="i">
             <path :d="s.path" :class="`cs-ring cs-ring-${s.ring}`" />

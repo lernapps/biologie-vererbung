@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { checks-pass: 2 }
+failedChecks: { accessible: 1, checks-pass: 2 }
 ---
 
 # Plan: biologie-vererbung, first version

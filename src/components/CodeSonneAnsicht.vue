@@ -14,7 +14,7 @@ const segments = sunSegments();
 
 <template>
   <figure class="cs-ansicht">
-    <div class="cs-sun">
+    <div class="cs-sun" tabindex="0" role="region" :aria-label="alt">
       <svg viewBox="-155 -155 310 310" role="img" :aria-label="alt">
         <g v-for="(s, i) in segments" :key="i">
           <path :d="s.path" :class="`cs-ring cs-ring-${s.ring}`" />

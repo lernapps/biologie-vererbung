@@ -64,7 +64,7 @@ blocks:
 
               Zuletzt faltet sich die Kette. Wie sie sich faltet, hängt von der Reihenfolge der Aminosäuren ab. Damit hat das **Protein** seine Form, und mit seiner Form auch seine Aufgabe, zum Beispiel als Enzym.
           - type: figure
-            image: images/Ribosome_mRNA_translation_de.svg
+            image: images/translation-ribosom.svg
             alt: Ein Ribosom aus einer großen und einer kleinen Untereinheit. Zwischen ihnen läuft die mRNA als Band. Mehrere tRNA-Moleküle tragen Aminosäuren heran. Oben wächst eine Kette aus farbigen Kugeln, das neu synthetisierte Protein.
             caption: Translation am Ribosom. Die tRNA bringt Aminosäuren, das Ribosom verknüpft sie zu einer Kette.
             source: "Ribosome_mRNA_translation_de.svg (Matt, nach „Ribosome mRNA translation en.svg“ von LadyofHats; https://commons.wikimedia.org/wiki/File:Ribosome_mRNA_translation_de.svg)"
@@ -97,32 +97,15 @@ blocks:
         id: teile
         title: Alle Teile auf einen Blick
         blocks:
-          - type: table
-            caption: Die Teile der Proteinbiosynthese, ihr Bau und ihre Aufgabe
-            header: ["Teil", "Bau", "Aufgabe, und warum so gebaut"]
-            rowHeaders: true
-            rows:
-              - - Gen
-                - Abschnitt der DNA, eine Folge von Basen
-                - "Bauplan für ein Protein. Die Reihenfolge der Basen legt die Reihenfolge der Aminosäuren fest."
-              - - Zellkern mit Kernporen
-                - Hülle mit winzigen Löchern
-                - "Schützt die DNA. Weil nur kleine Stoffe durch die Poren passen, bleibt die DNA im Kern und nur die mRNA geht hinaus."
-              - - RNA-Polymerase
-                - Enzym, das an der DNA entlangfährt
-                - "Baut die mRNA nach der Paarungsregel. Weil sie nur einen Strang liest, entsteht eine Kopie eines Gens."
-              - - mRNA
-                - Einzelner kurzer Strang mit U statt T
-                - "Bringt den Bauplan zum Ribosom. Weil sie klein ist, passt sie durch eine Kernpore. Sie wird später abgebaut."
-              - - Ribosom
-                - Zwei Untereinheiten, die die mRNA einklammern
-                - "Liest die mRNA und verknüpft Aminosäuren. Die Klammer hält die mRNA fest."
-              - - tRNA
-                - Aminosäure an einem Ende, Anticodon am anderen
-                - "Bringt die richtige Aminosäure. Weil nur das passende Anticodon bindet, stimmt die Reihenfolge."
-              - - Codon
-                - Drei Basen der mRNA
-                - "Steht für eine Aminosäure oder Stopp. Zwei Basen gäben nur 16 Möglichkeiten, drei geben 64."
+          - type: text
+            text: |
+              - **Gen.** Bau: ein Abschnitt der DNA, eine Folge von Basen. Aufgabe: Bauplan für ein Protein. Grund: Die Reihenfolge der Basen legt die Reihenfolge der Aminosäuren fest.
+              - **Zellkern mit Kernporen.** Bau: eine Hülle mit winzigen Löchern. Aufgabe: schützt die DNA und lässt kleine Stoffe durch. Grund: Weil nur kleine Stoffe durch die Poren passen, bleibt die DNA im Kern und nur die mRNA geht hinaus.
+              - **RNA-Polymerase.** Bau: ein Enzym, das an der DNA entlangfährt. Aufgabe: baut die mRNA nach der Paarungsregel. Grund: Weil sie nur einen Strang liest, entsteht die Kopie eines einzigen Gens.
+              - **mRNA.** Bau: ein einzelner, kurzer Strang mit U statt T. Aufgabe: bringt den Bauplan zum Ribosom. Grund: Weil sie klein ist, passt sie durch eine Kernpore. Sie ist nur eine Arbeitskopie und wird später abgebaut.
+              - **Ribosom.** Bau: zwei Untereinheiten, die die mRNA einklammern. Aufgabe: liest die mRNA und verknüpft Aminosäuren. Grund: Die Klammer hält die mRNA fest, damit das Ribosom sie Codon für Codon lesen kann.
+              - **tRNA.** Bau: die Aminosäure am einen Ende, das Anticodon am anderen. Aufgabe: bringt die richtige Aminosäure. Grund: Weil nur das passende Anticodon an das Codon bindet, stimmt die Reihenfolge.
+              - **Codon.** Bau: drei Basen der mRNA. Aufgabe: steht für eine Aminosäure oder für Stopp. Grund: Zwei Basen geben nur 16 Möglichkeiten, drei geben 64. Das reicht für 20 Aminosäuren.
   - type: section
     id: grenzen
     title: Wo das Rezeptbuch nicht passt
@@ -152,11 +135,11 @@ blocks:
         id: weg-des-rezepts
         text: Bring die Schritte der Proteinbiosynthese in die richtige Reihenfolge.
         items:
-          - Die RNA-Polymerase liest ein Gen im Zellkern und baut die mRNA.
-          - Die mRNA verlässt den Zellkern durch eine Kernpore.
-          - Ein Ribosom klammert die mRNA ein und liest sie Codon für Codon.
-          - Die tRNA bringt zu jedem Codon die passende Aminosäure.
-          - Am Stoppcodon löst sich die Kette und faltet sich zum Protein.
+          - Die RNA-Polymerase baut im Zellkern die mRNA.
+          - Die mRNA geht durch eine Kernpore hinaus.
+          - Das Ribosom liest die mRNA Codon für Codon.
+          - Die tRNA bringt die passende Aminosäure.
+          - Am Stoppcodon löst sich die Kette, sie faltet sich.
         explanation: Zuerst entsteht im Zellkern die Kopie. Erst danach kommt sie ins Zellplasma, wo das Ribosom sie liest und das Protein baut.
       - type: vue-component
         component: CodeSonne
