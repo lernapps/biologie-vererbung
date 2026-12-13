@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: {}
+prePushFailures: 1
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: biologie-vererbung, first version
@@ -27,6 +27,7 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
 - Archetyp: `explainer`. Grund: Lernende brauchen erst Erklärungen, Bilder und Herleitungen (Bau, Funktion, Grund), danach Übungen; der Auftrag verlangt ausdrücklich einen Explainer im Format 2 mit `strand: biologie/vielfalt`. Quiz passt nicht (erst erklären), Interactive passt nicht (kein eigenes Spiel); Kreuzungsquadrat und Code-Sonne sind Komponenten im Explainer.
+- `scope`: nicht gesetzt. Grund: keine `open-task`, keine eigenen Materialien der Auftraggeber; die Quellen stehen in `sources` und im Content-Guide.
 
 ## Notes
 
@@ -220,14 +221,14 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite (Kap. 1): Seite komplett mit Sammel-Wiederholung des Kapitels, Rezeptbuch-Einstieg, Bau/Aufgabe/Grund-Tabelle, Pfeilkette, Komponente CodeSonne mit Test, generated Aufgabe, 4 Übungen; Bilder und Nachweis; , , Struktur-Funktion-Tabelle. Zeigt: Rezept lesen und übersetzen.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

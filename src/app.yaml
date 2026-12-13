@@ -1,10 +1,17 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/vielfalt
+title: "Vererbung: vom Gen zum Merkmal"
+intro: |
+  In der Klasse 9b fragt Herr Okafor: „Wie wird aus einem Stück DNA ein Merkmal, das man sieht?“ Lena, Tarik, Mia, Ida und Karim gehen der Frage nach. Du begleitest sie. Als Hilfe dient dir ein **Rezeptbuch**: Die Chromosomen sind die Bände, ein Gen ist ein Rezept, das Protein ist das fertige Gericht und das Merkmal ist das, was am Tisch zu sehen ist. Erst liest du ein Rezept, dann mischst du Bände, am Ende zählst du sie.
 languages: [de]
-chapters: [thema]
+chapters: [vom-gen-zum-merkmal]
+sources:
+  - title: "Wikipedia: Proteinbiosynthese"
+    url: https://de.wikipedia.org/wiki/Proteinbiosynthese
+  - title: "Wikipedia: Genetischer Code"
+    url: https://de.wikipedia.org/wiki/Genetischer_Code
+  - title: "Studyflix: Translation"
+    url: https://studyflix.de/biologie-schueler/translation-biologie-2285
+  - title: "DocCheck Flexikon: Proteinbiosynthese"
+    url: https://flexikon.doccheck.com/de/Proteinbiosynthese
