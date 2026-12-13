@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -93,6 +93,8 @@ Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
 
 **Umfang**: Drin: 9 Bausteine in 3 Kapiteln, je Kapitel eine Sammel-Wiederholung; monohybrider Erbgang voll, Dihybrid (Unabhängigkeitsregel) kurz und nur als Verhältnis 9:3:3:1; intermediär und kodominant kurz; Stammbäume autosomal dominant/rezessiv und X-rezessiv; Gentechnik am Insulin (Plasmid, Schere, Kleber) und je ein Bewertungsfall; CRISPR und Gentherapie nur ein Absatz. Draußen: Bau der DNA, Mitose, Meiose (#404); Mutation und Evolution (#408); Enzyme (#405); Y-chromosomale Vererbung; polygene Merkmale nur als Hinweis auf die Grenze der Regeln; Keimbahn-Eingriffe am Menschen als Thema. Datenbereich: sieben Mendel-Merkmale der Erbse mit Originalzahlen (Mendel 1865); Codetabelle vollständig (64 Codons, Standardcode). Sprache: nur Deutsch (Regeln Abschnitt 2). Keine Fotos von Menschen mit Erkrankungen; erfundene Familien.
 
+**Kapitel 3 nachrecherchiert (geöffnet, 2026-12-13)**: familienplanung.de/BIÖG „Fruchtwasser-Untersuchung“ (bis zu 10 von 1000 Frauen Fehlgeburt nach der Untersuchung; sehr sichere Ergebnisse; Trisomie 21 nachweisbar; Beratung vorher) und „Pränataldiagnostik“ (NIPT nicht allgemein empfohlen, abwägen); Gendiagnostikgesetz §15 (gesetze-im-internet.de: vorgeburtliche Untersuchung nur zu medizinischen Zwecken, Beratung vor und nach dem Ergebnis, Hinweis auf Beratungsanspruch nach § 2 SchKG; Geschlecht erst nach der 12. Woche mit Einwilligung; keine Untersuchung auf Krankheiten, die erst nach dem 18. Lebensjahr ausbrechen); G-BA (Suchergebnis, Seite „FAQ zum NIPT auf Trisomien“ nicht selbst geöffnet): NIPT auf Trisomie 13, 18, 21 ist Kassenleistung, wenn sich ein Hinweis ergibt oder Schwangere und Ärztin/Arzt gemeinsam die Notwendigkeit sehen, keine Routine, Versicherteninformation Pflicht, Spezifität mindestens 99 %; das Datum des Inkrafttretens ist nicht belegt und wird nicht genannt (**ungeprüft: G-BA-Seite selbst öffnen vor dem Schreiben**). Lebenshilfe „Down-Syndrom einfach erklärt“ (Leichte Sprache: Chromosom 21 dreifach; sprechen, lesen, schreiben lernen, oft fast selbständig leben, Menschen verschieden); Ohrenkuss (Magazin von Menschen mit Down-Syndrom) als Stimme, Titelseite geöffnet, kein Zitat übernommen. Klexikon „Down-Syndrom“ geöffnet. Wikipedia Down-Syndrom: ca. 95 % freie Trisomie, Prävalenz 1:500 bis 1:800, Lebenserwartung heute deutlich höher (60 Jahre, Stand 2004, nicht als aktuelle Zahl nennen).
+
 ## Explore
 
 <!--
@@ -127,9 +129,10 @@ Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so. Kapitel 3 jetzt nachholen (G-BA, Gendiagnostikgesetz, familienplanung.de, Lebenshilfe/Selbstvertretung). Kap. 3 am Ende ok. Größenleiste aus biologie-zelle src/images/zoom-leiste-*.svg mit nm aktivieren, nicht neu bauen. Trisomie 21 und PND behutsam, Menschen mit eigener Stimme, keine Fotos. Gentechnik zeitlos mit Quelle und Jahr.
 
 ### Answers
 
@@ -155,17 +158,17 @@ Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -174,9 +177,38 @@ Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+<!-- archetype: content-method -->
+
+**Aufbau jeder Seite** (Abschnitt-ids gleich): `ziel` (Frage und Ich-kann-Satz) · `einstieg` (etwas Sichtbares, ohne Lösung) · `erklaerung` (Bau → Aufgabe → Grund, Tabelle Teil | Bau | Aufgabe, Bild mit Legende, Definitionen) · `merke` · `uebung` (4 gute, mindestens die Hälfte Anwenden/Deuten, mindestens eine Bau↔Funktion-Übung an einem neuen Fall) · `ausblick`. Kapitel beginnen mit einer Sammel-Wiederholung `recap`. Rezeptbuch-Bild wächst: Kap. 1 Rezept lesen, Kap. 2 Bände mischen, Kap. 3 Bände zählen.
+
+**Figuren**: Klasse 9b, Herr Okafor, Lernende aus Lena, Tarik, Mia, Ida, Karim; erfundene Familien für Erbgänge und Pränataldiagnostik.
+
+**Engagement je Seite (Opening / Change / Reward / Story)**
+- proteinbiosynthese: Erst selbst ein kurzes Rezept (Basenfolge) abschreiben (Mini-Übung in der Komponente) / Pfeilkette Gen → mRNA → Protein, Code-Sonne / am Ende ein Satz „Ich habe ein Protein gebaut“ / Tarik fragt, warum die Küche das Buch nicht mitnehmen darf.
+- genwirkkette: Fall Albinismus (Maus, Hamster) deuten / Kette mit Ausfall / Vorhersage / Ida.
+- gentechnik: Insulin-Weg als Kette / Bewerten am Fall (erfundene Anbau-Entscheidung) / Urteil mit Gründen / Herr Okafor lässt Pro und Kontra sammeln.
+- gen-und-allel, erbgaenge, familienstammbaum: Erbsen wie Mendel; Kreuzungsquadrat zum Ausfüllen; Zahlenaufgaben generiert; Stammbaum als Rätsel.
+- karyogramm: Chromosomen in Paare sortieren; Zahl deuten.
+- trisomie-21: Meiose-Fehler in zwei Schritten nachvollziehen; Aussagen von Menschen mit Down-Syndrom (Quelle) neben der Fachsprache.
+- praenataldiagnostik: Fall einer erfundenen Familie; Fakten mit Quelle, dann eigenes Urteil.
+
+**Muster (Name · Kompetenzart · Form · Beispiel · Daten)**
+- *Kette ordnen* · Prozess · `ordering` · Schritte der Proteinbiosynthese · inline.
+- *Code-Sonne* · übersetzen · Komponente `CodeSonne` (Basenfolge eingeben/auswählen → Aminosäuren; Fehler wie T statt U werden erklärt) + `generated` Aufgabe aus Datei · `src/data/codons.yaml` (64 Codons).
+- *Genwirkkette deuten* · erklären · `single-choice` mit Fehlvorstellungen und `ordering` mit Folgen · Albinismus-OCA1, PKU.
+- *Bewerten am Fall* · bewerten · `multiple-choice` „Fakt oder Wertung?“ + `single-choice` Begründung wählen · Fall Gentechnik, Fall PND; die App wertet das Urteil nicht, sie prüft die Zuordnung Fakt/Wertung.
+- *Kreuzungsquadrat* · vorhersagen · Komponente `Kreuzungsquadrat` (Genotypen ausfüllen; typische Fehler: Allele vertauscht, Verhältnis falsch gezählt) + `generated` Zahlenaufgabe (Anzahl Nachkommen mit Merkmal bei n Kindern) · `src/data/erbsen.yaml` (sieben Merkmale, Mendels Zahlen).
+- *Mendel-Zählen* · Daten deuten · `table` + `number` (Verhältnis runden, typische Fehlwerte) .
+- *Stammbaum lesen* · schließen · `labelled-figure` (Stammbaum als Bild, erfundene Familien) + `single-choice` Erbgang mit Begründung (Gründe als Optionen).
+- *Karyogramm sortieren* · ordnen · Komponente `KaryogrammSortieren` (Chromosomen den Paaren zuordnen, Zählen) mit `nojs`-Text; Bild als Zeichnung.
+- *Meiose-Fehler* · erklären · `ordering` + `single-choice` (Gameten 24/22).
+- Größenleiste: SVG `zoom-leiste-*.svg` aus biologie-zelle (nm aktiviert), als Bild auf Kap. 1 und 3.
+
+**Bilder**: zuerst die Bilderliste (Notes); Beschriftung über `labelled-figure`. Von Fable nur: Code-Sonne (als SVG unter der Komponente), Kette Insulin-Gentechnik, Karyogramm Mensch (falls kein freies findet). Rechtsstand Bt-Mais/Goldener Reis zeitlos.
+
+**Datendateien**: `src/data/codons.yaml`, `src/data/erbsen.yaml`. **Ein späteres Kapitel anfügen**: neue Seite mit `competencies`, Muster aus dieser Liste, Komponenten kopieren, Übungstabelle (Teil | Bau | Funktion | Grund | Stelle | Übung) in `.vibe/research/struktur-funktion.md` fortführen.
+
+**Übungs-Prüfung**: pro Übung `examples` (accepted/rejected); Property-Skript über alle Antworten; Nachtrag 4 (richtige Option nicht die längste, Optionen gleich lang, Platz gemischt).
 
 ## Code
 
@@ -196,12 +228,23 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite (Kap. 1): Seite komplett mit Sammel-Wiederholung des Kapitels, Rezeptbuch-Einstieg, Bau/Aufgabe/Grund-Tabelle, Pfeilkette, Komponente CodeSonne mit Test, generated Aufgabe, 4 Übungen; Bilder und Nachweis; , , Struktur-Funktion-Tabelle. Zeigt: Rezept lesen und übersetzen.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite (Kap. 1): Genwirkkette Gen → Enzym → Merkmal an OCA1/PKU, dominant/rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
+- [ ] Seite (Kap. 1): Insulin-Weg (Plasmid, Schere, Kleber, Bakterium), Zeitleiste/Kette, Bewerten am erfundenen Fall (Fakt oder Wertung, eigenes Urteil).
+- [ ] Kapitel 2 : Sammel-Wiederholung (Meiose) und Seite (Begriffe am neuen Beispiel, Rezept-Analogie).
+- [ ] Seite (Kap. 2): Komponente Kreuzungsquadrat zum Ausfüllen mit Fehlererklärung, generated Zahlenaufgaben, Mendel-Daten, Test-/Rückkreuzung kurz.
+- [ ] Seite (Kap. 2): Stammbaum-Symbole, Kriterien, erfundene Familien als Rätsel (autosomal dominant/rezessiv, X-rezessiv).
+- [ ] Kapitel 3 : Sammel-Wiederholung (Chromosomen, Meiose) und Seite (Komponente KaryogrammSortieren, Zahl deuten).
+- [ ] Seite (Kap. 3): Meiose-Fehler Schritt für Schritt, Folgen sachlich, Stimmen von Menschen mit Down-Syndrom (Quelle), Sprache nach Orchestrator.
+- [ ] Seite (Kap. 3): Methoden (invasiv, nicht-invasiv), Möglichkeiten und Grenzen, Recht auf Nichtwissen, Beratung, Bewerten am erfundenen Fall; vorher G-BA-Seite öffnen.
+- [ ] Selbsteinschätzung je Kapitel (), Medienübersicht, Glossar, README, LICENSE (Oliver Jägle), LICENSE-CONTENT.md.
+- [ ] Prüfer: Lernende () und Fachprüfer () über die ganze App mit den Fragen aus Nachtrag 4 und 7, Funde im PR; Property-Skript über alle Antworten.
+<!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
