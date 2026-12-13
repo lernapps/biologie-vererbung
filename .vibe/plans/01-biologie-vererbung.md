@@ -230,7 +230,7 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite (Kap. 1): Seite komplett mit Sammel-Wiederholung des Kapitels, Rezeptbuch-Einstieg, Bau/Aufgabe/Grund-Tabelle, Pfeilkette, Komponente CodeSonne mit Test, generated Aufgabe, 4 Übungen; Bilder und Nachweis; , , Struktur-Funktion-Tabelle. Zeigt: Rezept lesen und übersetzen.
+- [x] Musterseite (Kap. 1): Seite komplett mit Sammel-Wiederholung des Kapitels, Rezeptbuch-Einstieg, Bau/Aufgabe/Grund-Tabelle, Pfeilkette, Komponente CodeSonne mit Test, generated Aufgabe, 4 Übungen; Bilder und Nachweis; , , Struktur-Funktion-Tabelle. Zeigt: Rezept lesen und übersetzen.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
