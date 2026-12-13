@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -170,8 +170,9 @@ Alle Seitenreihenfolgen folgen `requires`. Kein `ahead` nötig.
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja, bestätigt. Rezeptbuch gut, einmal sagen wo der Vergleich nicht passt. Musterseite proteinbiosynthese, verständlich ohne #404 (Wiederholung davor). trisomie-21 und praenataldiagnostik vor Veröffentlichen einzeln mit Screenshot-Pfad melden. G-BA-Seite vor dem Schreiben öffnen.
 
 ### Content method
 
