@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gen und Allel
+description: Die Begriffe Gen, Allel, dominant, rezessiv, Genotyp und Phänotyp an einem Beispiel erklären.
+competencies: [gen-und-allel]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage der Stunde
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor stellt Gregor Mendel vor, einen Mönch in Brünn, der um 1860 Erbsen kreuzte. Er legte eine Pflanze mit violetten Blüten neben eine mit weißen. Ihre Nachkommen blühten alle violett. Lena fragt: „Wo ist das Weiß geblieben?“
+
+          Am Ende dieser Seite kannst du die Begriffe **Gen**, **Allel**, **dominant**, **rezessiv**, **Genotyp** und **Phänotyp** an einem Beispiel erklären.
+  - type: section
+    id: erklaerung
+    title: Zwei Kopien, zwei Varianten
+    blocks:
+      - type: section
+        id: allel
+        title: Gen und Allel
+        blocks:
+          - type: text
+            text: |
+              Im Rezeptbuch der Zelle gibt es von jedem Band zwei Ausgaben, eine von der Mutter und eine vom Vater. Darin steht an derselben Stelle dasselbe Rezept, das **Gen**, zum Beispiel das für die Blütenfarbe. Die beiden Ausgaben können aber eine etwas andere Fassung des Rezepts haben. Eine solche Fassung heißt **Allel**.
+
+              Eine Fassung kommt durch eine kleine Veränderung der Basenfolge zustande. Dann liefert das Gen ein etwas anderes Protein. Beim Gen der Blütenfarbe bildet das eine Allel ein Protein, das die Bildung des violetten Farbstoffs anschaltet. Das andere Allel bildet ein Protein, das das nicht kann. Wir schreiben das Allel für Violett **V** und das für Weiß **v**.
+          - type: text
+            text: |
+              Jede Pflanze hat zwei Allele für die Blütenfarbe. Sind beide gleich, ist sie **reinerbig** (VV oder vv). Sind sie verschieden, ist sie **mischerbig** (Vv). Die Allele zusammen heißen **Genotyp**. Wie die Pflanze aussieht, heißt **Phänotyp**.
+
+              Bei Vv arbeitet eine Kopie des Farbstoff-Proteins. Das genügt, damit der Farbstoff entsteht, und die Blüte ist violett. Darum nennt man V **dominant**, es setzt sich durch. Erst bei vv fehlt jedes funktionierende Protein, und die Blüte ist weiß. Darum nennt man v **rezessiv**, es zeigt sich nur, wenn kein V da ist. Dominant heißt nicht häufiger oder besser, sondern nur: Es genügt eine Kopie. Man schreibt dominante Allele mit großem, rezessive mit kleinem Buchstaben.
+          - type: table
+            caption: Genotyp und Phänotyp bei der Blütenfarbe der Erbse
+            header: ["Genotyp", "Phänotyp", "Man sagt"]
+            rowHeaders: true
+            rows:
+              - ["VV", "violett", "reinerbig"]
+              - ["Vv", "violett", "mischerbig"]
+              - ["vv", "weiß", "reinerbig"]
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Begriffe der Vererbung
+        blocks:
+          - type: text
+            text: Ein Gen hat Varianten, die Allele. Jeder Mensch und jede Erbse hat von jedem Gen zwei Allele. Der Genotyp sind die Allele, der Phänotyp ist das Aussehen. Ein dominantes Allel setzt sich schon mit einer Kopie durch, ein rezessives nur, wenn beide Allele rezessiv sind.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: samenform
+        text: Bei Erbsen steht R für das dominante Allel „runde Samen“ und r für das rezessive Allel „runzelige Samen“. Welche Samenform hat eine Pflanze mit dem Genotyp Rr?
+        options:
+          - text: Runzelige Samen, weil ein r da ist.
+            correct: false
+            info: Das rezessive Allel zeigt sich nur, wenn beide Allele rezessiv sind. Hier ist ein R da.
+          - text: Eine Mischform aus rund und runzelig.
+            correct: false
+            info: Bei dominantem Erbgang gibt es keine Mischform. Es setzt sich ein Allel durch.
+          - text: Runde Samen, weil R sich durchsetzt.
+            correct: true
+            info: Genau. Eine Kopie von R reicht. Die Pflanze ist mischerbig und trägt zugleich das Allel r.
+          - text: Das kann man nicht sagen, weil ein Allel das andere auslöscht.
+            correct: false
+            info: Die Allele löschen sich nicht aus. Beide bleiben erhalten, nur eines zeigt sich.
+        explanation: Bei Rr gibt es zwei Allele, ein dominantes und ein rezessives. Das dominante bestimmt den Phänotyp.
+      - type: number
+        id: genotypen-zaehlen
+        text: Ein Gen hat bei der Erbse die zwei Allele R und r. Wie viele verschiedene Genotypen sind möglich?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message: "Zwei ist die Zahl der Allele oder der Phänotypen. Ein Genotyp setzt sich aus zwei Allelen zusammen, und es gibt auch den mischerbigen."
+          - answer: 4
+            message: "Rr und rR sind derselbe Genotyp. Es kommt nur darauf an, welche Allele da sind, nicht auf die Reihenfolge."
+        explanation: Es gibt RR, Rr und rr. Rr und rR sind derselbe Genotyp.
+      - type: multiple-choice
+        id: aussagen-pruefen
+        text: Welche Aussagen über Erbsenpflanzen mit violetten und weißen Blüten sind richtig?
+        options:
+          - text: Eine Pflanze mit weißen Blüten hat den Genotyp vv.
+            correct: true
+            info: Weiß zeigt sich nur, wenn kein V da ist. Der Genotyp ist also vv.
+          - text: Das Allel V ist in der Natur häufiger als v, weil es dominant ist.
+            correct: false
+            info: Dominant sagt nur, dass sich das Allel mit einer Kopie durchsetzt. Wie häufig es ist, ist eine andere Frage.
+          - text: Eine violette Pflanze kann das Allel für Weiß in sich tragen.
+            correct: true
+            info: Bei Vv sieht man nur das Violett. Das Allel v ist aber vorhanden und kann weitergegeben werden.
+          - text: Gen und Allel bedeuten dasselbe.
+            correct: false
+            info: Das Gen ist das Rezept, ein Allel ist eine Fassung davon.
+        explanation: Das Aussehen verrät nicht immer den Genotyp. Eine violette Pflanze kann VV oder Vv sein.
+      - type: single-choice
+        id: halbe-menge
+        text: Eine Pflanze mit Vv bildet nur halb so viel funktionierendes Farbstoff-Protein wie eine mit VV. Trotzdem sind ihre Blüten violett. Wie erklärst du das?
+        options:
+          - text: Das Allel v löscht die Hälfte des Proteins aus, den Rest bildet das Allel V.
+            correct: false
+            info: Allele löschen sich nicht aus. Jedes Allel bildet sein eigenes Protein.
+          - text: Auch die halbe Menge Protein reicht aus, damit der Farbstoff entsteht.
+            correct: true
+            info: Genau. Darum zeigt sich bei Vv der Phänotyp von V.
+          - text: Bei Vv entsteht der Farbstoff ohne Protein, denn die Blüte braucht nur ein V.
+            correct: false
+            info: Ohne funktionierendes Protein gibt es keinen Farbstoff, wie die Pflanze vv zeigt.
+          - text: Das Allel v wird bei der Befruchtung in V umgewandelt.
+            correct: false
+            info: Allele bleiben unverändert und werden so weitergegeben.
+        explanation: Eine funktionierende Kopie des Gens genügt. Darum ist V dominant.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: Auf der nächsten Seite sagst du mit dem Kreuzungsquadrat voraus, wie Allele bei den Nachkommen zusammenkommen.

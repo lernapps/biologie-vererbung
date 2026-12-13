@@ -238,8 +238,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, das Muster gilt. Änderungen vor dem Weiterbauen: (1) Seite teilen in 'Vom Gen zur mRNA' und 'Vom Code zum Protein', beide proteinbiosynthese, je unter ca. 600 Wörtern mit eigenen Übungen. (2) Aufgabe in der Komponente mit Stoppcodon. (3) Zoom-Leiste nm aus lernapps/biologie-immunsystem work übernehmen, Herkunft nennen. Nach der Teilung Fachprüfer nur über die Übungen beider Seiten, dann weiter.
 - [x] Seite (Kap. 1): Genwirkkette Gen → Enzym → Merkmal an OCA1/PKU, dominant/rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
-- [ ] Seite (Kap. 1): Insulin-Weg (Plasmid, Schere, Kleber, Bakterium), Zeitleiste/Kette, Bewerten am erfundenen Fall (Fakt oder Wertung, eigenes Urteil).
-- [ ] Seite genwirkkette (Kapitel 1, ersetzt die versehentlich abgehakte Aufgabe): Gen, Enzym, Merkmal an OCA1 und PKU, dominant und rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
+- [x] Seite (Kap. 1): Insulin-Weg (Plasmid, Schere, Kleber, Bakterium), Zeitleiste/Kette, Bewerten am erfundenen Fall (Fakt oder Wertung, eigenes Urteil).
+- [x] Seite genwirkkette (Kapitel 1, ersetzt die versehentlich abgehakte Aufgabe): Gen, Enzym, Merkmal an OCA1 und PKU, dominant und rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
 - [ ] Kapitel 2 : Sammel-Wiederholung (Meiose) und Seite (Begriffe am neuen Beispiel, Rezept-Analogie).
 - [ ] Seite (Kap. 2): Komponente Kreuzungsquadrat zum Ausfüllen mit Fehlererklärung, generated Zahlenaufgaben, Mendel-Daten, Test-/Rückkreuzung kurz.
 - [ ] Seite (Kap. 2): Stammbaum-Symbole, Kriterien, erfundene Familien als Rätsel (autosomal dominant/rezessiv, X-rezessiv).

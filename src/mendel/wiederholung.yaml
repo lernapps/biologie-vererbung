@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Die Meiose kurz wiederholt, bevor es um Allele und Erbgänge geht.
+recap: [biologie/meiose]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Wenn nicht, lies die kurze Erinnerung.
+
+      **Meiose.** Ich kann das Prinzip der Meiose beschreiben und erklären, warum Keimzellen einen einfachen Chromosomensatz haben und Geschwister verschieden sind. Körperzellen haben zwei Chromosomensätze, einen von der Mutter und einen vom Vater. Bei der Meiose entstehen Keimzellen mit nur einem Satz. Welches Chromosom eines Paares in eine Keimzelle kommt, entscheidet der Zufall. Bei der Befruchtung verschmelzen zwei Keimzellen, und das Kind hat wieder zwei Sätze. Darum sind Geschwister verschieden.
+  - type: self-test
+    question: Wie viele Chromosomensätze hat eine Keimzelle des Menschen?
+    options:
+      - text: Einen, denn bei der Meiose wird der Satz halbiert.
+        correct: true
+        info: Erst bei der Befruchtung kommen zwei Sätze zusammen.
+      - text: Zwei, denn Keimzellen sind wie andere Körperzellen.
+        correct: false
+        info: Dann hätte das Kind nach der Befruchtung vier Sätze.
+      - text: Drei, denn zur Befruchtung kommt noch ein Satz dazu.
+        correct: false
+        info: Die Befruchtung verbindet zwei Keimzellen mit je einem Satz.
+    right: Richtig.
+    wrong: Lies die Erinnerung noch einmal.
