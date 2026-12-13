@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Herr Okafor zeigt einen Stammbaum einer erfundenen Familie. Zwei Eltern haben beide helle Haut und dunkle Haare, ihr Kind hat Albinismus (OCA1). Mia fragt: „Wie kann das sein, wenn beide Eltern das Merkmal nicht haben?“
+          Herr Okafor zeigt einen Stammbaum einer erfundenen Familie. Zwei Eltern haben eine normale Haut- und Haarfarbe, ihr Kind hat Albinismus (OCA1). Mia fragt: „Wie kann das sein, wenn beide Eltern das Merkmal nicht haben?“
 
           Am Ende dieser Seite kannst du einen **Familienstammbaum** mit einem eindeutigen Erbgang auswerten.
   - type: section
@@ -36,11 +36,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du fragst zuerst: Haben gesunde Eltern betroffene Kinder? Und: Sind Männer und Frauen etwa gleich oft betroffen?
+              Du fragst zuerst: Haben gesunde Eltern betroffene Kinder? Und: Sind Männer und Frauen etwa gleich oft betroffen? Die Merkmale unten sind Hinweise, keine Beweise. Bei wenigen Personen passt oft mehr als ein Erbgang, dann wählt man den wahrscheinlichsten.
 
               **Autosomal rezessiv.** Gesunde Eltern können ein betroffenes Kind haben. Beide Eltern sind dann mischerbig (Aa) und tragen das Allel, ohne es zu zeigen. Das Merkmal kann eine Generation überspringen. Albinismus OCA1 ist so vererbt. Ein Kind zweier Mischerbiger ist mit 25 % Wahrscheinlichkeit betroffen (aa).
 
-              **Autosomal dominant.** Jedes betroffene Kind hat mindestens ein betroffenes Elternteil. Das Merkmal tritt meist in jeder Generation auf. Gesunde Eltern (aa) haben nur gesunde Kinder. Bei Aa × aa ist ein Kind mit 50 % Wahrscheinlichkeit betroffen.
+              **Autosomal dominant.** Hier steht A für das Allel, das das Merkmal bewirkt. Jedes betroffene Kind hat mindestens ein betroffenes Elternteil. Das Merkmal tritt meist in jeder Generation auf. Gesunde Eltern (aa) haben nur gesunde Kinder. Zwei betroffene mischerbige Eltern (Aa) können aber auch ein gesundes Kind (aa) haben. Bei Aa × aa ist ein Kind mit 50 % Wahrscheinlichkeit betroffen.
 
               **X-chromosomal rezessiv.** Betroffen sind fast nur Männer. Ein Mann hat nur ein X-Chromosom und bekommt es von der Mutter. Hat dieses X ein verändertes Allel, zeigt es sich sofort, denn es gibt kein zweites X, das es ausgleicht. Frauen haben zwei X und brauchen zwei veränderte Allele. Darum sind sie meist gesunde **Überträgerinnen**. Die Rot-Grün-Schwäche ist so vererbt. Etwa 9 von 100 Männern sind betroffen, aber nur etwa 8 von 1000 Frauen.
   - type: section

@@ -111,15 +111,15 @@ blocks:
           - "Von vier Feldern sind drei violett, also drei Viertel von {{n}}: {{answer}}."
       - type: number
         id: mendel-verhaeltnis
-        text: "Mendel zählte bei den Samenfarben 6022 gelbe und 2001 grüne Erbsen. Wie viele gelbe kommen auf eine grüne? Runde auf eine Dezimale."
-        answer: 3
-        tolerance: 0.05
+        text: "Mendel zählte bei der Blütenfarbe 929 Pflanzen der F2. Nach der Spaltungsregel 3 zu 1 sind darunter im Durchschnitt wie viele weiße? Runde auf eine ganze Zahl."
+        answer: 232
+        tolerance: 1
         mistakes:
-          - answer: 0.3
-            message: "Du hast grün durch gelb geteilt. Gesucht ist, wie viele gelbe auf eine grüne kommen, also gelb durch grün."
-          - answer: 4
-            message: "Das ist die Zahl der Felder im Kreuzungsquadrat. Gesucht ist das Verhältnis der gezählten Erbsen."
-        explanation: 6022 geteilt durch 2001 ergibt etwa 3,0. Das passt zum Verhältnis 3 zu 1, das die Spaltungsregel vorhersagt.
+          - answer: 697
+            message: "697 sind etwa drei Viertel, also die violetten. Gesucht sind die weißen."
+          - answer: 465
+            message: "Das wäre die Hälfte. Bei 3 zu 1 ist ein Viertel der Pflanzen weiß."
+        explanation: Ein Viertel von 929 ist etwa 232. Mendel zählte 224 weiße, also wenig weniger, was zum Durchschnitt passt.
       - type: single-choice
         id: vier-kinder
         text: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Frau Leitner sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
