@@ -93,16 +93,16 @@ blocks:
         id: braune-eltern
         text: "Zwei braune Mäuse bekommen ein weißes Junges, dessen Albinismus durch das TYR-Gen entsteht. Wie ist das auf Protein-Ebene zu erklären?"
         options:
-          - text: Beide Eltern hatten wenig Tyrosinase und gaben das Enzym weiter.
+          - text: Beide Eltern hatten wenig Tyrosinase im Körper und gaben dieses Enzym an das Junge weiter.
             correct: false
             info: Enzyme werden nicht vererbt. Vererbt werden die Allele, nach denen jede Zelle das Enzym neu baut.
-          - text: Ein Elternteil hat das Junge mit seinem Albinismus angesteckt.
+          - text: Ein Elternteil hat das Junge mit seinem Albinismus angesteckt, auch wenn es selbst braun ist.
             correct: false
             info: Albinismus ist erblich und steckt nicht an. Außerdem sind beide Eltern braun.
-          - text: Das Junge bekam von beiden Eltern je ein verändertes Allel, die Eltern hatten daneben noch ein funktionierendes.
+          - text: Es erbte von beiden Eltern je ein verändertes Allel, die Eltern hatten noch ein funktionierendes.
             correct: true
             info: Genau. Jedes Elternteil bildete mit seinem funktionierenden Allel genug Enzym und war braun. Das Junge hat kein funktionierendes Allel.
-          - text: Die Eltern hatten genau je ein Allel für Weiß und Braun, das Weiße setzte sich durch.
+          - text: Die Eltern hatten je ein Allel für Weiß und eines für Braun, und das weiße setzte sich beim Jungen durch.
             correct: false
             info: Dann wären die Eltern selbst weiß. Das veränderte Allel ist rezessiv und zeigt sich nur, wenn kein funktionierendes da ist.
         explanation: Ein funktionierendes Allel reicht für genug Enzym. Das Merkmal Albinismus zeigt sich nur, wenn beide Allele verändert sind.
@@ -113,7 +113,7 @@ blocks:
           - text: Das Kind nimmt zu viel Phenylalanin auf, weil es mehr trinkt als andere.
             correct: false
             info: Die Menge der Nahrung ist nicht die Ursache. Ein gesundes Kind setzt dieselbe Menge um.
-          - text: Das Enzym fehlt in funktionierender Form, darum wird Phenylalanin nicht umgesetzt.
+          - text: Das Enzym arbeitet nicht, darum wird Phenylalanin nicht umgesetzt.
             correct: true
             info: Genau. Mit zwei veränderten Allelen gibt es keine funktionierende Phenylalaninhydroxylase.
           - text: Die Zellen bilden aus Tyrosin neues Phenylalanin und überfüllen das Blut.

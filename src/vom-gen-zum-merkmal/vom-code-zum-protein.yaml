@@ -135,16 +135,16 @@ blocks:
         id: ribosom-blockiert
         text: "Ein Forschungsteam misst in einer Zellkultur nach einer Stunde Gift. Die Menge an neuer mRNA steigt weiter, die Menge an neuem Protein bleibt gleich. Welcher Schritt ist gestört?"
         options:
-          - text: Die Transkription, weil keine neue mRNA mehr entsteht.
+          - text: Die Transkription, weil in der Kultur keine neue mRNA mehr entsteht.
             correct: false
             info: Die mRNA-Menge steigt aber weiter. Die Transkription läuft also.
           - text: Die Translation, weil die mRNA da ist, aber nicht abgelesen wird.
             correct: true
             info: Genau. Das Ribosom liest die mRNA nicht in Protein um.
-          - text: Beide Schritte, weil neues Protein ausbleibt.
+          - text: Beide Schritte sind gestört, weil neues Protein ausbleibt und nichts mehr entsteht.
             correct: false
             info: Wären beide gestört, stiege auch die mRNA nicht weiter.
-          - text: Keiner, weil die Zelle Protein auch ohne mRNA bilden kann.
+          - text: Keiner der Schritte, weil die Zelle Protein auch ohne mRNA bilden kann.
             correct: false
             info: Ohne mRNA gibt es kein Rezept, und die Zelle baut kein Protein.
         explanation: Die Proteinbiosynthese hat zwei Schritte an zwei Orten. Die Messwerte zeigen, welcher davon gestört ist.

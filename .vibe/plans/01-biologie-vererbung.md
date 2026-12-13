@@ -247,7 +247,7 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 - [x] Seite familienstammbaum (Kapitel 2, nachgetragen): Symbole, Kriterien, erfundene Familien, Komponenten StammbaumAnsicht und StammbaumAufgabe.
 - [x] Seite (Kap. 3): Meiose-Fehler Schritt für Schritt, Folgen sachlich, Stimmen von Menschen mit Down-Syndrom (Quelle), Sprache nach Orchestrator.
 - [x] Seite (Kap. 3): Methoden (invasiv, nicht-invasiv), Möglichkeiten und Grenzen, Recht auf Nichtwissen, Beratung, Bewerten am erfundenen Fall; vorher G-BA-Seite öffnen.
-- [ ] Selbsteinschätzung je Kapitel (), Medienübersicht, Glossar, README, LICENSE (Oliver Jägle), LICENSE-CONTENT.md.
+- [x] Selbsteinschätzung je Kapitel (), Medienübersicht, Glossar, README, LICENSE (Oliver Jägle), LICENSE-CONTENT.md.
 - [ ] Prüfer: Lernende () und Fachprüfer () über die ganze App mit den Fragen aus Nachtrag 4 und 7, Funde im PR; Property-Skript über alle Antworten.
 <!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

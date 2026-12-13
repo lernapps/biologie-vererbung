@@ -99,12 +99,12 @@ blocks:
           - text: Ja, das Kind hat die Trisomie von einem Elternteil geerbt, der sie auch hatte.
             correct: false
             info: Bei der freien Trisomie ist es zufällig bei der Keimzelle entstanden und wurde nicht vererbt.
-          - text: Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle.
-            correct: true
-            info: Genau. Niemand hat sie verursacht. Mit dem Alter der Mutter wird sie wahrscheinlicher, aber sie kommt in jedem Alter vor.
           - text: Nein, sie kommt nur bei Müttern über 35 vor, also war es nicht zu verhindern.
             correct: false
             info: Sie kommt auch bei jüngeren Müttern vor. Das Alter erhöht nur die Wahrscheinlichkeit.
+          - text: Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle.
+            correct: true
+            info: Genau. Niemand hat sie verursacht. Mit dem Alter der Mutter wird sie wahrscheinlicher, aber sie kommt in jedem Alter vor.
         explanation: Die Nichttrennung ist ein Zufallsereignis. Schuld gibt es nicht.
       - type: multiple-choice
         id: sicher-oder-nicht

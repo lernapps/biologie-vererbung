@@ -118,7 +118,7 @@ blocks:
           - text: „Ich stimme dafür, weil die Wissenschaft längst bewiesen hat, dass nichts passieren kann.“
             correct: false
             info: Das wird als Fakt behauptet, ist aber nicht belegt. Kritiker nennen unklare Langzeitfolgen, und die Quellen sagen das nicht anders.
-          - text: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig sein will.“
+          - text: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“
             correct: true
             info: Das Fakt, dass Langzeitfolgen unklar sind, wird von den Quellen genannt, und die Wertung, Vorsicht, steht offen dabei. Mit einer anderen Wertung käme man zu einem anderen Urteil.
         explanation: Ein guter Grund trennt Fakt und Wertung. Die Fakten kann man nachprüfen, die Wertung bleibt die eigene.

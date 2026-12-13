@@ -76,13 +76,13 @@ blocks:
         id: positiver-test
         text: Ein NIPT bei Frau Aydin ist auffällig für Trisomie 21. Wie geht man mit diesem Ergebnis um?
         options:
-          - text: Das Kind hat Trisomie 21, denn der Test ist ein sicherer Beweis.
+          - text: Das Kind hat Trisomie 21, denn der Test liefert einen sicheren Beweis dafür.
             correct: false
             info: Der Test gibt eine Wahrscheinlichkeit an. Ein sicherer Befund ist er nicht.
-          - text: Der Test hat sich geirrt, denn ein Bluttest kann nichts zeigen.
+          - text: Der Test hat sich geirrt, denn ein Bluttest der Mutter kann nichts über das Kind zeigen.
             correct: false
             info: Der Test kann Trisomien mit hoher Wahrscheinlichkeit erkennen. Er liefert aber keine Gewissheit.
-          - text: Es ist eine Wahrscheinlichkeit, zur Absicherung wird eine Fruchtwasseruntersuchung empfohlen.
+          - text: Eine Wahrscheinlichkeit, zur Absicherung empfiehlt man eine Fruchtwasseruntersuchung.
             correct: true
             info: So beschreibt es der G-BA. Erst die Untersuchung der Zellen des Kindes sichert den Befund.
           - text: Man wartet ab, denn nur eine Untersuchung nach der Geburt zeigt die Wahrheit.
