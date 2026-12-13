@@ -55,7 +55,7 @@ Ein Bakterium hat keinen Zellkern. Seine DNA liegt als Ring im Zellplasma, dazu 
 
 Zum Zerschneiden der DNA dient ein **Restriktionsenzym**, die „Schere“. Es schneidet an einer bestimmten kurzen Basenfolge, zum Beispiel EcoRI an GAATTC, und lässt an den Schnittstellen überstehende Enden zurück, die „klebrigen Enden“. Weil dasselbe Enzym an jeder passenden Stelle schneidet, passen die Enden des Plasmids und des Gens zusammen. Zum Zusammenfügen dient die **Ligase**, der „Kleber“. Sie verbindet die Enden wieder zu einem geschlossenen Ring.
 
-Das neue Plasmid kommt in ein Bakterium. Dieses liest das fremde Gen ab und baut das Protein, denn der genetische Code gilt fast überall gleich. Die Bakterien vermehren sich in kurzer Zeit zu Milliarden, und jedes bildet das Protein.
+Das ist vereinfacht dargestellt: In der Praxis verwendet man eine Form des Gens, die Bakterien lesen können. Das neue Plasmid kommt in ein Bakterium. Dieses liest das fremde Gen ab und baut das Protein, denn der genetische Code gilt fast überall gleich. Die Bakterien vermehren sich in kurzer Zeit zu Milliarden, und jedes bildet das Protein.
 
 Nicht jedes Bakterium nimmt das Plasmid auf. Darum trägt das Plasmid zusätzlich ein **Resistenzgen** gegen ein Antibiotikum. Gibt man die Bakterien auf einen Nährboden mit diesem Antibiotikum, wachsen nur die, die ein Plasmid haben. Manche Plasmide schließen sich aber auch ohne das fremde Gen wieder. Ob das Gen im Plasmid steckt, muss man darum noch gesondert prüfen.
 
@@ -128,13 +128,13 @@ Im nächsten Kapitel geht es um Regeln der Vererbung: Wie wird ein Merkmal von d
 
 ### Aufgabe tragfaehiger-grund
 
-- Aufgabe: Mia und Karim stimmen unterschiedlich ab. Welcher Grund ist am besten, weil er auf einem überprüfbaren Fakt beruht und die Wertung offenlegt?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Mia und Karim stimmen unterschiedlich ab. Welche der Begründungen beruhen auf einem überprüfbaren Fakt und legen ihre Wertung offen, egal ob sie dafür oder dagegen sprechen?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich stimme dafür, weil Landwirte weniger spritzen müssen, und das ist mir wichtig.“ – Dass weniger gespritzt werden muss, ist nicht belegt. In den Fakten steht nur, dass Bt-Präparate auch im Ökolandbau gespritzt werden.
+  - ✓ „Ich stimme dafür, weil das Protein nach der Quelle nur auf bestimmte Schmetterlingslarven wirkt und mir ein gezielter Schutz wichtig ist.“ – Das Fakt steht in der Quelle (transGEN, 2015), die Wertung ist offen genannt.
   - ✗ „Ich stimme dagegen, weil Pollen sich ausbreiten und man das nicht zurückholen kann.“ – Dass sich Pollen ausbreiten, nennen die Kritiker. „Nicht zurückholen“ ist eine Wertung, die als Fakt auftritt.
-  - ✗ „Ich stimme dafür, weil die Wissenschaft längst bewiesen hat, dass nichts passieren kann.“ – Das wird als Fakt behauptet, ist aber nicht belegt. Kritiker nennen unklare Langzeitfolgen, und die Quellen sagen das nicht anders.
-  - ✓ „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“ – Das Fakt, dass Langzeitfolgen unklar sind, wird von den Quellen genannt, und die Wertung, Vorsicht, steht offen dabei. Mit einer anderen Wertung käme man zu einem anderen Urteil.
-- Lösung: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“
+  - ✗ „Ich stimme dafür, weil die Wissenschaft längst bewiesen hat, dass nichts passieren kann.“ – Das wird als Fakt behauptet, ist aber nicht belegt. Kritiker nennen unklare Langzeitfolgen.
+  - ✓ „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“ – Dass Langzeitfolgen unklar sind, nennen Kritiker in den Quellen (Klexikon, 2024). Die Vorsicht ist die offen genannte Wertung.
+- Lösung: „Ich stimme dafür, weil das Protein nach der Quelle nur auf bestimmte Schmetterlingslarven wirkt und mir ein gezielter Schutz wichtig ist.“; „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“
 - Erklärung: Ein guter Grund trennt Fakt und Wertung. Die Fakten kann man nachprüfen, die Wertung bleibt die eigene.
 - Link: [../?via=tutor#tragfaehiger-grund](../?via=tutor#tragfaehiger-grund)

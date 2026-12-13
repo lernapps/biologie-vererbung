@@ -151,13 +151,13 @@ Nr. | n | Lösung | F1 | F2
 
 ### Aufgabe mendel-verhaeltnis
 
-- Aufgabe: Mendel zählte bei den Samenfarben 6022 gelbe und 2001 grüne Erbsen. Wie viele gelbe kommen auf eine grüne? Runde auf eine Dezimale.
+- Aufgabe: Mendel zählte bei der Blütenfarbe 929 Pflanzen der F2. Nach der Spaltungsregel 3 zu 1 sind darunter im Durchschnitt wie viele weiße? Runde auf eine ganze Zahl.
 - Antwortformat: eine Zahl eintippen
-- Lösung: 3 (erlaubte Abweichung: 0,05)
-- Erklärung: 6022 geteilt durch 2001 ergibt etwa 3,0. Das passt zum Verhältnis 3 zu 1, das die Spaltungsregel vorhersagt.
+- Lösung: 232 (erlaubte Abweichung: 1)
+- Erklärung: Ein Viertel von 929 ist etwa 232. Mendel zählte 224 weiße, also wenig weniger, was zum Durchschnitt passt.
 - Typische Fehler und was die App sagt:
-  - 0.3: Du hast grün durch gelb geteilt. Gesucht ist, wie viele gelbe auf eine grüne kommen, also gelb durch grün.
-  - 4: Das ist die Zahl der Felder im Kreuzungsquadrat. Gesucht ist das Verhältnis der gezählten Erbsen.
+  - 697: 697 sind etwa drei Viertel, also die violetten. Gesucht sind die weißen.
+  - 465: Das wäre die Hälfte. Bei 3 zu 1 ist ein Viertel der Pflanzen weiß.
 - Link: [../?via=tutor#mendel-verhaeltnis](../?via=tutor#mendel-verhaeltnis)
 
 ### Aufgabe vier-kinder

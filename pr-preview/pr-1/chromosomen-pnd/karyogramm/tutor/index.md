@@ -53,7 +53,7 @@ Am Ende dieser Seite kannst du in einem **Karyogramm** des Menschen die Chromoso
 
 In einer Zelle, die sich nicht teilt, liegt die DNA lang gestreckt im Kern, und man sieht keine einzelnen Chromosomen. Vor der Teilung packt sich die DNA eng zusammen, und jedes Chromosom wird als Stäbchen sichtbar. Darum werden für ein Karyogramm Zellen genommen, die kurz vor der Teilung stehen. Man fotografiert ihre Chromosomen unter dem Mikroskop und schneidet sie aus.
 
-Dann werden sie geordnet. Zwei Chromosomen eines Paares sehen gleich aus: Sie sind gleich lang und haben das Zentromer an derselben Stelle. Man ordnet sie nach **Größe**, nach der **Lage des Zentromers** und nach dem Bandenmuster, das beim Anfärben entsteht. Das größte Paar bekommt die Nummer 1, das kleinste die Nummer 22.
+Dann werden sie geordnet. Zwei Chromosomen eines Paares sehen gleich aus: Sie sind gleich lang und haben das Zentromer an derselben Stelle. Man ordnet sie nach **Größe**, nach der **Lage des Zentromers** und nach dem Bandenmuster, das beim Anfärben entsteht. Das größte Paar bekommt die Nummer 1, die Nummern gehen grob von groß nach klein bis 22. Das **Zentromer** ist die Einschnürung, an der die zwei Chromatiden zusammenhängen. Es sitzt bei jedem Chromosom an einer anderen Stelle, darum hilft es beim Ordnen.
 
 Interaktiv: Ein schematisches Karyogramm eines Menschen. Die Chromosomen stehen als Stäbchen, nach Nummern 1 bis 22 geordnet, jede Nummer mit zwei gleichen Stäbchen. Am Ende stehen die Geschlechtschromosomen, bei einem Mann ein X und ein Y, bei einer Frau zwei X. Insgesamt sind es 46 Chromosomen.
 
