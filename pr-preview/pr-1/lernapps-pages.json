@@ -26,6 +26,20 @@
       "competencies": [
         "proteinbiosynthese"
       ]
+    },
+    {
+      "path": "vom-gen-zum-merkmal/genwirkkette/",
+      "title": "Vom Protein zum Merkmal",
+      "competencies": [
+        "vom-gen-zum-merkmal"
+      ]
+    },
+    {
+      "path": "vom-gen-zum-merkmal/gentechnik/",
+      "title": "Gentechnik",
+      "competencies": [
+        "gentechnik"
+      ]
     }
   ]
 }

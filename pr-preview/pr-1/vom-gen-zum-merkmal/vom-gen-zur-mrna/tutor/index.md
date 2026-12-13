@@ -61,9 +61,9 @@ Bild: Eine Größenleiste mit vier Stufen, von links nach rechts Zentimeter, Mil
 
 In Zellen mit **Zellkern** liegt die DNA im Kern. Sie ist sehr lang, und es gibt nur zwei Sätze davon pro Zelle, einen von der Mutter und einen vom Vater. Darum schützt sie eine doppelte Hülle mit winzigen Löchern, den **Kernporen**. Die DNA selbst ist viel zu lang für eine Kernpore und bleibt im Kern. Die Pore ist ein Tor mit Kontrolle: Kurze Stoffe werden mit Hilfsproteinen hinausgebracht.
 
-Ein **Gen** ist ein Abschnitt der DNA mit dem Bauplan für ein Protein. Braucht die Zelle das Protein, öffnet ein Enzym die DNA am Gen, die **RNA-Polymerase**. Am Anfang jedes Gens liegt ein Startsignal in der DNA, am Ende ein Endsignal. Die Polymerase erkennt beide, darum kopiert sie genau ein Gen. Sie fährt an einem der beiden Stränge entlang, dem **Matrizenstrang**, und baut daneben Baustein für Baustein eine neue Kette, die **mRNA** (englisch „messenger“, Bote). Dieser Schritt heißt **Transkription**.
+Ein **Gen** ist ein Abschnitt der DNA mit dem Bauplan für ein Protein. Braucht die Zelle das Protein, öffnet ein Enzym die DNA am Gen, die **RNA-Polymerase**. Am Anfang jedes Gens liegt ein Startsignal in der DNA, am Ende ein Endsignal. Die Polymerase erkennt beide, darum kopiert sie genau ein Gen. Sie fährt an einem der beiden Stränge entlang, dem **Matrizenstrang**. Er dient als Vorlage, an ihm werden die Bausteine gepaart. Der andere Strang würde eine andere Kopie liefern, die nicht zum Rezept passt. Daneben baut sie Baustein für Baustein eine neue Kette, die **mRNA** (englisch „messenger“, Bote). Dieser Schritt heißt **Transkription**.
 
-Für die Paarung gilt: Zu A kommt U, zu T kommt A, zu G kommt C, zu C kommt G. In der RNA steht **U (Uracil)** statt T. Die mRNA ist ein einzelner Strang und enthält nur ein Gen. Weil sie so kurz ist, passt sie durch die Kernpore, und das Original bleibt sicher im Kern. Die DNA bleibt unverändert. Die mRNA ist eine Arbeitskopie und wird nach einiger Zeit wieder abgebaut.
+Für die Paarung gilt: Zu A kommt U, zu T kommt A, zu G kommt C, zu C kommt G. In der RNA steht **U (Uracil)** statt T. Die mRNA ist ein einzelner Strang und enthält nur ein Gen. Weil sie so kurz ist, passt sie durch die Kernpore ins **Zellplasma**, das flüssige Innere der Zelle außerhalb des Kerns. Dort liest ein **Ribosom** sie und baut das Protein, mehr dazu auf der nächsten Seite. Das Original bleibt sicher im Kern. Die DNA bleibt unverändert. Die mRNA ist eine Arbeitskopie und wird nach einiger Zeit wieder abgebaut.
 
 Bild: Ein DNA-Doppelstrang liegt waagerecht, in der Mitte ist er aufgetrennt. Marker 1 steht am Doppelstrang links, Marker 2 am unteren Einzelstrang, dem Matrizenstrang. Marker 3 sitzt auf der gelben RNA-Polymerase, die auf dem Matrizenstrang nach rechts fährt. Marker 4 steht am mRNA-Strang, der hinter der Polymerase nach links unten wegläuft. Die DNA bleibt als Doppelstrang erhalten. Bildunterschrift: Transkription. Die Basen haben Farbe und Form: A orange mit Kreis, T blau mit Quadrat, G grün mit Raute, C violett mit Dreieck. In der mRNA steht statt T das U, blau mit Quadrat und Querstrich. Beschriftungen: 1 DNA-Doppelstrang, 2 Matrizenstrang, 3 RNA-Polymerase, 4 mRNA
 
@@ -83,7 +83,7 @@ Im Zellkern kopiert die RNA-Polymerase ein Gen vom Matrizenstrang in eine mRNA. 
 
 - Aufgabe `paarung-matrize` (unten)
 
-- Aufgabe `mias-satz` (unten)
+- Aufgabe `mias-fehler` (unten)
 
 - Aufgabe `zelle-ohne-kern` (unten)
 
@@ -106,29 +106,29 @@ Auf der nächsten Seite folgt der zweite Schritt. Das Ribosom liest die mRNA und
 - Erklärung: Die mRNA wird an der Matrize gepaart. Sie hat die passenden Gegenbausteine, nicht dieselben.
 - Link: [../?via=tutor#paarung-matrize](../?via=tutor#paarung-matrize)
 
-### Aufgabe mias-satz
+### Aufgabe mias-fehler
 
-- Aufgabe: Mia schreibt: „Die RNA-Polymerase öffnet im Zellkern die DNA, liest beide Stränge gleichzeitig und baut die mRNA mit T statt U.“ Welche Teile des Satzes sind falsch?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Zum Matrizenstrang ATG schreibt Mia die mRNA TAC. Welcher Fehler steckt darin?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Polymerase öffnet die DNA im Zellkern. – Das stimmt. Die Transkription läuft im Zellkern.
-  - ✓ Die Polymerase liest beide Stränge gleichzeitig. – Sie liest nur den Matrizenstrang. Dort ist das Gen abzulesen.
-  - ✓ Die mRNA enthält T statt U. – In der RNA steht U statt T.
-  - ✗ Die Polymerase baut eine mRNA. – Das stimmt. Die mRNA ist die Kopie des Gens.
-- Lösung: Die Polymerase liest beide Stränge gleichzeitig.; Die mRNA enthält T statt U.
-- Erklärung: Die Polymerase liest einen Strang und baut daraus eine mRNA mit U.
-- Link: [../?via=tutor#mias-satz](../?via=tutor#mias-satz)
+  - ✗ Sie hat die Matrize abgeschrieben, statt sie zu paaren. – Abgeschrieben wäre es AUG oder ATG. TAC ist aber gepaart, denn zu A kommt U, zu T kommt A, zu G kommt C.
+  - ✗ Sie hat von hinten gelesen und dann gepaart. – Von hinten gepaart ergäbe CAU. Mias Folge TAC hat die richtigen Gegenbausteine, nur nicht alle.
+  - ✗ Es steckt kein Fehler darin, denn TAC ist die mRNA. – Zu A gehört in der mRNA U, nicht T. Die richtige mRNA ist UAC.
+  - ✓ Sie hat richtig gepaart, aber T statt U geschrieben. – Genau. UAC wäre richtig, in der RNA steht U an der Stelle von T.
+- Lösung: Sie hat richtig gepaart, aber T statt U geschrieben.
+- Erklärung: Die Paarung ist A–U, T–A, G–C, C–G. In der mRNA gibt es kein T.
+- Link: [../?via=tutor#mias-fehler](../?via=tutor#mias-fehler)
 
 ### Aufgabe zelle-ohne-kern
 
 - Aufgabe: Ein Forscher entfernt aus einer Zelle den Zellkern. Die Zelle baut noch einige Stunden Protein, dann nicht mehr. Welche Erklärung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die DNA liegt auch im Zellplasma und wird dort bald aufgebraucht. – Die DNA liegt nur im Zellkern, und beim Ablesen wird sie nicht aufgebraucht.
-  - ✗ Die tRNA ersetzt die mRNA und bringt das Rezept zum Ribosom. – Die tRNA bringt Aminosäuren, nicht das Rezept. Das Rezept trägt die mRNA.
-  - ✓ Die schon vorhandene mRNA wird noch abgelesen, aber neue entsteht nicht mehr. – Genau. Ohne Kern fehlt die Polymerase am Gen, und die alte mRNA wird nach einiger Zeit abgebaut.
-  - ✗ Die Ribosomen speichern selbst Rezepte und kochen damit eine Weile weiter. – Ribosomen speichern kein Rezept. Sie lesen die mRNA, die ihnen vorliegt.
-- Lösung: Die schon vorhandene mRNA wird noch abgelesen, aber neue entsteht nicht mehr.
+  - ✗ Die DNA liegt auch im Zellplasma und wird dort bald aufgebraucht. – Die DNA der Zelle liegt im Kern, und beim Ablesen wird sie nicht aufgebraucht.
+  - ✗ Die Ribosomen haben eine Kopie der DNA gespeichert und lesen die weiter. – Ribosomen speichern kein Rezept. Sie lesen die mRNA, die ihnen vorliegt.
+  - ✗ Die Zelle bildet auch ohne Kern neue mRNA, nur sehr viel langsamer. – Neue mRNA entsteht nur im Kern, durch die RNA-Polymerase am Gen.
+  - ✓ Die vorhandene mRNA wird noch abgelesen, neue entsteht nicht mehr. – Genau. Ohne Kern fehlt die Polymerase am Gen, und die alte mRNA wird nach einiger Zeit abgebaut.
+- Lösung: Die vorhandene mRNA wird noch abgelesen, neue entsteht nicht mehr.
 - Erklärung: Das Rezept steckt in der kurzlebigen mRNA. Sobald sie abgebaut ist und keine neue entsteht, endet die Proteinherstellung.
 - Link: [../?via=tutor#zelle-ohne-kern](../?via=tutor#zelle-ohne-kern)
 
@@ -136,6 +136,6 @@ Auf der nächsten Seite folgt der zweite Schritt. Das Ribosom liest die mRNA und
 
 - Aufgabe: Ordne jedem Teil die Aufgabe zu, die es bei der Transkription hat.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kernpore – lässt die mRNA kontrolliert hinaus und die DNA nicht; RNA-Polymerase – baut die mRNA am Matrizenstrang; Matrizenstrang – gibt die Vorlage für die Paarung; mRNA – trägt das Rezept ins Zellplasma
+- Lösung: Kernpore – lässt die mRNA kontrolliert hinaus und die DNA nicht; RNA-Polymerase – öffnet die DNA und baut daraus die Kopie; Matrizenstrang – dient als Vorlage für die Paarung; mRNA – bringt das Rezept in das Zellplasma
 - Erklärung: Jedes Teil hat seine Aufgabe, und aus seinem Bau folgt sie. Die Kernpore ist ein Tor, die Polymerase ein Enzym, der Matrizenstrang die Vorlage und die mRNA der Zettel.
 - Link: [../?via=tutor#teil-aufgabe](../?via=tutor#teil-aufgabe)
