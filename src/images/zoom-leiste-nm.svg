@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- © 2026 Oliver Jägle, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de -->
-<!-- abgeleitet von zoom-leiste-um.svg (biologie-zelle), © 2026 Oliver Jägle, CC BY-SA 4.0: nm-Stufe aktiv, µm-Stufe blass -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120">
+<!-- © 2026 Oliver Jägle, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de. Abgeleitet von zoom-leiste-um.svg aus biologie-zelle (#403): Stufe nm aktiv, Stufe µm abgeblendet. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" role="img">
+  <title>Größenleiste: Zentimeter, Millimeter, Mikrometer, Nanometer; die Stufe Nanometer ist hervorgehoben.</title>
   <g id="stufe-cm" opacity="0.45">
     <rect x="20" y="54" width="150" height="30" rx="6" fill="#B85400" stroke="#FFFFFF" stroke-width="2.5"/>
     <path d="M57.5 80V61.4M95 80V61.4M132.5 80V61.4" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none"/>
@@ -12,11 +12,11 @@
   </g>
   <g id="stufe-um" opacity="0.45">
     <rect x="340" y="54" width="150" height="30" rx="6" fill="#7A3E9D" stroke="#FFFFFF" stroke-width="2.5"/>
-    <path d="M353.6 80V70M367.3 80V70M380.9 80V70M394.5 80V70M408.2 80V70M421.8 80V70M435.5 80V70M449.1 80V70M462.7 80V70M476.4 80V70" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M353.6 80V69M367.3 80V69M380.9 80V69M394.5 80V69M408.2 80V69M421.8 80V69M435.5 80V69M449.1 80V69M462.7 80V69M476.4 80V69" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
   </g>
   <g id="stufe-nm">
     <rect x="500" y="34" width="86" height="50" rx="6" fill="#1A7F54" stroke="#FFFFFF" stroke-width="2.5"/>
-    <path d="M508.6 80V65M515.8 80V65M522.9 80V65M530.1 80V65M537.3 80V65M544.4 80V65M551.6 80V65M558.8 80V65M565.9 80V65M573.1 80V65" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    <path d="M510 80V73M517.5 80V73M525 80V73M532.5 80V73M540 80V73M547.5 80V73M555 80V73M562.5 80V73M570 80V73M577.5 80V73" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" fill="none"/>
     <path d="M529 6H557L543 28Z" fill="#1A7F54" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
   </g>
 </svg>

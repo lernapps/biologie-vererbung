@@ -96,3 +96,11 @@ test("a wrong base or amino acid is named by its number", () => {
   aminos[2] = aminos[2] === "A" ? "G" : "A";
   expect(reason(task, { mrna: right.mrna, aminos }, props)).toBe("Codon 3");
 });
+
+test("every second task ends with a stop codon, and the answer says so", () => {
+  const even = generate(2, props);
+  expect(solution(even).aminos[2]).toBe("*");
+  expect(check(even, solution(even))).toBe(true);
+  expect(solution(generate(3, props)).aminos).not.toContain("*");
+  expect(show(solution(even))).toContain("Stopp");
+});

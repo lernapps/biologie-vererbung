@@ -2,7 +2,7 @@
 
 Spalten: Teil | Bau | Funktion | Grund („weil …, darum …“) | Stelle im Text | Übung dazu. Eine leere Zelle wäre ein Fund.
 
-## proteinbiosynthese (Vom Rezept zum Protein)
+## proteinbiosynthese, jetzt zwei Seiten: vom-gen-zur-mrna (Kernpore, Gen, Polymerase, Matrizenstrang, mRNA) und vom-code-zum-protein (Ribosom, tRNA, Anticodon, Codon, Protein)
 | Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
 |---|---|---|---|---|---|
 | Zellkern, Kernporen | doppelte Hülle mit winzigen Löchern | schützt die DNA, lässt kleine Stoffe durch | DNA ist wertvoll, nur zwei Sätze pro Zelle, darum bleibt sie im Kern; nur kleine mRNA passt durch | Schritt 1, Tabelle „Alle Teile“ | weg-des-rezepts, ribosom-blockiert |

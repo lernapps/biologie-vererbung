@@ -13,7 +13,7 @@ Deutschland, Sekundarstufe I, Klasse 9-10. Orientierung sind die KMK-Bildungssta
 
 ## Competencies
 
-- Kapitel `vom-gen-zum-merkmal`: `proteinbiosynthese` (Seite proteinbiosynthese), `vom-gen-zum-merkmal` (Seite genwirkkette), `gentechnik` (Seite gentechnik).
+- Kapitel `vom-gen-zum-merkmal`: `proteinbiosynthese` (zwei Seiten: vom-gen-zur-mrna, vom-code-zum-protein), `vom-gen-zum-merkmal` (Seite genwirkkette), `gentechnik` (Seite gentechnik).
 - Kapitel `mendel`: `gen-und-allel`, `erbgaenge` (Mendelsche Regeln), `familienstammbaum`.
 - Kapitel `chromosomen-pnd`: `karyogramm`, `trisomie-21`, `praenataldiagnostik`.
 - Der „Ich kann …“-Satz jedes Bausteins steht unverändert in `https://lernapps.net/apps/map/biologie.json`. Die Übungs-ids stehen im Abschnitt „Exercise patterns“, sobald die Seiten gebaut sind.

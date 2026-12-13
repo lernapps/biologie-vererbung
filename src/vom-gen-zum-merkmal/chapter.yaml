@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vom Gen zum Merkmal
 summary: Du liest ein Rezept der DNA und siehst, wie die Zelle daraus ein Protein baut.
-pages: [wiederholung, proteinbiosynthese]
+pages: [wiederholung, vom-gen-zur-mrna, vom-code-zum-protein]

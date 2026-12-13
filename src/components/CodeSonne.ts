@@ -7,6 +7,7 @@ export const BASES = ["U", "C", "A", "G"] as const;
 const TABLE = "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG";
 
 export const AMINO: Record<string, { code3: string; name: string }> = {
+  "*": { code3: "Stopp", name: "Stoppcodon, keine Aminosäure" },
   F: { code3: "Phe", name: "Phenylalanin" },
   L: { code3: "Leu", name: "Leucin" },
   S: { code3: "Ser", name: "Serin" },
@@ -163,20 +164,28 @@ const templateText = (task: Task) => task.template.join("");
 const toRna = (dna: string) => dna.replace(/T/g, "U");
 
 /**
- * The task of a seed: a start codon (template TAC) and two more codons that are no stop codons, so that the three
- * mistakes (copy, T, template read as codon) each give a different answer.
+ * The task of a seed: a start codon (template TAC), one more codon, and a third that is a stop codon in every second
+ * task. The three mistakes (copy, T, template read as codon) each give a different answer.
  */
 export function generate(seed: number, _props?: Props): Task {
   const next = random(seed);
   for (let attempt = 0; attempt < 200; attempt++) {
-    const codons = ["AUG", ...[0, 1].map(() => codonOf(Math.floor(next() * 64)))];
+    // every second task ends with a stop codon
+    const stopLast = seed % 2 === 0;
+    const second = codonOf(Math.floor(next() * 64));
+    const third = stopLast
+      ? (["UAA", "UAG", "UGA"][Math.floor(next() * 3)] ?? "UAA")
+      : codonOf(Math.floor(next() * 64));
+    const codons = ["AUG", second, third];
     const template = codons.map((c) => [...c].map((b) => ({ U: "A", A: "T", G: "C", C: "G" })[b] as string).join(""));
     const task: Task = { template };
+    const right = translate(mrnaOf(task));
     const ok =
-      codons.slice(1).every((c) => translateCodon(c) !== "*") &&
+      translateCodon(second) !== "*" &&
+      (stopLast || translateCodon(third) !== "*") &&
       new Set(codons).size === 3 &&
-      // the template read as codons must give other amino acids, and must contain no stop codon
-      translate(toRna(templateText(task))).every((a, i) => a !== "*" && a !== translate(mrnaOf(task))[i]) &&
+      // the template read as codons must give other amino acids (a stop is another answer too)
+      translate(toRna(templateText(task))).every((a, i) => a !== right[i]) &&
       // the copy of the template must differ from the right mRNA in every base
       [...mrnaOf(task)].every((b, i) => b !== toRna(templateText(task))[i]);
     if (ok) return task;

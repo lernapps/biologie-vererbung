@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Code zum Protein
+description: Beschreiben, wie das Ribosom die mRNA mit dem genetischen Code in ein Protein übersetzt (Translation), und selbst übersetzen.
+competencies: [proteinbiosynthese]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage der Stunde
+    blocks:
+      - type: text
+        text: |
+          Die mRNA hat den Zellkern verlassen. Lena fragt: „Und wie wird aus ihr jetzt ein Protein?“
+
+          Am Ende dieser Seite kannst du beschreiben, wie das Ribosom die mRNA in eine Kette aus Aminosäuren übersetzt. Mit dem **genetischen Code** übersetzt du selbst.
+  - type: section
+    id: erklaerung
+    title: Das Gericht wird gebaut
+    blocks:
+      - type: section
+        id: translation
+        title: Das Ribosom liest die mRNA
+        blocks:
+          - type: text
+            text: |
+              Im Zellplasma arbeiten die **Ribosomen**. Ein Ribosom besteht aus zwei Teilen, einer kleinen und einer großen Untereinheit. Sie klammern die mRNA zwischen sich ein. So bleibt sie an ihrem Platz, und das Ribosom kann sie lesen. Das Ribosom ist die Küche.
+
+              Die Zutaten sind die **Aminosäuren**, es gibt 20 Sorten. Jede bringt ein eigener Transporter, die **tRNA**. Sie hat zwei Enden: An einem hängt ihre Aminosäure, am anderen sitzt das **Anticodon**, drei Basen, die zu einem Stück der mRNA passen. Weil nur die passende tRNA bindet, kommt an jede Stelle die richtige Aminosäure.
+
+              Das Ribosom rutscht an der mRNA entlang, jeweils um drei Basen, und verknüpft die Aminosäuren zu einer Kette. Im Bild sitzen zwei tRNA in der A-Stelle und der P-Stelle, den beiden Plätzen im Ribosom. Am **Stoppcodon** endet die Kette, denn dafür gibt es keine tRNA. Sie löst sich ab. Das alles heißt **Translation**, Übersetzung. Dann faltet sich die Kette. Wie, hängt von der Reihenfolge der Aminosäuren ab. Die Form des **Proteins** bestimmt seine Aufgabe, etwa als Enzym.
+          - type: figure
+            image: images/translation-ribosom.svg
+            alt: Ein Ribosom aus einer großen und einer kleinen Untereinheit. Zwischen ihnen läuft die mRNA als Band. Mehrere tRNA-Moleküle tragen Aminosäuren heran. Oben wächst eine Kette aus farbigen Kugeln, das neu synthetisierte Protein.
+            caption: Translation am Ribosom. Die tRNA bringt Aminosäuren, das Ribosom verknüpft sie zu einer Kette.
+            source: "Ribosome_mRNA_translation_de.svg (Matt, nach „Ribosome mRNA translation en.svg“ von LadyofHats; https://commons.wikimedia.org/wiki/File:Ribosome_mRNA_translation_de.svg)"
+            licence: gemeinfrei
+            author: Matt (Matthias M.), nach LadyofHats (Mariana Ruiz Villarreal)
+      - type: section
+        id: code
+        title: Der genetische Code
+        blocks:
+          - type: text
+            text: |
+              Der **genetische Code** ordnet jeweils drei Basen der mRNA, einem **Codon**, eine Aminosäure zu. Warum drei? Mit zwei Basen gäbe es nur 4 · 4 = 16 Möglichkeiten, zu wenig für 20 Aminosäuren. Mit drei Basen sind es 4 · 4 · 4 = 64. Darum stehen oft mehrere Codons für dieselbe Aminosäure. Jedes Codon gehört aber zu genau einer. Drei Codons sind Stoppcodons, AUG ist das Startcodon und steht für Methionin.
+
+              Die **Code-Sonne** zeigt alle 64 Codons. Du liest sie von innen nach außen: erste Base im innersten Ring, zweite im nächsten, dritte im dritten. Außen steht die Aminosäure. Beispiel: AUG ergibt Met, das Startsignal.
+          - type: vue-component
+            component: CodeSonneAnsicht
+            props:
+              alt: Die Code-Sonne mit vier Ringen. Der innere Ring zeigt die erste Base U, C, A, G. Der zweite Ring zeigt die zweite Base, der dritte die dritte Base. Im äußeren Ring steht die Aminosäure oder das Wort Stopp.
+              caption: "Die Code-Sonne, von innen nach außen gelesen. Außen steht die Aminosäure mit ihrer Abkürzung aus drei Buchstaben, zum Beispiel Met für Methionin. Auf einem schmalen Bildschirm ist sie breiter als die Seite. Wische seitlich."
+            nojs: "Die Code-Sonne ordnet jedem der 64 Codons eine Aminosäure zu. Beispiele: AUG steht für Methionin (Start), UUU für Phenylalanin, GCU für Alanin, UUA für Leucin. UAA, UAG und UGA sind Stoppcodons."
+          - type: example
+            title: Ein Beispiel, Schritt für Schritt
+            blocks:
+              - type: text
+                text: Der Matrizenstrang eines kurzen Gens lautet TAC CGA AAT. Die mRNA ist AUG GCU UUA. Das Ribosom liest AUG als Methionin, GCU als Alanin und UUA als Leucin. Es entsteht die Kette Methionin, Alanin, Leucin.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Translation
+        blocks:
+          - type: text
+            text: Das Ribosom liest die mRNA Codon für Codon. Die tRNA bringt zu jedem Codon die passende Aminosäure. Am Stoppcodon endet die Kette, und die Reihenfolge der Aminosäuren bestimmt Form und Aufgabe des Proteins.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: CodeSonne
+        id: sonne-uebersetzen
+        props:
+          task: Schreibe zu jedem Dreier des Matrizenstrangs die passende mRNA und lies dann mit der Code-Sonne die Aminosäure zu jedem Codon. Bei einem Stoppcodon wählst du „Stopp“.
+          templateLabel: Matrizenstrang der DNA
+          mrnaLabel: mRNA, Base für Base
+          aminoLabel: Aminosäure zu jedem Codon
+          baseField: "Base {n} der mRNA"
+          aminoField: "Aminosäure zu Codon {n}"
+          choose: Aminosäure wählen
+          sunTitle: Code-Sonne zum Nachsehen
+          sunAlt: Die Code-Sonne mit vier Ringen. Von innen nach außen stehen die erste, zweite und dritte Base, außen die Aminosäure.
+          mistakes:
+            - "Du hast die Basen der Matrize nur abgeschrieben und T durch U ersetzt. Die mRNA wird aber gegenüber der Matrize gepaart: A wird zu U, T zu A, G zu C und C zu G."
+            - "In der RNA gibt es kein T. Wo die Paarungsregel ein T verlangen würde, steht in der RNA U."
+            - "Du hast die Aminosäuren zu den Dreiern der Matrize gelesen. Das Ribosom liest aber die Codons der mRNA, nicht die Matrize."
+          mrnaHint: "Prüfe die Paarung bei Base {n} der mRNA noch einmal: A wird zu U, T zu A, G zu C, C zu G."
+          aminoHint: "Die mRNA stimmt. Lies das Codon {n} noch einmal in der Code-Sonne, von innen nach außen."
+        examples:
+          accepted:
+            - seed: 1
+              answer: { mrna: AUGAAUUUU, aminos: [M, N, F] }
+            - seed: 2
+              answer: { mrna: AUGAGAUAA, aminos: [M, R, "*"] }
+          rejected:
+            - seed: 1
+              answer: { mrna: UACUUAAAA, aminos: [Y, L, K] }
+            - seed: 1
+              answer: { mrna: ATGAATTTT, aminos: [M, N, F] }
+            - seed: 1
+              answer: { mrna: AUGAAUUUU, aminos: [Y, L, K] }
+            - seed: 2
+              answer: { mrna: AUGAGAUAA, aminos: [M, R, K] }
+      - type: single-choice
+        id: mutation-folge
+        text: "Das Gen hat die Matrize TAC CGA AAT und liefert die Kette Methionin, Alanin, Leucin. Eine Veränderung der DNA, eine Mutation, tauscht die letzte Base des zweiten Dreiers von A zu G: TAC CGG AAT. Was ist die Folge für die Kette?"
+        options:
+          - text: Das Stoppcodon entsteht schon nach dem Methionin, die Kette endet früh.
+            correct: false
+            info: GCC ist kein Stoppcodon. Stoppcodons sind nur UAA, UAG und UGA.
+          - text: Alle drei Aminosäuren ändern sich, weil das ganze Gen anders gelesen wird.
+            correct: false
+            info: Das Lesen verschiebt sich nur, wenn Basen fehlen oder dazukommen. Hier wird eine Base ersetzt, und nur ein Codon ist betroffen.
+          - text: Die Kette bleibt gleich, weil das neue Codon ebenfalls Alanin bedeutet.
+            correct: true
+            info: Genau. Aus CGG wird nach der Paarung GCC, und das steht wie GCU für Alanin.
+          - text: Die zweite Aminosäure ändert sich, weil jede Base eine eigene Aminosäure festlegt.
+            correct: false
+            info: Eine Aminosäure wird von drei Basen festgelegt, nicht von einer. Außerdem steht GCC wie GCU für Alanin.
+        explanation: Mehrere Codons stehen für dieselbe Aminosäure. Darum bleibt das Protein bei manchen Austauschen unverändert.
+      - type: number
+        id: mutation-stopp
+        text: "Dasselbe Gen, Matrize TAC CGA AAT, bekommt eine andere Mutation. Die zweite Base des dritten Dreiers wird von A zu T: TAC CGA ATT. Wie viele Aminosäuren hat die Kette jetzt?"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 3
+            message: "Aus ATT wird nach der Paarung UAA. Das ist ein Stoppcodon und steht für keine Aminosäure. Die Kette hat also nicht mehr drei Aminosäuren."
+          - answer: 0
+            message: "Das Startcodon AUG am Anfang ist unverändert. Die Translation beginnt also und baut die ersten Aminosäuren."
+        explanation: Aus ATT wird UAA, ein Stoppcodon. Die Kette endet nach Methionin und Alanin. Ein Austausch kann ein Stoppcodon erzeugen, und dann ist das Protein verkürzt.
+      - type: single-choice
+        id: ribosom-blockiert
+        text: "Zwei Zellkulturen bekommen je einen Stoff. In Kultur A blockiert er die RNA-Polymerase, in Kultur B blockiert er die Ribosomen. Was findet man nach kurzer Zeit?"
+        options:
+          - text: In beiden Kulturen entsteht keine neue mRNA, weil beide Schritte zusammenhängen.
+            correct: false
+            info: Die mRNA entsteht allein durch die RNA-Polymerase. Das Ribosom hat damit nichts zu tun.
+          - text: Kultur A bildet keine neue mRNA mehr, Kultur B bildet weiter mRNA, aber kein neues Protein.
+            correct: true
+            info: Genau. Der erste Schritt hängt an der Polymerase, der zweite am Ribosom.
+          - text: Kultur A bildet weiter mRNA, Kultur B bildet keine mehr, weil das Ribosom sie herstellt.
+            correct: false
+            info: Das Ribosom stellt keine mRNA her, es liest sie.
+          - text: Beide Kulturen bilden weiter Protein, weil die DNA die Proteine selbst baut.
+            correct: false
+            info: Die DNA baut keine Proteine. Sie ist nur der Bauplan.
+        explanation: Die Proteinbiosynthese hat zwei Schritte an zwei Orten. Je nachdem, welcher gestört ist, fehlt etwas anderes.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite siehst du, wie ein Protein, etwa ein Enzym, am Ende ein Merkmal hervorbringt."
