@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "strand": "biologie/vielfalt",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "vom-gen-zum-merkmal/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/dna-modell",
+        "biologie/proteine",
+        "biologie/enzyme",
+        "biologie/bakterienzelle"
+      ]
+    },
+    {
+      "path": "vom-gen-zum-merkmal/proteinbiosynthese/",
+      "title": "Vom Rezept zum Protein",
+      "competencies": [
+        "proteinbiosynthese"
+      ]
+    }
+  ]
+}
