@@ -66,6 +66,35 @@
       "competencies": [
         "familienstammbaum"
       ]
+    },
+    {
+      "path": "chromosomen-pnd/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/chromosomen",
+        "biologie/meiose"
+      ]
+    },
+    {
+      "path": "chromosomen-pnd/karyogramm/",
+      "title": "Das Karyogramm",
+      "competencies": [
+        "karyogramm"
+      ]
+    },
+    {
+      "path": "chromosomen-pnd/trisomie-21/",
+      "title": "Trisomie 21",
+      "competencies": [
+        "trisomie-21"
+      ]
+    },
+    {
+      "path": "chromosomen-pnd/praenataldiagnostik/",
+      "title": "Pränataldiagnostik",
+      "competencies": [
+        "praenataldiagnostik"
+      ]
     }
   ]
 }
