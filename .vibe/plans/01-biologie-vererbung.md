@@ -240,10 +240,11 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 - [x] Seite (Kap. 1): Genwirkkette Gen → Enzym → Merkmal an OCA1/PKU, dominant/rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
 - [x] Seite (Kap. 1): Insulin-Weg (Plasmid, Schere, Kleber, Bakterium), Zeitleiste/Kette, Bewerten am erfundenen Fall (Fakt oder Wertung, eigenes Urteil).
 - [x] Seite genwirkkette (Kapitel 1, ersetzt die versehentlich abgehakte Aufgabe): Gen, Enzym, Merkmal an OCA1 und PKU, dominant und rezessiv auf Protein-Ebene, Übungen mit Ausfall-Vorhersage.
-- [ ] Kapitel 2 : Sammel-Wiederholung (Meiose) und Seite (Begriffe am neuen Beispiel, Rezept-Analogie).
-- [ ] Seite (Kap. 2): Komponente Kreuzungsquadrat zum Ausfüllen mit Fehlererklärung, generated Zahlenaufgaben, Mendel-Daten, Test-/Rückkreuzung kurz.
-- [ ] Seite (Kap. 2): Stammbaum-Symbole, Kriterien, erfundene Familien als Rätsel (autosomal dominant/rezessiv, X-rezessiv).
+- [x] Kapitel 2 : Sammel-Wiederholung (Meiose) und Seite (Begriffe am neuen Beispiel, Rezept-Analogie).
+- [x] Seite (Kap. 2): Komponente Kreuzungsquadrat zum Ausfüllen mit Fehlererklärung, generated Zahlenaufgaben, Mendel-Daten, Test-/Rückkreuzung kurz.
+- [x] Seite (Kap. 2): Stammbaum-Symbole, Kriterien, erfundene Familien als Rätsel (autosomal dominant/rezessiv, X-rezessiv).
 - [ ] Kapitel 3 : Sammel-Wiederholung (Chromosomen, Meiose) und Seite (Komponente KaryogrammSortieren, Zahl deuten).
+- [ ] Seite familienstammbaum (Kapitel 2, nachgetragen): Symbole, Kriterien, erfundene Familien, Komponenten StammbaumAnsicht und StammbaumAufgabe.
 - [ ] Seite (Kap. 3): Meiose-Fehler Schritt für Schritt, Folgen sachlich, Stimmen von Menschen mit Down-Syndrom (Quelle), Sprache nach Orchestrator.
 - [ ] Seite (Kap. 3): Methoden (invasiv, nicht-invasiv), Möglichkeiten und Grenzen, Recht auf Nichtwissen, Beratung, Bewerten am erfundenen Fall; vorher G-BA-Seite öffnen.
 - [ ] Selbsteinschätzung je Kapitel (), Medienübersicht, Glossar, README, LICENSE (Oliver Jägle), LICENSE-CONTENT.md.

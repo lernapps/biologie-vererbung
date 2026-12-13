@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Mendels Regeln
 summary: Du lernst Gen und Allel zu unterscheiden, sagst Erbgänge mit dem Kreuzungsquadrat voraus und wertest Familienstammbäume aus.
-pages: [wiederholung, gen-und-allel, erbgaenge]
+pages: [wiederholung, gen-und-allel, erbgaenge, familienstammbaum]
