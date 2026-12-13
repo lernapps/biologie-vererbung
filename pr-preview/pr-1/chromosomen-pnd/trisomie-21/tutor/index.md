@@ -43,27 +43,27 @@ Erklären, wie eine Trisomie 21 durch einen Fehler in der Meiose entsteht und we
 
 ### Die Frage der Stunde
 
-Herr Okafor zeigt das Karyogramm einer Zelle mit 47 Chromosomen. Das Chromosom 21 ist dreimal da. Ida fragt: „Wie kommt ein Chromosom zu viel in die Zelle?“
+Herr Okafor zeigt das Karyogramm einer Zelle mit 47 Chromosomen. Das Chromosom 21 ist dreimal da. Ida fragt: „Wie kommt ein drittes Chromosom 21 in die Zelle?“
 
 Am Ende dieser Seite kannst du erklären, wie eine **Trisomie 21** durch einen Fehler in der Meiose entsteht und welche Folgen sie hat. Die Folgen betreffen Menschen. Darum steht dazu auf dieser Seite nur, was man aus Quellen weiß, und es wird auf eine Quelle verwiesen, in der Menschen mit Down-Syndrom selbst schreiben.
 
-### Wie ein Chromosom zu viel entsteht
+### Wie ein drittes Chromosom 21 entsteht
 
 #### Ein Paar trennt sich nicht
 
 Bei der Meiose trennen sich die zwei Chromosomen jedes Paares, und jede Keimzelle bekommt eines. Manchmal klappt das bei einem Paar nicht. Beide Chromosomen wandern in dieselbe Zelle. Das heißt **Nichttrennung**. Sie kann in der ersten Teilung geschehen, dann bleiben die zwei homologen Chromosomen zusammen. Sie kann auch in der zweiten Teilung geschehen, dann bleiben die zwei Chromatiden zusammen.
 
-Die eine Keimzelle hat dann 24 statt 23 Chromosomen, mit zwei Chromosomen 21. Die andere hat nur 22 und kein Chromosom 21. Wird eine Keimzelle mit zwei Chromosomen 21 befruchtet, hat das Kind 47 Chromosomen und drei Chromosomen 21. Das ist die Trisomie 21. Die Nichttrennung ist ein Zufall bei der Bildung der Keimzelle. Niemand hat sie verursacht. Bei den meisten Menschen mit Down-Syndrom ist es diese freie Trisomie. Mit dem Alter der Mutter wird sie wahrscheinlicher.
+Geschieht das in der ersten Teilung, entstehen zwei Keimzellen mit 24 statt 23 Chromosomen, mit zwei Chromosomen 21, und zwei Keimzellen mit nur 22 Chromosomen und ohne Chromosom 21. Wird eine Keimzelle mit zwei Chromosomen 21 befruchtet, hat das Kind 47 Chromosomen und drei Chromosomen 21. Das ist die Trisomie 21. Die Nichttrennung ist ein Zufall bei der Bildung der Keimzelle. Niemand hat sie verursacht. Bei den meisten Menschen mit Down-Syndrom ist es diese freie Trisomie. Mit dem Alter der Mutter wird sie wahrscheinlicher.
 
 Bild: Zwei Spalten mit je drei Stufen. Links die normale Meiose, rechts die Nichttrennung. Marker 1 steht an der Ausgangszelle links mit zwei Chromosomenpaaren, ein kurzes orange-blaues Paar und ein langes graues Paar. Marker 2 steht in der rechten Spalte an der Zelle, die nach der ersten Teilung beide kurzen Chromosomen enthält. Marker 3 steht an der Zelle daneben, die keines enthält. Marker 4 steht an einer der vier normalen Endzellen links. Bildunterschrift: Nichttrennung in der Meiose I. Links verteilen sich die Chromosomen richtig, rechts wandern beide Chromosomen 21 in dieselbe Zelle. Beschriftungen: 1 Ausgangszelle mit zwei Chromosomenpaaren, 2 Zelle mit zwei Chromosomen 21, 3 Zelle ohne Chromosom 21, 4 Normale Keimzelle mit einem Chromosom 21
 
 #### Was das für Menschen bedeutet
 
-Das dritte Chromosom 21 verändert, wie der Körper sich entwickelt. Menschen mit Down-Syndrom haben deshalb oft typische körperliche Merkmale, und sie lernen meist langsamer. Wie stark, ist von Mensch zu Mensch sehr verschieden. Die Lebenshilfe schreibt, dass Menschen mit Down-Syndrom sprechen, lesen und schreiben lernen und als Erwachsene oft fast selbstständig leben können. Manche brauchen viel Unterstützung.
+Das dritte Chromosom 21 verändert, wie der Körper sich entwickelt. Menschen mit Down-Syndrom haben deshalb oft typische körperliche Merkmale, und sie brauchen oft mehr Zeit zum Lernen. Wie stark, ist von Mensch zu Mensch sehr verschieden. Die Lebenshilfe schreibt, dass Menschen mit Down-Syndrom sprechen, lesen und schreiben lernen und als Erwachsene oft fast selbstständig leben können. Manche brauchen viel Unterstützung.
 
-Auch die Gesundheit ist verschieden. Viele haben einen Herzfehler oder andere Fehlbildungen der Organe, die heute meist gut behandelt werden können. Die Lebenserwartung ist deshalb in den letzten Jahrzehnten stark gestiegen (Wikipedia, Down-Syndrom). Etwa eines von 500 bis 800 Kindern wird mit Trisomie 21 geboren.
+Auch die Gesundheit ist verschieden. Viele haben einen Herzfehler oder andere Besonderheiten der Organe, die heute meist gut behandelt werden können. Die Lebenserwartung ist deshalb in den letzten Jahrzehnten stark gestiegen (Wikipedia, Down-Syndrom). Etwa eines von 500 bis 800 Kindern wird mit Trisomie 21 geboren.
 
-Das Magazin [Ohrenkuss](https://www.ohrenkuss.de/) wird von Menschen mit Down-Syndrom gemacht. Dort schreiben sie selbst. Es zeigt, wie unterschiedlich sie schreiben, denken und leben. Sprich über Menschen mit Down-Syndrom immer als Menschen mit eigener Meinung. Trisomie 21 beschreibt den Chromosomensatz, nicht die Person.
+Das Magazin [Ohrenkuss](https://www.ohrenkuss.de/) wird von Menschen mit Down-Syndrom gemacht. Dort schreiben sie selbst. Es zeigt, wie unterschiedlich sie schreiben, denken und leben. Sprich über Menschen mit Down-Syndrom als Menschen mit eigener Meinung. Trisomie 21 beschreibt den Chromosomensatz, nicht die Person.
 
 ### Merke
 
@@ -116,7 +116,7 @@ Auf der nächsten Seite geht es um Untersuchungen vor der Geburt. Du wägst am F
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, die Trisomie entsteht durch Stress in der Schwangerschaft. – Das ist nicht belegt. Die Nichttrennung geschieht bei der Bildung der Keimzelle, vor der Schwangerschaft.
   - ✗ Ja, das Kind hat die Trisomie von einem Elternteil geerbt, der sie auch hatte. – Bei der freien Trisomie ist es zufällig bei der Keimzelle entstanden und wurde nicht vererbt.
-  - ✗ Nein, sie kommt nur bei Müttern über 35 vor, also war es nicht zu verhindern. – Sie kommt auch bei jüngeren Müttern vor. Das Alter erhöht nur die Wahrscheinlichkeit.
+  - ✗ Nein, sie kommt nur bei Müttern über 35 vor, also kann man nichts dafür. – Sie kommt auch bei jüngeren Müttern vor. Das Alter erhöht nur die Wahrscheinlichkeit.
   - ✓ Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle. – Genau. Niemand hat sie verursacht. Mit dem Alter der Mutter wird sie wahrscheinlicher, aber sie kommt in jedem Alter vor.
 - Lösung: Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle.
 - Erklärung: Die Nichttrennung ist ein Zufallsereignis. Schuld gibt es nicht.

@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das Karyogramm“
 
-In einem Karyogramm des Menschen die Chromosomen nach Paaren ordnen, die Geschlechtschromosomen erkennen und eine abweichende Chromosomenzahl finden.
+In einem Karyogramm des Menschen die Chromosomen nach Paaren ordnen, die Geschlechtschromosomen erkennen und eine andere Chromosomenzahl finden.
 
 ### Die Frage der Stunde
 

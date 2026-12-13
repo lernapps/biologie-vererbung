@@ -45,7 +45,7 @@ Mit einem Kreuzungsschema vorhersagen, wie ein Merkmal nach den mendelschen Rege
 
 Mendel kreuzte seine violetten Erbsen weiter. Von 929 Pflanzen der nächsten Generation blühten 705 violett und 224 weiß. Das Weiß war also zurück. Tarik fragt: „Wie oft kommt es wieder, und kann man das vorher ausrechnen?“
 
-Am Ende dieser Seite kannst du mit einem **Kreuzungsschema** vorhersagen, wie ein Merkmal nach den **mendelschen Regeln** vererbt wird.
+Am Ende dieser Seite kannst du mit einem **Kreuzungsquadrat** vorhersagen, wie ein Merkmal nach den **mendelschen Regeln** vererbt wird.
 
 ### Ein Quadrat für den Zufall
 
@@ -105,26 +105,26 @@ Auf der nächsten Seite wertest du Familienstammbäume aus, um herauszufinden, w
 
 ```
 Nr. | trait | p1 | p2 | Lösung | F1 | F2
-1 | rund und runzelig | Aa | AA | AA, Aa, AA, Aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA
-2 | gelb und grün | Aa | Aa | AA, Aa, Aa, aa | Aa, Aa, Aa, Aa | –
-3 | rund und runzelig | Aa | Aa | AA, Aa, Aa, aa | Aa, Aa, Aa, Aa | –
-4 | gelb und grün | aa | Aa | Aa, Aa, aa, aa | aa, aa, aa, aa | Aa, Aa, Aa, Aa
-5 | lang und kurz | Aa | Aa | AA, Aa, Aa, aa | Aa, Aa, Aa, Aa | –
-6 | violett und weiß | Aa | Aa | AA, Aa, Aa, aa | Aa, Aa, Aa, Aa | –
-7 | lang und kurz | AA | aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA | aa, aa, aa, aa
-8 | lang und kurz | Aa | AA | AA, Aa, AA, Aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA
-9 | violett und weiß | Aa | AA | AA, Aa, AA, Aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA
-10 | rund und runzelig | AA | aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA | aa, aa, aa, aa
-11 | gelb und grün | Aa | AA | AA, Aa, AA, Aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA
-12 | gelb und grün | Aa | aa | Aa, aa, Aa, aa | Aa, Aa, Aa, Aa | aa, aa, aa, aa
-13 | gelb und grün | AA | aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA | aa, aa, aa, aa
-14 | violett und weiß | Aa | aa | Aa, aa, Aa, aa | Aa, Aa, Aa, Aa | aa, aa, aa, aa
-15 | rund und runzelig | Aa | aa | Aa, aa, Aa, aa | Aa, Aa, Aa, Aa | aa, aa, aa, aa
-16 | lang und kurz | aa | Aa | Aa, Aa, aa, aa | aa, aa, aa, aa | Aa, Aa, Aa, Aa
-17 | lang und kurz | Aa | aa | Aa, aa, Aa, aa | Aa, Aa, Aa, Aa | aa, aa, aa, aa
-18 | violett und weiß | aa | Aa | Aa, Aa, aa, aa | aa, aa, aa, aa | Aa, Aa, Aa, Aa
-19 | rund und runzelig | aa | Aa | Aa, Aa, aa, aa | aa, aa, aa, aa | Aa, Aa, Aa, Aa
-20 | violett und weiß | AA | aa | Aa, Aa, Aa, Aa | AA, AA, AA, AA | aa, aa, aa, aa
+1 | rund und runzelig | Aa | AA | RR, Rr, RR, Rr | Rr, Rr, Rr, Rr | RR, RR, RR, RR
+2 | gelb und grün | Aa | Aa | GG, Gg, Gg, gg | Gg, Gg, Gg, Gg | –
+3 | rund und runzelig | Aa | Aa | RR, Rr, Rr, rr | Rr, Rr, Rr, Rr | –
+4 | gelb und grün | aa | Aa | Gg, Gg, gg, gg | gg, gg, gg, gg | Gg, Gg, Gg, Gg
+5 | lang und kurz | Aa | Aa | LL, Ll, Ll, ll | Ll, Ll, Ll, Ll | –
+6 | violett und weiß | Aa | Aa | VV, Vv, Vv, vv | Vv, Vv, Vv, Vv | –
+7 | lang und kurz | AA | aa | Ll, Ll, Ll, Ll | LL, LL, LL, LL | ll, ll, ll, ll
+8 | lang und kurz | Aa | AA | LL, Ll, LL, Ll | Ll, Ll, Ll, Ll | LL, LL, LL, LL
+9 | violett und weiß | Aa | AA | VV, Vv, VV, Vv | Vv, Vv, Vv, Vv | VV, VV, VV, VV
+10 | rund und runzelig | AA | aa | Rr, Rr, Rr, Rr | RR, RR, RR, RR | rr, rr, rr, rr
+11 | gelb und grün | Aa | AA | GG, Gg, GG, Gg | Gg, Gg, Gg, Gg | GG, GG, GG, GG
+12 | gelb und grün | Aa | aa | Gg, gg, Gg, gg | Gg, Gg, Gg, Gg | gg, gg, gg, gg
+13 | gelb und grün | AA | aa | Gg, Gg, Gg, Gg | GG, GG, GG, GG | gg, gg, gg, gg
+14 | violett und weiß | Aa | aa | Vv, vv, Vv, vv | Vv, Vv, Vv, Vv | vv, vv, vv, vv
+15 | rund und runzelig | Aa | aa | Rr, rr, Rr, rr | Rr, Rr, Rr, Rr | rr, rr, rr, rr
+16 | lang und kurz | aa | Aa | Ll, Ll, ll, ll | ll, ll, ll, ll | Ll, Ll, Ll, Ll
+17 | lang und kurz | Aa | aa | Ll, ll, Ll, ll | Ll, Ll, Ll, Ll | ll, ll, ll, ll
+18 | violett und weiß | aa | Aa | Vv, Vv, vv, vv | vv, vv, vv, vv | Vv, Vv, Vv, Vv
+19 | rund und runzelig | aa | Aa | Rr, Rr, rr, rr | rr, rr, rr, rr | Rr, Rr, Rr, Rr
+20 | violett und weiß | AA | aa | Vv, Vv, Vv, Vv | VV, VV, VV, VV | vv, vv, vv, vv
 ```
 
 ### Aufgabe nachkommen-zaehlen
@@ -162,7 +162,7 @@ Nr. | n | Lösung | F1 | F2
 
 ### Aufgabe vier-kinder
 
-- Aufgabe: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Frau Leitner sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
+- Aufgabe: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Tarik sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Verhältnis 3 zu 1 gilt im Durchschnitt, bei vier Kindern sind andere Ergebnisse möglich. – Genau. Jedes Kind hat die Chance von einem Viertel auf Weiß, unabhängig von den anderen.

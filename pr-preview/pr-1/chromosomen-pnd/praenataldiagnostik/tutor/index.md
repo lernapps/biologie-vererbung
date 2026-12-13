@@ -51,7 +51,7 @@ Auf diese Frage gibt es keine richtige Antwort, die die App oder jemand anderes 
 
 #### Die Methoden
 
-**Nicht-invasive Untersuchungen** greifen nicht in den Körper ein. Dazu gehört der **Ultraschall**. Beim Ultraschall misst man unter anderem die Nackenfalte des Kindes, sie liefert nur einen Hinweis und keine Diagnose. Beim Ersttrimester-Screening kommt eine Blutuntersuchung der Mutter dazu. Es ist keine Kassenleistung (G-BA). Der **NIPT**, ein Bluttest auf Trisomien, untersucht Erbgut des Kindes im Blut der Mutter. Das Ergebnis ist eine Wahrscheinlichkeit, kein sicherer Befund. Ist es auffällig, wird zur Absicherung eine Fruchtwasseruntersuchung empfohlen (G-BA).
+**Nicht-invasive Untersuchungen** greifen nicht in den Körper ein. Dazu gehört der **Ultraschall**. Beim Ultraschall misst man unter anderem die Nackenfalte des Kindes, sie liefert nur einen Hinweis und keine Diagnose. Beim Ersttrimester-Screening, einer Untersuchung im ersten Drittel der Schwangerschaft, kommt eine Blutuntersuchung der Mutter dazu. Es ist keine Kassenleistung (G-BA). Der **NIPT**, der nicht-invasive Pränataltest, ein Bluttest auf Trisomien, untersucht Erbgut des Kindes im Blut der Mutter. Das Ergebnis ist eine Wahrscheinlichkeit, kein sicherer Befund. Ist es auffällig, wird zur Absicherung eine Fruchtwasseruntersuchung empfohlen (G-BA).
 
 **Invasive Untersuchungen** greifen in die Fruchtblase ein. Bei der **Fruchtwasseruntersuchung**, der Amniozentese, werden Zellen des Kindes aus dem Fruchtwasser untersucht. Sie liefert sehr sichere Ergebnisse. Der Eingriff ist aber mit einem geringen Risiko für eine Fehlgeburt verbunden: Bis zu 10 von 1000 Frauen haben danach eine Fehlgeburt (BIÖG, andere Quellen nennen niedrigere Werte). Dafür kann ein Karyogramm des Kindes gemacht werden, in dem eine Trisomie 21 zu sehen ist.
 
@@ -61,7 +61,7 @@ Wie sicher ein Test ist, beschreibt man mit der **Spezifität**. Eine Spezifitä
 
 Alle diese Untersuchungen sind **freiwillig**. Ärztinnen und Ärzte müssen über Ziel, Aussagekraft und mögliche Folgen aufklären und auf den Anspruch auf genetische und psychosoziale Beratung hinweisen. Vor und nach einer genetischen Untersuchung wie dem NIPT oder der Fruchtwasseruntersuchung muss die Schwangere nach dem Gendiagnostikgesetz genetisch beraten werden (GenDG § 15). Beratungsstellen helfen dabei, auch beim Abwägen.
 
-Eine Trisomie 21 lässt sich vor der Geburt nachweisen, aber nicht behandeln (BIÖG). Ein Befund kann darum weitreichende Folgen haben. Manche Eltern entscheiden sich nach einem Befund für das Kind, manche dagegen. Beides entscheiden sie selbst, nach ihren Werten und ihrer Lage. Auch Menschen mit Down-Syndrom und ihre Familien haben dazu eine Meinung. Eine Quelle dafür ist das Magazin [Ohrenkuss](https://www.ohrenkuss.de/), das Menschen mit Down-Syndrom selbst schreiben.
+Eine Trisomie 21 lässt sich vor der Geburt nachweisen, aber nicht behandeln (BIÖG). Ein Befund kann für Familien weitreichende Folgen haben. Manche stellen sich auf ein Leben mit einem Kind mit Down-Syndrom ein, andere entscheiden sich für einen Schwangerschaftsabbruch. Beides entscheiden sie selbst, nach ihren Werten und ihrer Lage, und Beratungsstellen begleiten sie dabei. Auch Menschen mit Down-Syndrom und ihre Familien haben dazu eine Meinung. Eine Quelle dafür ist das Magazin [Ohrenkuss](https://www.ohrenkuss.de/), das Menschen mit Down-Syndrom selbst schreiben.
 
 #### Der Fall Aydin
 
@@ -91,10 +91,10 @@ Damit hast du den Weg vom Gen zum Merkmal und zu den Regeln der Vererbung durchl
 
 ### Aufgabe spezifitaet
 
-- Aufgabe: Ein Test hat eine Spezifität von 99 Prozent. Er wird bei 1000 Schwangerschaften angewendet, bei denen das Kind keine Trisomie hat. Bei wie vielen davon ist das Ergebnis höchstens falsch auffällig?
+- Aufgabe: Ein Test hat eine Spezifität von 99 Prozent. Er wird bei 1000 Schwangerschaften angewendet, bei denen das Kind keine Trisomie hat. Bei wie vielen davon fällt das Ergebnis im Durchschnitt falsch auf?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 10
-- Erklärung: 1 Prozent von 1000 sind 10. Bei 10 gesunden Schwangerschaften ist das Ergebnis also im ungünstigen Fall trotzdem auffällig.
+- Erklärung: 1 Prozent von 1000 sind 10. Bei 10 Schwangerschaften ohne Trisomie fällt das Ergebnis also im Durchschnitt trotzdem auf.
 - Typische Fehler und was die App sagt:
   - 990: 990 ist die Zahl der Schwangerschaften, die zu Recht unauffällig bleiben. Gefragt ist die Zahl der falsch auffälligen.
   - 1: Eines von 100 ist falsch auffällig. Bei 1000 Schwangerschaften sind es entsprechend mehr.

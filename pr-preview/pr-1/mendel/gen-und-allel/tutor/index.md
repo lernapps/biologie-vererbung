@@ -69,7 +69,7 @@ Genotyp und Phänotyp bei der Blütenfarbe der Erbse:
 
 **Merke: Begriffe der Vererbung**
 
-Ein Gen hat Varianten, die Allele. Jeder Mensch und jede Erbse hat von jedem Gen auf den Autosomen zwei Allele. Der Genotyp sind die Allele, der Phänotyp ist das Aussehen. Ein dominantes Allel setzt sich schon mit einer Kopie durch, ein rezessives nur, wenn beide Allele rezessiv sind.
+Ein Gen hat Varianten, die Allele. Von jedem Gen hat man in der Regel zwei Allele, eines von jedem Elternteil. Es kommt nicht darauf an, von wem welches stammt: Rr und rR sind derselbe Genotyp. Der Genotyp sind die Allele, der Phänotyp ist das Aussehen. Ein dominantes Allel setzt sich schon mit einer Kopie durch, ein rezessives nur, wenn beide Allele rezessiv sind.
 
 ### Übung
 

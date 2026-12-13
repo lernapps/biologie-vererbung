@@ -53,15 +53,17 @@ Am Ende dieser Seite kannst du einen **Familienstammbaum** mit einem eindeutigen
 
 Ein Stammbaum zeigt, wer in einer Familie ein Merkmal hat. Ein **Quadrat** ist ein Mann, ein **Kreis** eine Frau. Ist das Symbol **ausgefüllt**, hat die Person das Merkmal, sonst nicht. Eine waagerechte Linie verbindet ein Paar, senkrechte Linien führen zu den Kindern. Römische Zahlen nennen die Generation, arabische Zahlen die Person darin. II-1 ist also die erste Person der zweiten Generation.
 
-Interaktiv: Ein Stammbaum über drei Generationen. Das Paar I-1 (Mann) und I-2 (Frau) ist gesund. Ihre Kinder sind II-1 (Frau, betroffen), II-2 (Mann, gesund) und II-3 (Frau, gesund). II-3 und II-4 (Mann, gesund) haben die Kinder III-1 (Mann, betroffen) und III-2 (Frau, gesund).
+Interaktiv: Ein Stammbaum über drei Generationen. Das Paar I-1 (Mann) und I-2 (Frau) hat das Merkmal nicht. Ihre Kinder II-1 (Mann) und II-2 (Frau) haben es auch nicht. II-2 und II-3 (Mann) haben die Kinder III-1 (Frau, hat das Merkmal), III-2 (Mann) und III-3 (Frau).
 
 #### Woran man den Erbgang erkennt
 
-Du fragst zuerst: Haben gesunde Eltern betroffene Kinder? Und: Sind Männer und Frauen etwa gleich oft betroffen? Die Merkmale unten sind Hinweise, keine Beweise. Bei wenigen Personen passt oft mehr als ein Erbgang, dann wählt man den wahrscheinlichsten.
+Die Begriffe **autosomal** und **X-chromosomal** sagen, wo das Gen liegt. Autosomal heißt: auf einem Chromosom, das kein Geschlechtschromosom ist. X-chromosomal heißt: auf dem X-Chromosom. Eine Frau hat zwei X, ein Mann ein X und ein Y.
 
-**Autosomal rezessiv.** Gesunde Eltern können ein betroffenes Kind haben. Beide Eltern sind dann mischerbig (Aa) und tragen das Allel, ohne es zu zeigen. Das Merkmal kann eine Generation überspringen. Albinismus OCA1 ist so vererbt. Ein Kind zweier Mischerbiger ist mit 25 % Wahrscheinlichkeit betroffen (aa).
+Du fragst zuerst: Haben Eltern ohne das Merkmal Kinder mit dem Merkmal? Und: Sind Männer und Frauen etwa gleich oft betroffen? Die Merkmale unten sind Hinweise, keine Beweise. Bei wenigen Personen passt oft mehr als ein Erbgang, dann wählt man den wahrscheinlichsten.
 
-**Autosomal dominant.** Hier steht A für das Allel, das das Merkmal bewirkt. Jedes betroffene Kind hat mindestens ein betroffenes Elternteil. Das Merkmal tritt meist in jeder Generation auf. Gesunde Eltern (aa) haben nur gesunde Kinder. Zwei betroffene mischerbige Eltern (Aa) können aber auch ein gesundes Kind (aa) haben. Bei Aa × aa ist ein Kind mit 50 % Wahrscheinlichkeit betroffen.
+**Autosomal rezessiv.** Eltern ohne das Merkmal können ein Kind mit dem Merkmal haben. Beide Eltern sind dann mischerbig (Aa) und tragen das Allel, ohne es zu zeigen. Das Merkmal kann eine Generation überspringen. Albinismus OCA1 ist so vererbt. Ein Kind zweier Mischerbiger ist mit 25 % Wahrscheinlichkeit betroffen (aa).
+
+**Autosomal dominant.** Hier steht A für das Allel, das das Merkmal bewirkt. Jedes betroffene Kind hat mindestens ein betroffenes Elternteil. Das Merkmal tritt meist in jeder Generation auf. Eltern ohne das Merkmal (aa) haben nur Kinder ohne das Merkmal. Zwei betroffene mischerbige Eltern (Aa) können aber auch ein gesundes Kind (aa) haben. Bei Aa × aa ist ein Kind mit 50 % Wahrscheinlichkeit betroffen.
 
 **X-chromosomal rezessiv.** Betroffen sind fast nur Männer. Ein Mann hat nur ein X-Chromosom und bekommt es von der Mutter. Hat dieses X ein verändertes Allel, zeigt es sich sofort, denn es gibt kein zweites X, das es ausgleicht. Frauen haben zwei X und brauchen zwei veränderte Allele. Darum sind sie meist gesunde **Überträgerinnen**. Die Rot-Grün-Schwäche ist so vererbt. Etwa 9 von 100 Männern sind betroffen, aber nur etwa 8 von 1000 Frauen.
 
@@ -69,7 +71,7 @@ Du fragst zuerst: Haben gesunde Eltern betroffene Kinder? Und: Sind Männer und 
 
 **Merke: Stammbaum lesen**
 
-Gesunde Eltern und ein betroffenes Kind sprechen für autosomal rezessiv. Hat jedes betroffene Kind ein betroffenes Elternteil, spricht das für autosomal dominant. Fast nur Männer betroffen, Mütter gesund, spricht für X-chromosomal rezessiv.
+Eltern ohne das Merkmal und ein Kind mit dem Merkmal sprechen für autosomal rezessiv. Hat jedes betroffene Kind ein betroffenes Elternteil, spricht das für autosomal dominant. Fast nur Männer betroffen, Mütter gesund, spricht für X-chromosomal rezessiv.
 
 ### Übung
 
@@ -100,8 +102,8 @@ Im nächsten Kapitel geht es nicht um einzelne Gene, sondern um ganze Chromosome
 
 ```
 Nr. | Personen | Lösung | F1 | F2 | F3
-1 | I-1 m* I-2 f II-1 f* II-2 m* II-3 f II-4 m III-1 m III-2 f* | autosomal dominant | – | autosomal rezessiv | X-chromosomal rezessiv
-2 | I-1 m I-2 f II-1 m* II-2 f II-3 m II-4 m III-1 m* III-2 f | X-chromosomal rezessiv | autosomal dominant | autosomal rezessiv | –
+1 | I-1 m* I-2 f II-1 m* II-2 f II-3 f* II-4 m III-1 m III-2 f* | autosomal dominant | – | autosomal rezessiv | X-chromosomal rezessiv
+2 | I-1 m I-2 f II-1 m* II-2 m II-3 f II-4 m III-1 m* III-2 f | X-chromosomal rezessiv | autosomal dominant | autosomal rezessiv | –
 3 | I-1 m I-2 f II-1 f* II-2 m II-3 f II-4 m III-1 m* III-2 f | autosomal rezessiv | autosomal dominant | – | X-chromosomal rezessiv
 ```
 

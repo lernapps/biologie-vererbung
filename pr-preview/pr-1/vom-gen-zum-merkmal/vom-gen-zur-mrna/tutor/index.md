@@ -47,7 +47,7 @@ Herr Okafor fragt die Klasse 9b: „Die DNA liegt im Zellkern. Proteine werden a
 
 Am Ende dieser Seite kannst du beschreiben, wie die Zelle ein **Gen** in eine Kopie, die **mRNA**, umschreibt. Das ist der erste Teil der **Proteinbiosynthese**, also des Baus von Proteinen.
 
-### Ein Rezeptbuch, das die Küche nicht verlässt
+### Ein Rezeptbuch, das im Regal bleibt
 
 Herr Okafor hat ein Rezeptbuch mitgebracht. Tarik fragt: „Warum darf es nicht an den Herd?“ Lena meint: „Wir schreiben das Rezept ab und kochen mit dem Zettel.“
 

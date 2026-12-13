@@ -53,7 +53,7 @@ Am Ende dieser Seite kannst du beschreiben, wie das Ribosom die mRNA in eine Ket
 
 Im Zellplasma arbeiten die **Ribosomen**. Ein Ribosom besteht aus zwei Teilen, einer kleinen und einer großen Untereinheit. Sie klammern die mRNA zwischen sich ein. So bleibt sie an ihrem Platz, und das Ribosom kann sie lesen. Das Ribosom ist die Küche. Es liest die mRNA, stellt sie aber nicht her. Neue mRNA entsteht nur im Zellkern.
 
-Die Zutaten sind die **Aminosäuren**, es gibt 20 Sorten. Jede bringt ein eigener Transporter, die **tRNA**. Sie hat zwei Enden: An einem hängt ihre Aminosäure, am anderen sitzt das **Anticodon**, drei Basen, die zu einem Stück der mRNA passen. Weil nur die passende tRNA bindet, kommt an jede Stelle die richtige Aminosäure.
+Die Zutaten sind die **Aminosäuren**, es gibt 20 Sorten. Zu jeder Aminosäure gehört ein Transporter, die **tRNA**. Sie hat zwei Enden: An einem hängt ihre Aminosäure, am anderen sitzt das **Anticodon**, drei Basen, die zu einem **Codon** der mRNA passen. Ein Codon ist ein Stück aus drei Basen der mRNA. Weil nur die passende tRNA bindet, kommt an jede Stelle die richtige Aminosäure.
 
 Das Ribosom rutscht an der mRNA entlang, jeweils um drei Basen, und verknüpft die Aminosäuren zu einer Kette. Im Bild sitzen zwei tRNA in der A-Stelle und der P-Stelle, den beiden Plätzen im Ribosom. Am **Stoppcodon** endet die Kette, denn dafür gibt es keine tRNA. Sie löst sich ab. Das alles heißt **Translation**, Übersetzung. Dann faltet sich die Kette. Wie, hängt von der Reihenfolge der Aminosäuren ab. Die Form des **Proteins** bestimmt seine Aufgabe, etwa als Enzym.
 
@@ -202,7 +202,7 @@ Nr. | Matrize | Lösung | F1 | F2 | F3
 
 ### Aufgabe ribosom-blockiert
 
-- Aufgabe: Ein Forschungsteam misst in einer Zellkultur nach einer Stunde Gift. Die Menge an neuer mRNA steigt weiter, die Menge an neuem Protein bleibt gleich. Welcher Schritt ist gestört?
+- Aufgabe: Ein Forschungsteam gibt einer Zellkultur ein Gift und misst nach einer Stunde: Die Menge an neuer mRNA steigt weiter, die Menge an neuem Protein bleibt gleich. Welcher Schritt ist gestört?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Transkription, weil in der Kultur keine neue mRNA mehr entsteht. – Die mRNA-Menge steigt aber weiter. Die Transkription läuft also.
