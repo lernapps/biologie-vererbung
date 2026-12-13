@@ -116,8 +116,8 @@ Auf der nächsten Seite geht es um Untersuchungen vor der Geburt. Du wägst am F
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, die Trisomie entsteht durch Stress in der Schwangerschaft. – Das ist nicht belegt. Die Nichttrennung geschieht bei der Bildung der Keimzelle, vor der Schwangerschaft.
   - ✗ Ja, das Kind hat die Trisomie von einem Elternteil geerbt, der sie auch hatte. – Bei der freien Trisomie ist es zufällig bei der Keimzelle entstanden und wurde nicht vererbt.
-  - ✓ Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle. – Genau. Niemand hat sie verursacht. Mit dem Alter der Mutter wird sie wahrscheinlicher, aber sie kommt in jedem Alter vor.
   - ✗ Nein, sie kommt nur bei Müttern über 35 vor, also war es nicht zu verhindern. – Sie kommt auch bei jüngeren Müttern vor. Das Alter erhöht nur die Wahrscheinlichkeit.
+  - ✓ Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle. – Genau. Niemand hat sie verursacht. Mit dem Alter der Mutter wird sie wahrscheinlicher, aber sie kommt in jedem Alter vor.
 - Lösung: Nein, die Nichttrennung geschieht zufällig bei der Bildung einer Keimzelle.
 - Erklärung: Die Nichttrennung ist ein Zufallsereignis. Schuld gibt es nicht.
 - Link: [../?via=tutor#schuldfrage](../?via=tutor#schuldfrage)

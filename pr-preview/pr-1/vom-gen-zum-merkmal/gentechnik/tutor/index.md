@@ -134,7 +134,7 @@ Im nächsten Kapitel geht es um Regeln der Vererbung: Wie wird ein Merkmal von d
   - ✗ „Ich stimme dafür, weil Landwirte weniger spritzen müssen, und das ist mir wichtig.“ – Dass weniger gespritzt werden muss, ist nicht belegt. In den Fakten steht nur, dass Bt-Präparate auch im Ökolandbau gespritzt werden.
   - ✗ „Ich stimme dagegen, weil Pollen sich ausbreiten und man das nicht zurückholen kann.“ – Dass sich Pollen ausbreiten, nennen die Kritiker. „Nicht zurückholen“ ist eine Wertung, die als Fakt auftritt.
   - ✗ „Ich stimme dafür, weil die Wissenschaft längst bewiesen hat, dass nichts passieren kann.“ – Das wird als Fakt behauptet, ist aber nicht belegt. Kritiker nennen unklare Langzeitfolgen, und die Quellen sagen das nicht anders.
-  - ✓ „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig sein will.“ – Das Fakt, dass Langzeitfolgen unklar sind, wird von den Quellen genannt, und die Wertung, Vorsicht, steht offen dabei. Mit einer anderen Wertung käme man zu einem anderen Urteil.
-- Lösung: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig sein will.“
+  - ✓ „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“ – Das Fakt, dass Langzeitfolgen unklar sind, wird von den Quellen genannt, und die Wertung, Vorsicht, steht offen dabei. Mit einer anderen Wertung käme man zu einem anderen Urteil.
+- Lösung: „Ich stimme dagegen, weil Langzeitfolgen unklar sind und ich bei Unklarem vorsichtig bin.“
 - Erklärung: Ein guter Grund trennt Fakt und Wertung. Die Fakten kann man nachprüfen, die Wertung bleibt die eigene.
 - Link: [../?via=tutor#tragfaehiger-grund](../?via=tutor#tragfaehiger-grund)

@@ -119,11 +119,11 @@ Nr. | Chromosomen | Lösung | F1 | F2
 - Aufgabe: Eine Laborassistentin will ein Karyogramm anfertigen und untersucht Zellen im Ruhezustand. Sie sieht im Kern keine einzelnen Chromosomen. Welche Erklärung stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Zellen haben keine Chromosomen, weil sie nicht wachsen. – Jede Körperzelle hat Chromosomen. Sie sind nur im Ruhezustand nicht als einzelne Stäbchen zu sehen.
-  - ✗ Die Chromosomen sind zu klein, das Mikroskop vergrößert sie nicht genug. – Dieselben Chromosomen sind kurz vor der Teilung gut zu sehen. Der Grund ist ihre Form, nicht die Vergrößerung.
-  - ✓ Die DNA liegt in ruhenden Zellen lang gestreckt vor und wird erst vor der Teilung zu Stäbchen verpackt. – Genau. Darum nimmt man Zellen, die kurz vor der Teilung stehen.
-  - ✗ Die Chromosomen sind in ruhenden Zellen im Zellplasma, nicht im Kern. – Sie liegen immer im Kern. Sie sind dort nur nicht als einzelne Stäbchen sichtbar.
-- Lösung: Die DNA liegt in ruhenden Zellen lang gestreckt vor und wird erst vor der Teilung zu Stäbchen verpackt.
+  - ✗ Die Zellen haben keine Chromosomen, weil sie sich gerade nicht teilen oder wachsen. – Jede Körperzelle hat Chromosomen. Sie sind nur im Ruhezustand nicht als einzelne Stäbchen zu sehen.
+  - ✗ Die Chromosomen sind zu klein, das Mikroskop vergrößert sie in dieser Zelle nicht genug. – Dieselben Chromosomen sind kurz vor der Teilung gut zu sehen. Der Grund ist ihre Form, nicht die Vergrößerung.
+  - ✗ Die Chromosomen liegen in ruhenden Zellen im Zellplasma und nicht im Kern der Zelle. – Sie liegen immer im Kern. Sie sind dort nur nicht als einzelne Stäbchen sichtbar.
+  - ✓ Im Ruhezustand ist die DNA lang gestreckt, erst vor der Teilung entstehen Stäbchen. – Genau. Darum nimmt man Zellen, die kurz vor der Teilung stehen.
+- Lösung: Im Ruhezustand ist die DNA lang gestreckt, erst vor der Teilung entstehen Stäbchen.
 - Erklärung: Die Form der Chromosomen ändert sich im Zellzyklus. Nur die eng gepackte Form ist einzeln erkennbar.
 - Link: [../?via=tutor#ruhender-kern](../?via=tutor#ruhender-kern)
 

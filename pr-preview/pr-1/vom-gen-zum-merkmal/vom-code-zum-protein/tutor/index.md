@@ -205,10 +205,10 @@ Nr. | Matrize | Lösung | F1 | F2 | F3
 - Aufgabe: Ein Forschungsteam misst in einer Zellkultur nach einer Stunde Gift. Die Menge an neuer mRNA steigt weiter, die Menge an neuem Protein bleibt gleich. Welcher Schritt ist gestört?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Transkription, weil keine neue mRNA mehr entsteht. – Die mRNA-Menge steigt aber weiter. Die Transkription läuft also.
+  - ✗ Die Transkription, weil in der Kultur keine neue mRNA mehr entsteht. – Die mRNA-Menge steigt aber weiter. Die Transkription läuft also.
   - ✓ Die Translation, weil die mRNA da ist, aber nicht abgelesen wird. – Genau. Das Ribosom liest die mRNA nicht in Protein um.
-  - ✗ Beide Schritte, weil neues Protein ausbleibt. – Wären beide gestört, stiege auch die mRNA nicht weiter.
-  - ✗ Keiner, weil die Zelle Protein auch ohne mRNA bilden kann. – Ohne mRNA gibt es kein Rezept, und die Zelle baut kein Protein.
+  - ✗ Beide Schritte sind gestört, weil neues Protein ausbleibt und nichts mehr entsteht. – Wären beide gestört, stiege auch die mRNA nicht weiter.
+  - ✗ Keiner der Schritte, weil die Zelle Protein auch ohne mRNA bilden kann. – Ohne mRNA gibt es kein Rezept, und die Zelle baut kein Protein.
 - Lösung: Die Translation, weil die mRNA da ist, aber nicht abgelesen wird.
 - Erklärung: Die Proteinbiosynthese hat zwei Schritte an zwei Orten. Die Messwerte zeigen, welcher davon gestört ist.
 - Link: [../?via=tutor#ribosom-blockiert](../?via=tutor#ribosom-blockiert)

@@ -106,11 +106,11 @@ Damit hast du den Weg vom Gen zum Merkmal und zu den Regeln der Vererbung durchl
 - Aufgabe: Ein NIPT bei Frau Aydin ist auffällig für Trisomie 21. Wie geht man mit diesem Ergebnis um?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Kind hat Trisomie 21, denn der Test ist ein sicherer Beweis. – Der Test gibt eine Wahrscheinlichkeit an. Ein sicherer Befund ist er nicht.
-  - ✗ Der Test hat sich geirrt, denn ein Bluttest kann nichts zeigen. – Der Test kann Trisomien mit hoher Wahrscheinlichkeit erkennen. Er liefert aber keine Gewissheit.
-  - ✓ Es ist eine Wahrscheinlichkeit, zur Absicherung wird eine Fruchtwasseruntersuchung empfohlen. – So beschreibt es der G-BA. Erst die Untersuchung der Zellen des Kindes sichert den Befund.
+  - ✗ Das Kind hat Trisomie 21, denn der Test liefert einen sicheren Beweis dafür. – Der Test gibt eine Wahrscheinlichkeit an. Ein sicherer Befund ist er nicht.
+  - ✗ Der Test hat sich geirrt, denn ein Bluttest der Mutter kann nichts über das Kind zeigen. – Der Test kann Trisomien mit hoher Wahrscheinlichkeit erkennen. Er liefert aber keine Gewissheit.
+  - ✓ Eine Wahrscheinlichkeit, zur Absicherung empfiehlt man eine Fruchtwasseruntersuchung. – So beschreibt es der G-BA. Erst die Untersuchung der Zellen des Kindes sichert den Befund.
   - ✗ Man wartet ab, denn nur eine Untersuchung nach der Geburt zeigt die Wahrheit. – Auch vor der Geburt ist eine Absicherung möglich, durch die Fruchtwasseruntersuchung.
-- Lösung: Es ist eine Wahrscheinlichkeit, zur Absicherung wird eine Fruchtwasseruntersuchung empfohlen.
+- Lösung: Eine Wahrscheinlichkeit, zur Absicherung empfiehlt man eine Fruchtwasseruntersuchung.
 - Erklärung: Ein auffälliger NIPT ist eine Wahrscheinlichkeit. Für Sicherheit braucht es die Untersuchung der Zellen des Kindes.
 - Link: [../?via=tutor#positiver-test](../?via=tutor#positiver-test)
 

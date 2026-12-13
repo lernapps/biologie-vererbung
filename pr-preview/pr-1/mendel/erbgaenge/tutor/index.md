@@ -165,10 +165,10 @@ Nr. | n | Lösung | F1 | F2
 - Aufgabe: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Frau Leitner sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Verhältnis 3 zu 1 gilt nur im Durchschnitt, bei vier Kindern sind auch andere Ergebnisse möglich. – Genau. Jedes Kind hat die Chance von einem Viertel auf Weiß, unabhängig von den anderen.
-  - ✗ Die Eltern können nicht mischerbig sein, sonst wäre eines der Kinder weiß. – Jedes Kind hat nur eine Chance von einem Viertel auf Weiß. Vier violette Kinder sind gut möglich.
-  - ✗ Bei vier Kindern ist genau eines weiß, die Regel gilt für jede Familie. – Das Verhältnis ist ein Durchschnitt, kein Zwang für einzelne Familien.
-  - ✗ Dann muss das fünfte Kind weiß sein, damit es ausgeglichen ist. – Die Allele „merken“ sich nichts. Jedes Kind hat wieder die gleiche Chance.
-- Lösung: Das Verhältnis 3 zu 1 gilt nur im Durchschnitt, bei vier Kindern sind auch andere Ergebnisse möglich.
+  - ✓ Das Verhältnis 3 zu 1 gilt im Durchschnitt, bei vier Kindern sind andere Ergebnisse möglich. – Genau. Jedes Kind hat die Chance von einem Viertel auf Weiß, unabhängig von den anderen.
+  - ✗ Die Eltern können nicht mischerbig sein, sonst wäre bestimmt mindestens eines der Kinder weiß. – Jedes Kind hat nur eine Chance von einem Viertel auf Weiß. Vier violette Kinder sind gut möglich.
+  - ✗ Bei vier Kindern ist genau eines weiß, denn die Regel gilt für jede einzelne Familie. – Das Verhältnis ist ein Durchschnitt, kein Zwang für einzelne Familien.
+  - ✗ Dann muss das fünfte Kind weiß sein, damit sich das Verhältnis wieder ausgleicht. – Die Allele „merken“ sich nichts. Jedes Kind hat wieder die gleiche Chance.
+- Lösung: Das Verhältnis 3 zu 1 gilt im Durchschnitt, bei vier Kindern sind andere Ergebnisse möglich.
 - Erklärung: Das Quadrat zeigt Wahrscheinlichkeiten, keine Garantien. Erst bei vielen Nachkommen nähert sich das Ergebnis dem Verhältnis.
 - Link: [../?via=tutor#vier-kinder](../?via=tutor#vier-kinder)

@@ -115,11 +115,11 @@ Auf der nächsten Seite bauen Bakterien mit einem fremden Gen ein menschliches P
 - Aufgabe: Zwei braune Mäuse bekommen ein weißes Junges, dessen Albinismus durch das TYR-Gen entsteht. Wie ist das auf Protein-Ebene zu erklären?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide Eltern hatten wenig Tyrosinase und gaben das Enzym weiter. – Enzyme werden nicht vererbt. Vererbt werden die Allele, nach denen jede Zelle das Enzym neu baut.
-  - ✗ Ein Elternteil hat das Junge mit seinem Albinismus angesteckt. – Albinismus ist erblich und steckt nicht an. Außerdem sind beide Eltern braun.
-  - ✓ Das Junge bekam von beiden Eltern je ein verändertes Allel, die Eltern hatten daneben noch ein funktionierendes. – Genau. Jedes Elternteil bildete mit seinem funktionierenden Allel genug Enzym und war braun. Das Junge hat kein funktionierendes Allel.
-  - ✗ Die Eltern hatten genau je ein Allel für Weiß und Braun, das Weiße setzte sich durch. – Dann wären die Eltern selbst weiß. Das veränderte Allel ist rezessiv und zeigt sich nur, wenn kein funktionierendes da ist.
-- Lösung: Das Junge bekam von beiden Eltern je ein verändertes Allel, die Eltern hatten daneben noch ein funktionierendes.
+  - ✗ Beide Eltern hatten wenig Tyrosinase im Körper und gaben dieses Enzym an das Junge weiter. – Enzyme werden nicht vererbt. Vererbt werden die Allele, nach denen jede Zelle das Enzym neu baut.
+  - ✗ Ein Elternteil hat das Junge mit seinem Albinismus angesteckt, auch wenn es selbst braun ist. – Albinismus ist erblich und steckt nicht an. Außerdem sind beide Eltern braun.
+  - ✓ Es erbte von beiden Eltern je ein verändertes Allel, die Eltern hatten noch ein funktionierendes. – Genau. Jedes Elternteil bildete mit seinem funktionierenden Allel genug Enzym und war braun. Das Junge hat kein funktionierendes Allel.
+  - ✗ Die Eltern hatten je ein Allel für Weiß und eines für Braun, und das weiße setzte sich beim Jungen durch. – Dann wären die Eltern selbst weiß. Das veränderte Allel ist rezessiv und zeigt sich nur, wenn kein funktionierendes da ist.
+- Lösung: Es erbte von beiden Eltern je ein verändertes Allel, die Eltern hatten noch ein funktionierendes.
 - Erklärung: Ein funktionierendes Allel reicht für genug Enzym. Das Merkmal Albinismus zeigt sich nur, wenn beide Allele verändert sind.
 - Link: [../?via=tutor#braune-eltern](../?via=tutor#braune-eltern)
 
@@ -129,9 +129,9 @@ Auf der nächsten Seite bauen Bakterien mit einem fremden Gen ein menschliches P
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Kind nimmt zu viel Phenylalanin auf, weil es mehr trinkt als andere. – Die Menge der Nahrung ist nicht die Ursache. Ein gesundes Kind setzt dieselbe Menge um.
-  - ✓ Das Enzym fehlt in funktionierender Form, darum wird Phenylalanin nicht umgesetzt. – Genau. Mit zwei veränderten Allelen gibt es keine funktionierende Phenylalaninhydroxylase.
+  - ✓ Das Enzym arbeitet nicht, darum wird Phenylalanin nicht umgesetzt. – Genau. Mit zwei veränderten Allelen gibt es keine funktionierende Phenylalaninhydroxylase.
   - ✗ Die Zellen bilden aus Tyrosin neues Phenylalanin und überfüllen das Blut. – Die Umsetzung läuft in die andere Richtung, von Phenylalanin zu Tyrosin.
   - ✗ Das PAH-Gen wird nicht abgelesen, darum bildet der Körper mehr Phenylalanin. – Das Gen enthält nur den Bauplan für das Enzym. Es bildet keinen Stoff und erhöht auch keinen Wert.
-- Lösung: Das Enzym fehlt in funktionierender Form, darum wird Phenylalanin nicht umgesetzt.
+- Lösung: Das Enzym arbeitet nicht, darum wird Phenylalanin nicht umgesetzt.
 - Erklärung: Ohne das Enzym fehlt der Umsetzungsschritt. Der Stoff davor, Phenylalanin, staut sich.
 - Link: [../?via=tutor#pku-blut](../?via=tutor#pku-blut)
