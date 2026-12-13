@@ -40,12 +40,12 @@ export const FAMILIES: Family[] = [
     persons: [
       { id: "I-1", sex: "m", affected: true },
       { id: "I-2", sex: "f", affected: false },
-      { id: "II-1", sex: "f", affected: true, parents: ["I-1", "I-2"] },
-      { id: "II-2", sex: "m", affected: true, parents: ["I-1", "I-2"] },
-      { id: "II-3", sex: "f", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-1", sex: "m", affected: true, parents: ["I-1", "I-2"] },
+      { id: "II-2", sex: "f", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-3", sex: "f", affected: true, parents: ["I-1", "I-2"] },
       { id: "II-4", sex: "m", affected: false },
-      { id: "III-1", sex: "m", affected: false, parents: ["II-1", "II-4"] },
-      { id: "III-2", sex: "f", affected: true, parents: ["II-1", "II-4"] },
+      { id: "III-1", sex: "m", affected: false, parents: ["II-3", "II-4"] },
+      { id: "III-2", sex: "f", affected: true, parents: ["II-3", "II-4"] },
     ],
   },
   {
@@ -54,14 +54,31 @@ export const FAMILIES: Family[] = [
       { id: "I-1", sex: "m", affected: false },
       { id: "I-2", sex: "f", affected: false },
       { id: "II-1", sex: "m", affected: true, parents: ["I-1", "I-2"] },
-      { id: "II-2", sex: "f", affected: false, parents: ["I-1", "I-2"] },
-      { id: "II-3", sex: "m", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-2", sex: "m", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-3", sex: "f", affected: false, parents: ["I-1", "I-2"] },
       { id: "II-4", sex: "m", affected: false },
-      { id: "III-1", sex: "m", affected: true, parents: ["II-2", "II-4"] },
-      { id: "III-2", sex: "f", affected: false, parents: ["II-2", "II-4"] },
+      { id: "III-1", sex: "m", affected: true, parents: ["II-3", "II-4"] },
+      { id: "III-2", sex: "f", affected: false, parents: ["II-3", "II-4"] },
+    ],
+  },
+  // a fourth family only for the explanation on the page, never in the exercise
+  {
+    erbgang: "ar",
+    persons: [
+      { id: "I-1", sex: "m", affected: false },
+      { id: "I-2", sex: "f", affected: false },
+      { id: "II-1", sex: "m", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-2", sex: "f", affected: false, parents: ["I-1", "I-2"] },
+      { id: "II-3", sex: "m", affected: false },
+      { id: "III-1", sex: "f", affected: true, parents: ["II-2", "II-3"] },
+      { id: "III-2", sex: "m", affected: false, parents: ["II-2", "II-3"] },
+      { id: "III-3", sex: "f", affected: false, parents: ["II-2", "II-3"] },
     ],
   },
 ];
+
+/** The first three families are for the exercise, the fourth only for the explanation. */
+const EXERCISE_FAMILIES = 3;
 
 export interface Placed {
   person: Person;
@@ -183,7 +200,7 @@ export type Answer = Erbgang;
 const MODES: Erbgang[] = ["ad", "ar", "xr"];
 
 export function generate(seed: number, _props?: Props): Task {
-  return { family: seed % FAMILIES.length };
+  return { family: seed % EXERCISE_FAMILIES };
 }
 
 export const solution = (task: Task): Answer => (FAMILIES[task.family] as Family).erbgang;

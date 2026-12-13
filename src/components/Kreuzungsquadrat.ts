@@ -121,7 +121,7 @@ const fill = (text: string, task: Task, props: Props) => {
 };
 
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
-  return { task: fill(props.task, task, props), solution: solution(task).join(", ") };
+  return { task: fill(props.task, task, props), solution: show(solution(task), task, props) };
 }
 
 export function template(props: Props, _lang: string): string {
@@ -137,8 +137,9 @@ export function params(task: Task, props: Props, _lang: string): Record<string, 
   };
 }
 
-export function show(answer: Answer, _task?: Task, _props?: Props, _lang?: string): string {
-  return answer.join(", ");
+export function show(answer: Answer, task?: Task, props?: Props, _lang?: string): string {
+  const letter = (task === undefined ? undefined : props?.traits[task.trait]?.letter) ?? "A";
+  return answer.map((g) => g.replace(/A/g, letter.toUpperCase()).replace(/a/g, letter.toLowerCase())).join(", ");
 }
 
 export { fill };

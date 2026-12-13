@@ -24,12 +24,12 @@ blocks:
             text: |
               Ein Bakterium hat keinen Zellkern. Seine DNA liegt als Ring im Zellplasma, dazu kommen kleine zusätzliche Ringe, die **Plasmide**. Ein Plasmid verdoppelt sich selbst und lässt sich leicht von einem Bakterium ins andere bringen. Darum eignet es sich als Fähre für ein fremdes Gen.
 
-              Zum Zerschneiden der DNA dient ein **Restriktionsenzym**, die „Schere“. Es schneidet an einer bestimmten kurzen Basenfolge, zum Beispiel EcoRI an GAATTC, und lässt an den Schnittstellen überstehende Enden zurück, die „klebrigen Enden“. Weil dasselbe Enzym an jeder passenden Stelle schneidet, passen die Enden des Plasmids und des Gens zusammen. Zum Zusammenfügen dient die **Ligase**, der „Kleber“. Sie verbindet die Enden wieder zu einem geschlossenen Ring.
+              Zum Zerschneiden der DNA dient ein **Restriktionsenzym**, die „Schere“. Es schneidet an einer bestimmten kurzen Basenfolge, zum Beispiel EcoRI an GAATTC, und lässt an den Schnittstellen überstehende Enden zurück, die „klebrigen Enden“. Sie haften aneinander, weil sich ihre Basen paaren. Weil dasselbe Enzym an jeder passenden Stelle schneidet, passen die Enden des Plasmids und des Gens zusammen. Zum Zusammenfügen dient die **Ligase**, der „Kleber“. Sie ist ein Enzym und verbindet die Enden wieder zu einem geschlossenen Ring.
 
               Das ist vereinfacht dargestellt: In der Praxis verwendet man eine Form des Gens, die Bakterien lesen können. Das neue Plasmid kommt in ein Bakterium. Dieses liest das fremde Gen ab und baut das Protein, denn der genetische Code gilt fast überall gleich. Die Bakterien vermehren sich in kurzer Zeit zu Milliarden, und jedes bildet das Protein.
           - type: text
             text: |
-              Nicht jedes Bakterium nimmt das Plasmid auf. Darum trägt das Plasmid zusätzlich ein **Resistenzgen** gegen ein Antibiotikum. Gibt man die Bakterien auf einen Nährboden mit diesem Antibiotikum, wachsen nur die, die ein Plasmid haben. Manche Plasmide schließen sich aber auch ohne das fremde Gen wieder. Ob das Gen im Plasmid steckt, muss man darum noch gesondert prüfen.
+              Nicht jedes Bakterium nimmt das Plasmid auf. Darum trägt das Plasmid zusätzlich ein **Resistenzgen** gegen ein Antibiotikum. Ein Antibiotikum tötet Bakterien ab. Gibt man die Bakterien auf einen Nährboden mit diesem Antibiotikum, überleben nur die, die ein Plasmid haben, und wachsen zu einer **Kolonie** heran, einem sichtbaren Häufchen aus den Nachkommen einer Zelle. Manche Plasmide schließen sich aber auch ohne das fremde Gen wieder. Ob das Gen im Plasmid steckt, muss man darum noch gesondert prüfen.
       - type: section
         id: fall
         title: Ein Fall zum Abwägen

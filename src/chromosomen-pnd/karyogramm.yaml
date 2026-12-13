@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Karyogramm
-description: In einem Karyogramm des Menschen die Chromosomen nach Paaren ordnen, die Geschlechtschromosomen erkennen und eine abweichende Chromosomenzahl finden.
+description: In einem Karyogramm des Menschen die Chromosomen nach Paaren ordnen, die Geschlechtschromosomen erkennen und eine andere Chromosomenzahl finden.
 competencies: [karyogramm]
 blocks:
   - type: section

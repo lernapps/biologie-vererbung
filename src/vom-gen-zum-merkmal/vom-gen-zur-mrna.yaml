@@ -14,7 +14,7 @@ blocks:
           Am Ende dieser Seite kannst du beschreiben, wie die Zelle ein **Gen** in eine Kopie, die **mRNA**, umschreibt. Das ist der erste Teil der **Proteinbiosynthese**, also des Baus von Proteinen.
   - type: section
     id: einstieg
-    title: Ein Rezeptbuch, das die Küche nicht verlässt
+    title: Ein Rezeptbuch, das im Regal bleibt
     blocks:
       - type: text
         text: |

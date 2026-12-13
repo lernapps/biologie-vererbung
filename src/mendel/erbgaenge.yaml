@@ -11,7 +11,7 @@ blocks:
         text: |
           Mendel kreuzte seine violetten Erbsen weiter. Von 929 Pflanzen der nächsten Generation blühten 705 violett und 224 weiß. Das Weiß war also zurück. Tarik fragt: „Wie oft kommt es wieder, und kann man das vorher ausrechnen?“
 
-          Am Ende dieser Seite kannst du mit einem **Kreuzungsschema** vorhersagen, wie ein Merkmal nach den **mendelschen Regeln** vererbt wird.
+          Am Ende dieser Seite kannst du mit einem **Kreuzungsquadrat** vorhersagen, wie ein Merkmal nach den **mendelschen Regeln** vererbt wird.
   - type: section
     id: erklaerung
     title: Ein Quadrat für den Zufall
@@ -122,7 +122,7 @@ blocks:
         explanation: Ein Viertel von 929 ist etwa 232. Mendel zählte 224 weiße, also wenig weniger, was zum Durchschnitt passt.
       - type: single-choice
         id: vier-kinder
-        text: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Frau Leitner sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
+        text: Zwei mischerbige Eltern (Vv) bekommen vier Kinder, und alle vier haben violette Blüten. Tarik sagt, dann stimme das Verhältnis 3 zu 1 nicht. Was ist richtig?
         options:
           - text: Das Verhältnis 3 zu 1 gilt im Durchschnitt, bei vier Kindern sind andere Ergebnisse möglich.
             correct: true

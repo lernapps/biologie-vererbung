@@ -36,7 +36,7 @@ test("generations and layout", () => {
 });
 
 test("the three families show different patterns", () => {
-  expect(FAMILIES.map((f) => f.erbgang)).toEqual(["ar", "ad", "xr"]);
+  expect(FAMILIES.slice(0, 3).map((f) => f.erbgang)).toEqual(["ar", "ad", "xr"]);
   const ar = FAMILIES[0]!.persons;
   // recessive: healthy parents with an affected child
   expect(ar.find((p) => p.id === "II-1")?.affected).toBe(true);
