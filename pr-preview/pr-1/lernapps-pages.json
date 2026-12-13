@@ -14,8 +14,15 @@
       ]
     },
     {
-      "path": "vom-gen-zum-merkmal/proteinbiosynthese/",
-      "title": "Vom Rezept zum Protein",
+      "path": "vom-gen-zum-merkmal/vom-gen-zur-mrna/",
+      "title": "Vom Gen zur mRNA",
+      "competencies": [
+        "proteinbiosynthese"
+      ]
+    },
+    {
+      "path": "vom-gen-zum-merkmal/vom-code-zum-protein/",
+      "title": "Vom Code zum Protein",
       "competencies": [
         "proteinbiosynthese"
       ]
