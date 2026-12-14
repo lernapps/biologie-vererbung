@@ -1,0 +1,151 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Gen zur mRNA
+description: Beschreiben, wie eine Zelle ein Gen im Zellkern in eine Kopie, die mRNA, umschreibt (Transkription).
+competencies: [proteinbiosynthese]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage der Stunde
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor fragt die Klasse 9b: „Die DNA liegt im Zellkern. Proteine werden aber außerhalb gebaut. Wie kommt das Rezept dorthin?“
+
+          Am Ende dieser Seite kannst du beschreiben, wie die Zelle ein **Gen** in eine Kopie, die **mRNA**, umschreibt. Das ist der erste Teil der **Proteinbiosynthese**, also des Baus von Proteinen.
+  - type: section
+    id: einstieg
+    title: Ein Rezeptbuch, das im Regal bleibt
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor hat ein Rezeptbuch mitgebracht. Tarik fragt: „Warum darf es nicht an den Herd?“ Lena meint: „Wir schreiben das Rezept ab und kochen mit dem Zettel.“
+
+          Die Klasse nimmt das Bild als Modell: Die Bände im Regal sind die **Chromosomen**, lange Pakete aus DNA. Ein Rezept darin ist ein Gen, das Gericht ein Protein, und was am Tisch zu sehen ist, ein Merkmal.
+      - type: figure
+        image: images/rezeptbuch.svg
+        alt: Ein Bücherregal mit Paaren von Büchern. Jedes Paar besteht aus zwei gleich großen Bänden, einem mit Streifen und einem mit Punkten. Davor liegt ein Band aufgeschlagen. Links steht ein Rezept, eine Zeile ist farbig hervorgehoben, rechts steht ein Teller mit einem Gericht.
+        caption: Das Rezeptbuch als Bild für die Erbinformation. Jedes Chromosom ist ein Band, und von jeder Sorte gibt es zwei Bände, einen gestreiften von der Mutter und einen gepunkteten vom Vater. Ein Gen ist ein Rezept, das Protein ist das Gericht.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+      - type: figure
+        image: images/zoom-leiste-nm.svg
+        alt: Eine Größenleiste mit vier Stufen, von links nach rechts Zentimeter, Millimeter, Mikrometer und Nanometer. Die Stufe Nanometer ist hervorgehoben.
+        caption: Alles auf dieser Seite spielt sich im Bereich der Nanometer ab. Ein Nanometer ist ein Millionstel Millimeter. Ein DNA-Doppelstrang ist nur etwa 2 nm dick.
+        source: "zoom-leiste-nm.svg aus lernapps/biologie-immunsystem, abgeleitet von zoom-leiste-um.svg aus lernapps/biologie-zelle"
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+  - type: section
+    id: erklaerung
+    title: Das Rezept wird kopiert
+    blocks:
+      - type: text
+        text: |
+          In Zellen mit **Zellkern** liegt die DNA im Kern. Sie ist sehr lang, und es gibt nur zwei Sätze davon pro Zelle, einen von der Mutter und einen vom Vater. Darum schützt sie eine doppelte Hülle mit winzigen Löchern, den **Kernporen**. Die DNA selbst ist viel zu lang für eine Kernpore und bleibt im Kern. Die Pore ist ein Tor mit Kontrolle: Kurze Stoffe werden mit Hilfsproteinen hinausgebracht.
+
+          Ein **Gen** ist ein Abschnitt der DNA mit dem Bauplan für ein Protein. Braucht die Zelle das Protein, öffnet ein Enzym die DNA am Gen, die **RNA-Polymerase**. Ihre Form passt an die DNA wie ein Schlüssel ins Schloss, und sie baut Stück für Stück die Kopie. Am Anfang jedes Gens liegt ein Startsignal in der DNA, am Ende ein Endsignal. Die Polymerase erkennt beide, darum kopiert sie genau ein Gen. Sie fährt an einem der beiden Stränge entlang, dem **Matrizenstrang**. Er dient als Vorlage, an ihm werden die Bausteine gepaart. Der andere Strang würde eine andere Kopie liefern, die nicht zum Rezept passt. Daneben baut sie Baustein für Baustein eine neue Kette, die **mRNA** (englisch „messenger“, Bote). Dieser Schritt heißt **Transkription**.
+
+          Für die Paarung gilt: Zu A kommt U, zu T kommt A, zu G kommt C, zu C kommt G. In der RNA steht **U (Uracil)** statt T. Die mRNA ist ein einzelner Strang und enthält nur ein Gen. Weil sie so kurz ist, passt sie durch die Kernpore ins **Zellplasma**, das flüssige Innere der Zelle außerhalb des Kerns. Dort liest ein **Ribosom** sie und baut das Protein, mehr dazu auf der nächsten Seite. Das Original bleibt sicher im Kern. Die DNA bleibt unverändert. Die mRNA ist eine Arbeitskopie und wird nach einiger Zeit wieder abgebaut.
+      - type: labelled-figure
+        image: images/transkription.svg
+        alt: Ein DNA-Doppelstrang liegt waagerecht, in der Mitte ist er aufgetrennt. Marker 1 steht am Doppelstrang links, Marker 2 am unteren Einzelstrang, dem Matrizenstrang. Marker 3 sitzt auf der gelben RNA-Polymerase, die auf dem Matrizenstrang nach rechts fährt. Marker 4 steht am mRNA-Strang, der hinter der Polymerase nach links unten wegläuft. Die DNA bleibt als Doppelstrang erhalten.
+        caption: "Transkription. Die Basen haben Farbe und Form: A orange mit Kreis, T blau mit Quadrat, G grün mit Raute, C violett mit Dreieck. In der mRNA steht statt T das U, blau mit Quadrat und Querstrich."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+        labels:
+          - { marker: "1", x: 9, y: 36, text: DNA-Doppelstrang }
+          - { marker: "2", x: 52, y: 68, text: Matrizenstrang }
+          - { marker: "3", x: 60, y: 51, text: RNA-Polymerase }
+          - { marker: "4", x: 18, y: 70, text: mRNA }
+  - type: section
+    id: grenzen
+    title: Wo das Rezeptbuch nicht passt
+    blocks:
+      - type: note
+        title: Der Vergleich hat Grenzen
+        blocks:
+          - type: text
+            text: |
+              Lena und Tarik hatten beide recht: Das Original bleibt im Regal, und mit dem Zettel wird gekocht. Der Zettel ist die mRNA. Anders als in der Küche kopiert die Zelle aber nur das eine Gen, das sie gerade braucht, und die Kopie wird nach einiger Zeit wieder abgebaut.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Transkription
+        blocks:
+          - type: text
+            text: Im Zellkern kopiert die RNA-Polymerase ein Gen vom Matrizenstrang in eine mRNA. Die Paarung ist A–U, T–A, G–C, C–G. Die DNA bleibt im Kern, die mRNA geht durch die Kernpore.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: paarung-matrize
+        text: Im Reagenzglas kopiert eine RNA-Polymerase ein Stück DNA. Der Matrizenstrang lautet ATTGC. Welche mRNA entsteht?
+        options:
+          - text: GCAAU
+            correct: false
+            info: Das ist die Folge von hinten gelesen. Die Paarung gilt aber Base für Base in der Richtung, in der die Polymerase wandert.
+          - text: AUUGC
+            correct: false
+            info: Das ist die Matrize, nur mit U statt T abgeschrieben. Gepaart wird aber A mit U, T mit A, G mit C und C mit G.
+          - text: UAACG
+            correct: true
+            info: Genau. Zu A kommt U, zu T kommt A, zu G kommt C, zu C kommt G.
+          - text: TAACG
+            correct: false
+            info: In der RNA gibt es kein T. Wo ein T verlangt wäre, steht U.
+        explanation: Die mRNA wird an der Matrize gepaart. Sie hat die passenden Gegenbausteine, nicht dieselben.
+      - type: single-choice
+        id: mias-fehler
+        text: "Zum Matrizenstrang ATG schreibt Mia die mRNA TAC. Welcher Fehler steckt darin?"
+        options:
+          - text: Sie hat die Matrize abgeschrieben, statt sie zu paaren.
+            correct: false
+            info: Abgeschrieben wäre es AUG oder ATG. TAC ist aber gepaart, denn zu A kommt U, zu T kommt A, zu G kommt C.
+          - text: Sie hat von hinten gelesen und dann gepaart.
+            correct: false
+            info: Von hinten gepaart ergäbe CAU. Mias Folge TAC hat die richtigen Gegenbausteine, nur nicht alle.
+          - text: Es steckt kein Fehler darin, denn TAC ist die mRNA.
+            correct: false
+            info: Zu A gehört in der mRNA U, nicht T. Die richtige mRNA ist UAC.
+          - text: Sie hat richtig gepaart, aber T statt U geschrieben.
+            correct: true
+            info: Genau. UAC wäre richtig, in der RNA steht U an der Stelle von T.
+        explanation: Die Paarung ist A–U, T–A, G–C, C–G. In der mRNA gibt es kein T.
+      - type: single-choice
+        id: zelle-ohne-kern
+        text: Ein Forscher entfernt aus einer Zelle den Zellkern. Die Zelle baut noch einige Stunden Protein, dann nicht mehr. Welche Erklärung passt?
+        options:
+          - text: Die DNA liegt auch im Zellplasma und wird dort bald aufgebraucht.
+            correct: false
+            info: Die DNA der Zelle liegt im Kern, und beim Ablesen wird sie nicht aufgebraucht.
+          - text: Die Ribosomen haben eine Kopie der DNA gespeichert und lesen die weiter.
+            correct: false
+            info: Ribosomen speichern kein Rezept. Sie lesen die mRNA, die ihnen vorliegt.
+          - text: Die Zelle bildet auch ohne Kern neue mRNA, nur sehr viel langsamer.
+            correct: false
+            info: Neue mRNA entsteht nur im Kern, durch die RNA-Polymerase am Gen.
+          - text: Die vorhandene mRNA wird noch abgelesen, neue entsteht nicht mehr.
+            correct: true
+            info: Genau. Ohne Kern fehlt die Polymerase am Gen, und die alte mRNA wird nach einiger Zeit abgebaut.
+        explanation: Das Rezept steckt in der kurzlebigen mRNA. Sobald sie abgebaut ist und keine neue entsteht, endet die Proteinherstellung.
+      - type: matching
+        id: teil-aufgabe
+        text: Ordne jedem Teil die Aufgabe zu, die es bei der Transkription hat.
+        pairs:
+          - { left: Kernpore, right: lässt die mRNA kontrolliert hinaus und die DNA nicht }
+          - { left: RNA-Polymerase, right: öffnet die DNA und baut daraus die Kopie }
+          - { left: Matrizenstrang, right: dient als Vorlage für die Paarung }
+          - { left: mRNA, right: bringt das Rezept in das Zellplasma }
+        distractors:
+          - bleibt als Original im Zellkern liegen
+        explanation: Jedes Teil hat seine Aufgabe, und aus seinem Bau folgt sie. Die Kernpore ist ein Tor, die Polymerase ein Enzym, der Matrizenstrang die Vorlage und die mRNA der Zettel.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: Auf der nächsten Seite folgt der zweite Schritt. Das Ribosom liest die mRNA und baut mit dem genetischen Code das Protein.

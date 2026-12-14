@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Bau der Chromosomen und Meiose kurz wiederholt.
+recap: [biologie/chromosomen, biologie/meiose]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Wenn nicht, lies die kurze Erinnerung.
+
+      **Bau der Chromosomen.** Ich kann den Bau eines Chromosoms beschreiben und Ein-Chromatid-, Zwei-Chromatid- und homologe Chromosomen unterscheiden. Ein Chromosom ist ein stark verpackter DNA-Faden. Vor der Teilung besteht es aus zwei Chromatiden, die am Zentromer zusammenhängen. Homologe Chromosomen sind die zwei Chromosomen eines Paares, eines von der Mutter und eines vom Vater.
+
+      **Meiose.** Ich kann das Prinzip der Meiose beschreiben und erklären, warum Keimzellen einen einfachen Chromosomensatz haben und Geschwister verschieden sind. In der ersten Teilung der Meiose trennen sich die homologen Chromosomen eines Paares, in der zweiten die Chromatiden. So entstehen vier Keimzellen mit je einem Chromosom jeder Sorte, beim Menschen mit 23 Chromosomen.
+  - type: self-test
+    question: Wie viele Chromosomen hat eine Körperzelle des Menschen, und wie viele eine Keimzelle?
+    options:
+      - text: 46 in der Körperzelle und 23 in der Keimzelle.
+        correct: true
+        info: Die Meiose halbiert die Zahl. Bei der Befruchtung kommen wieder 46 zusammen.
+      - text: 23 in der Körperzelle und 46 in der Keimzelle.
+        correct: false
+        info: Es ist umgekehrt. Die Keimzelle hat nur einen Satz.
+      - text: 46 in beiden, denn die Zahl bleibt gleich.
+        correct: false
+        info: Dann hätte ein Kind nach der Befruchtung 92 Chromosomen.
+    right: Richtig.
+    wrong: Lies die Erinnerung noch einmal.

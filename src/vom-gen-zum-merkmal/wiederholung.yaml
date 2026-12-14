@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Was du aus der Zelllehre für dieses Kapitel brauchst, kurz wiederholt.
+recap: [biologie/dna-modell, biologie/proteine, biologie/enzyme, biologie/bakterienzelle]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Wenn nicht, lies die kurze Erinnerung dazu.
+
+      **DNA-Modell.** Ich kann mit einem einfachen DNA-Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Die DNA ist eine lange Doppelkette aus vier Bausteinen, den Basen A, T, G und C. Die Reihenfolge der Basen ist die Information. A paart sich immer mit T, G immer mit C.
+
+      **Proteine.** Ich kann beschreiben, dass Proteine aus Aminosäuren bestehen und im Körper als Baustoffe, Enzyme, Hormone oder Antikörper viele Aufgaben haben. Es gibt 20 verschiedene Aminosäuren. Sie hängen wie Perlen an einer Kette. Die Reihenfolge entscheidet, wie sich die Kette faltet und was das Protein kann.
+
+      **Enzyme.** Ich kann mit dem Schlüssel-Schloss-Modell erklären, wie ein Enzym einen bestimmten Stoff umsetzt. Ein Enzym ist ein Protein, in dessen Form genau ein Stoff passt wie ein Schlüssel in ein Schloss.
+
+      **Bakterienzelle.** Ich kann den Bau einer Bakterienzelle beschreiben und sie von Tier- und Pflanzenzellen abgrenzen. Ein Bakterium hat keinen Zellkern. Seine DNA liegt als Ring frei im Zellplasma, dazu kommen kleine zusätzliche DNA-Ringe, die Plasmide.
+  - type: self-test
+    question: Wie viele verschiedene Basen hat die DNA, und wie paaren sie sich?
+    options:
+      - text: Vier, A paart mit T und G paart mit C.
+        correct: true
+        info: Genau so passen die Basen in der Doppelkette zusammen.
+      - text: Vier, A paart mit G und T paart mit C.
+        correct: false
+        info: A und G passen nicht zusammen. A passt zu T.
+      - text: Zwanzig, so viele wie Aminosäuren.
+        correct: false
+        info: Zwanzig ist die Zahl der Aminosäuren, nicht der Basen.
+    right: Richtig. Damit kannst du weitermachen.
+    wrong: Lies die Erinnerung zum DNA-Modell noch einmal.
+  - type: self-test
+    question: Ein Enzym verliert durch eine Veränderung seine Form. Was ist die wahrscheinlichste Folge?
+    options:
+      - text: Der Stoff passt nicht mehr hinein, das Enzym arbeitet nicht mehr.
+        correct: true
+        info: Wie ein Schlüssel, der nicht mehr ins Schloss passt.
+      - text: Das Enzym arbeitet schneller, weil es leichter ist.
+        correct: false
+        info: Die Form entscheidet, ob der Stoff passt, nicht das Gewicht.
+      - text: Das Enzym wird zu einer Aminosäure.
+        correct: false
+        info: Ein Enzym ist eine Kette aus vielen Aminosäuren, nicht eine einzelne.
+    right: Richtig.
+    wrong: Lies die Erinnerung zu den Enzymen noch einmal.

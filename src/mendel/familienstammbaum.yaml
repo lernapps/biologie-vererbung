@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Familienstammbäume auswerten
+description: Einen Familienstammbaum mit einem eindeutigen Erbgang auswerten und den Erbgang begründen.
+competencies: [familienstammbaum]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage der Stunde
+    blocks:
+      - type: text
+        text: |
+          Herr Okafor zeigt einen Stammbaum einer erfundenen Familie. Zwei Eltern haben eine normale Haut- und Haarfarbe, ihr Kind hat Albinismus (OCA1). Mia fragt: „Wie kann das sein, wenn beide Eltern das Merkmal nicht haben?“
+
+          Am Ende dieser Seite kannst du einen **Familienstammbaum** mit einem eindeutigen Erbgang auswerten.
+  - type: section
+    id: erklaerung
+    title: Wie man einen Stammbaum liest
+    blocks:
+      - type: section
+        id: symbole
+        title: Die Symbole
+        blocks:
+          - type: text
+            text: |
+              Ein Stammbaum zeigt, wer in einer Familie ein Merkmal hat. Ein **Quadrat** ist ein Mann, ein **Kreis** eine Frau. Ist das Symbol **ausgefüllt**, hat die Person das Merkmal, sonst nicht. Eine waagerechte Linie verbindet ein Paar, senkrechte Linien führen zu den Kindern. Römische Zahlen nennen die Generation, arabische Zahlen die Person darin. II-1 ist also die erste Person der zweiten Generation.
+          - type: vue-component
+            component: StammbaumAnsicht
+            props:
+              family: 3
+              alt: "Ein Stammbaum über drei Generationen. Das Paar I-1 und I-2 ist ohne Merkmal. Ihre Kinder II-1 Mann und II-2 Frau sind ebenfalls ohne Merkmal. II-2 und II-3 haben die Kinder III-1 Frau, III-2 Mann und III-3 Frau, nur III-1 ist ausgefüllt."
+              caption: Ein erfundener Stammbaum. Ausgefüllt sind Personen, die das Merkmal zeigen.
+            nojs: "Ein Stammbaum über drei Generationen. Das Paar I-1 (Mann) und I-2 (Frau) hat das Merkmal nicht. Ihre Kinder II-1 (Mann) und II-2 (Frau) haben es auch nicht. II-2 und II-3 (Mann) haben die Kinder III-1 (Frau, hat das Merkmal), III-2 (Mann) und III-3 (Frau)."
+      - type: section
+        id: kriterien
+        title: Woran man den Erbgang erkennt
+        blocks:
+          - type: text
+            text: |
+              Die Begriffe **autosomal** und **X-chromosomal** sagen, wo das Gen liegt. Autosomal heißt: auf einem Chromosom, das kein Geschlechtschromosom ist. X-chromosomal heißt: auf dem X-Chromosom. Eine Frau hat zwei X, ein Mann ein X und ein Y.
+
+              Du fragst zuerst: Haben Eltern ohne das Merkmal Kinder mit dem Merkmal? Und: Sind Männer und Frauen etwa gleich oft betroffen? Die Merkmale unten sind Hinweise, keine Beweise. Bei wenigen Personen passt oft mehr als ein Erbgang, dann wählt man den wahrscheinlichsten.
+
+              **Autosomal rezessiv.** Eltern ohne das Merkmal können ein Kind mit dem Merkmal haben. Beide Eltern sind dann mischerbig (Aa) und tragen das Allel, ohne es zu zeigen. Das Merkmal kann eine Generation überspringen. Albinismus OCA1 ist so vererbt. Ein Kind zweier Mischerbiger ist mit 25 % Wahrscheinlichkeit betroffen (aa).
+
+              **Autosomal dominant.** Hier steht A für das Allel, das das Merkmal bewirkt. Jedes betroffene Kind hat mindestens ein betroffenes Elternteil. Das Merkmal tritt meist in jeder Generation auf. Eltern ohne das Merkmal (aa) haben nur Kinder ohne das Merkmal. Zwei betroffene mischerbige Eltern (Aa) können aber auch ein gesundes Kind (aa) haben. Bei Aa × aa ist ein Kind mit 50 % Wahrscheinlichkeit betroffen.
+
+              **X-chromosomal rezessiv.** Betroffen sind fast nur Männer. Ein Mann hat nur ein X-Chromosom und bekommt es von der Mutter. Hat dieses X ein verändertes Allel, zeigt es sich sofort, denn es gibt kein zweites X, das es ausgleicht. Frauen haben zwei X und brauchen zwei veränderte Allele. Darum sind sie meist gesunde **Überträgerinnen**. Die Rot-Grün-Schwäche ist so vererbt. Etwa 9 von 100 Männern sind betroffen, aber nur etwa 8 von 1000 Frauen.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Stammbaum lesen
+        blocks:
+          - type: text
+            text: Eltern ohne das Merkmal und ein Kind mit dem Merkmal sprechen für autosomal rezessiv. Hat jedes betroffene Kind ein betroffenes Elternteil, spricht das für autosomal dominant. Fast nur Männer betroffen, Mütter gesund, spricht für X-chromosomal rezessiv.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: StammbaumAufgabe
+        id: stammbaum-erbgang
+        props:
+          task: Sieh dir den Stammbaum einer erfundenen Familie an. Wähle den Erbgang, der am besten zu ihm passt.
+          alt: "Ein Stammbaum über drei Generationen mit {n} Personen, davon sind {a} betroffen und ausgefüllt."
+          legend: "Quadrat Mann, Kreis Frau, ausgefüllt hat das Merkmal. Die Linie zwischen zwei Personen ist ein Paar, die Linien darunter führen zu ihren Kindern."
+          names:
+            ad: autosomal dominant
+            ar: autosomal rezessiv
+            xr: X-chromosomal rezessiv
+          mistakes:
+            - "Bei autosomal dominant hat jedes betroffene Kind ein betroffenes Elternteil. Prüfe, ob das in dieser Familie stimmt, und ob gesunde Eltern betroffene Kinder haben."
+            - "Bei autosomal rezessiv sind Männer und Frauen etwa gleich oft betroffen, und betroffene Kinder haben oft gesunde Eltern. Prüfe, ob beides hier zutrifft."
+            - "Bei X-chromosomal rezessiv sind fast nur Männer betroffen. Prüfe, ob in dieser Familie auch Frauen betroffen sind, und von wem die betroffenen Söhne das X haben."
+        examples:
+          accepted:
+            - seed: 1
+              answer: ad
+            - seed: 2
+              answer: xr
+          rejected:
+            - seed: 1
+              answer: ar
+            - seed: 2
+              answer: ar
+      - type: number
+        id: wiederholung-risiko
+        text: Zwei gesunde Eltern bekommen ein Kind mit Albinismus OCA1. Wie wahrscheinlich ist es in Prozent, dass ihr nächstes Kind auch Albinismus hat?
+        answer: 25
+        tolerance: 0
+        unit: "%"
+        mistakes:
+          - answer: 50
+            message: "50 % gelten bei Aa × aa. Beide Eltern sind gesund, also mischerbig Aa und nicht aa."
+          - answer: 75
+            message: "75 % ist die Wahrscheinlichkeit für ein gesundes Kind. Gefragt ist die für ein betroffenes."
+          - answer: 100
+            message: "Dann wäre jedes Kind betroffen. Die Eltern geben aber jeweils zufällig eines ihrer zwei Allele weiter."
+        explanation: Beide Eltern sind Aa. Im Kreuzungsquadrat ist ein Feld von vier aa, also 25 %.
+      - type: single-choice
+        id: betroffene-eltern
+        text: In einer Familie haben zwei betroffene Eltern ein gesundes Kind. Welcher Erbgang kommt dafür in Frage?
+        options:
+          - text: Autosomal rezessiv, denn beide Eltern sind aa und geben beide a weiter.
+            correct: false
+            info: Dann wären alle Kinder aa und betroffen. Ein gesundes Kind ist dort nicht möglich.
+          - text: Autosomal dominant, denn die Eltern sind mischerbig (Aa).
+            correct: true
+            info: Genau. Aa × Aa kann ein Kind aa haben, und das ist gesund, weil es zweimal das Allel a bekam.
+          - text: X-chromosomal rezessiv, denn Töchter bekommen ein X vom Vater.
+            correct: false
+            info: Bei X-rezessiv wären beide Eltern betroffen, und dann hätten alle Kinder das Merkmal.
+          - text: Kein Erbgang, denn betroffene Eltern haben betroffene Kinder.
+            correct: false
+            info: Das gilt nur für rezessive Merkmale bei zwei betroffenen Eltern. Bei dominanten ist es anders.
+        explanation: Betroffene Eltern können mischerbig sein. Dann kann ein Kind beide Male das gesunde Allel erhalten.
+      - type: multiple-choice
+        id: rot-gruen
+        text: Welche Aussagen zur Rot-Grün-Schwäche sind richtig?
+        options:
+          - text: Männer sind häufiger betroffen, weil sie nur ein X-Chromosom haben.
+            correct: true
+            info: Ein verändertes Allel zeigt sich bei ihnen sofort, denn es gibt kein zweites X.
+          - text: Frauen können nicht betroffen sein.
+            correct: false
+            info: Frauen sind selten betroffen, aber möglich, wenn beide X ein verändertes Allel tragen.
+          - text: Ein betroffener Sohn hat das veränderte Allel vom Vater.
+            correct: false
+            info: Söhne bekommen das Y vom Vater und ihr einziges X von der Mutter.
+          - text: Eine gesunde Mutter kann das veränderte Allel tragen und weitergeben.
+            correct: true
+            info: Sie ist dann Überträgerin. Das gesunde X gleicht das veränderte aus.
+        explanation: Das Merkmal liegt auf dem X-Chromosom. Darum hängt es vom Geschlecht ab.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Im nächsten Kapitel geht es nicht um einzelne Gene, sondern um ganze Chromosomen: Wie ordnet und zählt man sie?"

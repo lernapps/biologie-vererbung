@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Karyogramm, Trisomie 21 und Pränataldiagnostik
+summary: Du liest ein Karyogramm, erklärst, wie eine Trisomie 21 entsteht, und wägst am Fall ab, was eine vorgeburtliche Untersuchung kann und was nicht.
+pages: [wiederholung, karyogramm, trisomie-21, praenataldiagnostik]
+selfAssessment:
+  pages:
+    - exercises:
+        - /chromosomen-pnd/karyogramm/#karyogramm-lesen
+        - /chromosomen-pnd/karyogramm/#autosomen
+        - /chromosomen-pnd/karyogramm/#nummer-18
+    - exercises:
+        - /chromosomen-pnd/trisomie-21/#chromosomen-zahl
+        - /chromosomen-pnd/trisomie-21/#keimzellen-fehler
+        - /chromosomen-pnd/trisomie-21/#schuldfrage
+    - exercises:
+        - /chromosomen-pnd/praenataldiagnostik/#spezifitaet
+        - /chromosomen-pnd/praenataldiagnostik/#positiver-test
+        - /chromosomen-pnd/praenataldiagnostik/#tragfaehige-gruende
