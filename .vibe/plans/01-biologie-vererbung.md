@@ -276,8 +276,9 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -293,6 +294,34 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+title: "Vererbung: vom Gen zum Merkmal"
+subject: biologie
+strand: biologie/vielfalt
+grades: [9, 10]
+summary: "Wie bestimmen Gene über Proteine Merkmale? Du liest ein Rezept der DNA, übersetzt mit der Code-Sonne, kreuzt Erbsen wie Mendel, wertest Familienstammbäume aus, zählst Chromosomen und wägst Gentechnik und Pränataldiagnostik an erfundenen Fällen ab."
+url: http://lernapps.net/biologie-vererbung/
+creator:
+  name: Oliver Jägle
+source: https://github.com/lernapps/biologie-vererbung
+commit: "0000000000000000000000000000000000000000" # Platzhalter, wird beim Eintragen durch den Commit auf main ersetzt
+keywords:
+  - Vererbung
+  - Gene
+  - Proteinbiosynthese
+  - Code-Sonne
+  - Mendel
+  - Kreuzungsquadrat
+  - Stammbaum
+  - Karyogramm
+  - Trisomie 21
+  - Gentechnik
+  - Pränataldiagnostik
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -301,12 +330,18 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Explore, Plan, Code und Commit bis zum Checkpoint „Veröffentlichen“ (Vorschau-PR grün, Ja des Menschen über den Orchestrator). Checkpoints: Recherche, Plan, Musterseite, Veröffentlichen bestanden. Veröffentlichung auf `main`, Katalogeintrag und Schließen des Issues machen Mensch und Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3 Antworten des Orchestrators nach dem Plan: (1) Musterseite bestätigt, mit Teilung in zwei Seiten, Stoppcodon, nm-Leiste aus dem Schwesterrepo; (2) Hinweis auf die fertige nm-Leiste; (3) Ja zum Veröffentlichen. Dazu zwei Prüfer-Runden über die App (Lernende, Fach).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- (guess) Suchwörter für den Katalog.
+- (guess) Karyogramm-Übung als Zählen und Geschlecht ablesen statt Chromosomen zu ziehen; Grund: Tastatur und Handy, Aufwand.
+- (guess) Stammbaum und Karyogramm aus Daten gezeichnet (Komponente) statt als Bilder; Grund: keine freien deutschen Vorlagen, Wikimedia drosselte.
+- (guess) Freie Bilder nur für das Ribosom (Commons, Lizenz über Web-Fetch-Agent geprüft); Rezeptbuch, Transkription, Genwirkkette, Nichttrennung zeichnete ein Fable-Agent, weil keine freie deutsche Vorlage gefunden wurde.
+- Kapitel-3-Recherche: Der erste Agent brach wegen der Nutzungsgrenze ab, ich habe die Quellen danach selbst geöffnet. Ungeprüft bleiben das G-BA-Fehlgeburtsrisiko und die Lebenserwartung (nur Wikipedia).
+- Fehler von mir: Zweimal habe ich eine Plan-Aufgabe mit `plan done` vor ihrer Erledigung abgehakt (genwirkkette, familienstammbaum) und als neue Aufgabe nachgetragen; `plan add` mit Backticks in doppelten Anführungszeichen führte die Shell aus und verschluckte Seiten-ids.
+- Plattform-Funde, nicht selbst behoben: `ordering` bei 360 px sehr schmal; Linktexte der Wiederholungsseiten zeigen Lernlandkarten-IDs.
